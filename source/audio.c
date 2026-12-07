@@ -47,6 +47,7 @@ static volatile int audio_running = 0;
 
 static float bgm_volume = 1.0f;
 static float sfx_volume = 1.0f;
+static float master_volume = 1.0f;
 static int cur_bgm_id = -1;
 static int next_sfx_voice = VOICE_SFX0;
 
@@ -224,7 +225,7 @@ void audio_play_sound(int sound_id) {
     voices[vi].channels = vi_info->channels;
     voices[vi].rate = vi_info->rate;
     voices[vi].loop = is_bgm ? 1 : 0;
-    voices[vi].gain = is_bgm ? bgm_volume : sfx_volume;
+    voices[vi].gain = (is_bgm ? bgm_volume : sfx_volume) * master_volume;
     voices[vi].pos_frac = 0.0f;
     voices[vi].have_prev = 0;
     voices[vi].stage_frames = 0;
@@ -246,14 +247,32 @@ void audio_set_volume(int sound_type, int cur, int max) {
     if (sound_type == 0) { // BGM
         bgm_volume = vol;
         if (voices[VOICE_BGM].active) {
-            voices[VOICE_BGM].gain = bgm_volume;
+            voices[VOICE_BGM].gain = bgm_volume * master_volume;
         }
     } else if (sound_type == 1) { // SFX
         sfx_volume = vol;
         for (int i = VOICE_SFX0; i < NUM_VOICES; i++) {
             if (voices[i].active) {
-                voices[i].gain = sfx_volume;
+                voices[i].gain = sfx_volume * master_volume;
             }
+        }
+    }
+    sceKernelUnlockMutex(audio_mutex, 1);
+}
+
+void audio_set_master_volume(int percent) {
+    if (percent < 0) percent = 0;
+    if (percent > 100) percent = 100;
+    float mvol = (float)percent / 100.0f;
+
+    sceKernelLockMutex(audio_mutex, 1, NULL);
+    master_volume = mvol;
+    if (voices[VOICE_BGM].active) {
+        voices[VOICE_BGM].gain = bgm_volume * master_volume;
+    }
+    for (int i = VOICE_SFX0; i < NUM_VOICES; i++) {
+        if (voices[i].active) {
+            voices[i].gain = sfx_volume * master_volume;
         }
     }
     sceKernelUnlockMutex(audio_mutex, 1);

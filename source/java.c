@@ -6,6 +6,7 @@
 
 #include "java.h"
 #include "audio.h"
+#include "options.h"
 
 #include <falso_jni/FalsoJNI_Impl.h>
 #include <falso_jni/FalsoJNI.h>
@@ -33,6 +34,21 @@ enum MethodIDs {
 
 static int destinia_resolve_asset_path(const char *name, char *out, size_t out_size) {
     if (!name || !out) return 0;
+
+    // Translated text (options menu language): X_en.* from assets/<lang>/, else English
+    const char *lang = options_lang_dir();
+    // The pack's font only adds accented glyphs on codes English never shows,
+    // so it is used in every language (live switching keeps the loaded font).
+    if (strcmp(name, "dotum08.fnt") == 0) {
+        snprintf(out, out_size, "ux0:data/destinia/assets/es/%s", name);
+        if (access(out, F_OK) == 0) return 1;
+        snprintf(out, out_size, "ux0:data/destinia/assets/pt/%s", name);
+        if (access(out, F_OK) == 0) return 1;
+    }
+    if (lang) {
+        snprintf(out, out_size, "ux0:data/destinia/assets/%s/%s", lang, name);
+        if (access(out, F_OK) == 0) return 1;
+    }
 
     snprintf(out, out_size, "ux0:data/destinia/assets/%s", name);
     if (access(out, F_OK) == 0) return 1;

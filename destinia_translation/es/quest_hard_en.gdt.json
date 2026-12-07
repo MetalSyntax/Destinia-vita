@@ -1,0 +1,687 @@
+[
+ {
+  "en": "Saving Urpa",
+  "tr": "Rescatar a Urpa",
+  "max": 31
+ },
+ {
+  "en": "Find Urpa.",
+  "tr": "Encuentra a Urpa.",
+  "max": 35
+ },
+ {
+  "en": "Life Plant",
+  "tr": "Planta de la Vida",
+  "max": 31
+ },
+ {
+  "en": "Find Life Plant.",
+  "tr": "Halla la Planta de la Vida.",
+  "max": 35
+ },
+ {
+  "en": "Returning to the Camp",
+  "tr": "Regreso al campamento",
+  "max": 31
+ },
+ {
+  "en": "Return to Crystal.",
+  "tr": "Vuelve con Crystal.",
+  "max": 35
+ },
+ {
+  "en": "To Bergheim",
+  "tr": "Hacia Bergheim",
+  "max": 31
+ },
+ {
+  "en": "Go to Bergheim.",
+  "tr": "Ve a Bergheim.",
+  "max": 35
+ },
+ {
+  "en": "Missing Raina",
+  "tr": "Raina desaparecida",
+  "max": 31
+ },
+ {
+  "en": "Find clues.",
+  "tr": "Busca pistas.",
+  "max": 35
+ },
+ {
+  "en": "Refuge Outpost",
+  "tr": "Puesto del Refugio",
+  "max": 31
+ },
+ {
+  "en": "Go to the Outpost.",
+  "tr": "Ve al puesto.",
+  "max": 35
+ },
+ {
+  "en": "Saving Raina",
+  "tr": "Rescatar a Raina",
+  "max": 31
+ },
+ {
+  "en": "Find Raina.",
+  "tr": "Encuentra a Raina.",
+  "max": 35
+ },
+ {
+  "en": "Salas Venom",
+  "tr": "Veneno de Salas",
+  "max": 31
+ },
+ {
+  "en": "Obtain Salas Venom.",
+  "tr": "Consigue Veneno de Salas.",
+  "max": 35
+ },
+ {
+  "en": "To Urpa",
+  "tr": "De vuelta con Urpa",
+  "max": 31
+ },
+ {
+  "en": "Return to Urpa.",
+  "tr": "Vuelve con Urpa.",
+  "max": 35
+ },
+ {
+  "en": "To Fermion",
+  "tr": "Hacia Fermion",
+  "max": 31
+ },
+ {
+  "en": "Go to Fermion.",
+  "tr": "Ve a Fermion.",
+  "max": 35
+ },
+ {
+  "en": "Urpa's Friend",
+  "tr": "El amigo de Urpa",
+  "max": 31
+ },
+ {
+  "en": "Find Urpa's friend.",
+  "tr": "Halla al amigo de Urpa.",
+  "max": 35
+ },
+ {
+  "en": "Mystic Crystal",
+  "tr": "Cristal Místico",
+  "max": 31
+ },
+ {
+  "en": "Mystic Crystals",
+  "tr": "Cristales Místicos",
+  "max": 35
+ },
+ {
+  "en": "To the Ancient Ruins",
+  "tr": "Hacia las Ruinas Antiguas",
+  "max": 31
+ },
+ {
+  "en": "Go to the Ruins.",
+  "tr": "Ve a las Ruinas.",
+  "max": 35
+ },
+ {
+  "en": "Holy Spirit Stone",
+  "tr": "Piedra del Espíritu Sagrado",
+  "max": 31
+ },
+ {
+  "en": "Find Holy Spirit Stone.",
+  "tr": "Halla la Piedra del Espíritu.",
+  "max": 35
+ },
+ {
+  "en": "Back to the Camp",
+  "tr": "De vuelta al campamento",
+  "max": 31
+ },
+ {
+  "en": "Return to the Camp.",
+  "tr": "Vuelve al campamento.",
+  "max": 35
+ },
+ {
+  "en": "To Lagrant",
+  "tr": "Hacia Lagrant",
+  "max": 31
+ },
+ {
+  "en": "Go to Lagrant.",
+  "tr": "Ve a Lagrant.",
+  "max": 35
+ },
+ {
+  "en": "Infiltrating the Castle",
+  "tr": "Infiltración en el castillo",
+  "max": 31
+ },
+ {
+  "en": "Find Rebecca.",
+  "tr": "Encuentra a Rebecca.",
+  "max": 35
+ },
+ {
+  "en": "Deterring the Resurrection",
+  "tr": "Impedir la resurrección",
+  "max": 31
+ },
+ {
+  "en": "Thwart the resurrection.",
+  "tr": "Frustra la resurrección.",
+  "max": 35
+ },
+ {
+  "en": "Hunting Magic Slimes",
+  "tr": "Cazar Slimes Mágicos",
+  "max": 31
+ },
+ {
+  "en": "Hunt Magic Slimes.",
+  "tr": "Caza Slimes Mágicos.",
+  "max": 35
+ },
+ {
+  "en": "Collecting Mushroom Spore",
+  "tr": "Recolectar esporas de hongo",
+  "max": 31
+ },
+ {
+  "en": "Mushroom Spores",
+  "tr": "Esporas de hongo",
+  "max": 35
+ },
+ {
+  "en": "Taming Pet",
+  "tr": "Domar mascota",
+  "max": 31
+ },
+ {
+  "en": "Equip a pet.",
+  "tr": "Equipa una mascota.",
+  "max": 35
+ },
+ {
+  "en": "Piccolo Skins",
+  "tr": "Pieles de Piccolo",
+  "max": 31
+ },
+ {
+  "en": "Letter Delivery",
+  "tr": "Entrega de carta",
+  "max": 31
+ },
+ {
+  "en": "Find Abel.",
+  "tr": "Encuentra a Abel.",
+  "max": 35
+ },
+ {
+  "en": "Scorpion Tails",
+  "tr": "Colas de escorpión",
+  "max": 31
+ },
+ {
+  "en": "Lost Silver Coins",
+  "tr": "Monedas de plata perdidas",
+  "max": 31
+ },
+ {
+  "en": "Hunting Shadow Followers",
+  "tr": "Cazar Seguidores Sombríos",
+  "max": 31
+ },
+ {
+  "en": "Hunt Shadow Followers.",
+  "tr": "Caza Seguidores Sombríos.",
+  "max": 35
+ },
+ {
+  "en": "Learning Composition",
+  "tr": "Aprender a combinar",
+  "max": 31
+ },
+ {
+  "en": "Combine equipment items.",
+  "tr": "Combina piezas de equipo.",
+  "max": 35
+ },
+ {
+  "en": "Hunting Black Mages",
+  "tr": "Cazar Magos Negros",
+  "max": 31
+ },
+ {
+  "en": "Hunt Black Mages.",
+  "tr": "Caza Magos Negros.",
+  "max": 35
+ },
+ {
+  "en": "Bone Fragments",
+  "tr": "Fragmentos de hueso",
+  "max": 31
+ },
+ {
+  "en": "Collecting Honeys",
+  "tr": "Recolectar miel",
+  "max": 31
+ },
+ {
+  "en": "Honeys",
+  "tr": "Miel",
+  "max": 35
+ },
+ {
+  "en": "Subjugating Frost Spirits",
+  "tr": "Someter Espíritus Gélidos",
+  "max": 31
+ },
+ {
+  "en": "Subjugate Frost Spirits.",
+  "tr": "Somete Espíritus Gélidos.",
+  "max": 35
+ },
+ {
+  "en": "Subjugating Lycanthropes",
+  "tr": "Someter Licántropos",
+  "max": 31
+ },
+ {
+  "en": "Subjugate Lycanthropes.",
+  "tr": "Somete Licántropos.",
+  "max": 35
+ },
+ {
+  "en": "Lycanthrope Skins",
+  "tr": "Pieles de licántropo",
+  "max": 31
+ },
+ {
+  "en": "Hunting Magic Worms",
+  "tr": "Cazar Gusanos Mágicos",
+  "max": 31
+ },
+ {
+  "en": "Hunt Magic Worms.",
+  "tr": "Caza Gusanos Mágicos.",
+  "max": 35
+ },
+ {
+  "en": "Hunting Funguses",
+  "tr": "Cazar Fungus",
+  "max": 31
+ },
+ {
+  "en": "Hunt Funguses.",
+  "tr": "Caza Fungus.",
+  "max": 35
+ },
+ {
+  "en": "Peter's Lunchbox",
+  "tr": "El almuerzo de Peter",
+  "max": 31
+ },
+ {
+  "en": "Deliver Peter's Lunchbox.",
+  "tr": "Entrega el almuerzo de Peter.",
+  "max": 35
+ },
+ {
+  "en": "Troy's Revenge",
+  "tr": "La venganza de Troy",
+  "max": 31
+ },
+ {
+  "en": "Hunt Demon Slimes.",
+  "tr": "Caza Slimes Demonio.",
+  "max": 35
+ },
+ {
+  "en": "Hunting Magic Curimons",
+  "tr": "Cazar Curimons Mágicos",
+  "max": 31
+ },
+ {
+  "en": "Hunt Magic Curimons.",
+  "tr": "Caza Curimons Mágicos.",
+  "max": 35
+ },
+ {
+  "en": "Lost Treasure",
+  "tr": "Tesoro perdido",
+  "max": 31
+ },
+ {
+  "en": "Hunting Great Worms",
+  "tr": "Cazar Gusanos Gigantes",
+  "max": 31
+ },
+ {
+  "en": "Hunt Great Worms.",
+  "tr": "Caza Gusanos Gigantes.",
+  "max": 35
+ },
+ {
+  "en": "Hunting King Sasquatches",
+  "tr": "Cazar Sasquatches Rey",
+  "max": 31
+ },
+ {
+  "en": "Hunt King Sasquatches.",
+  "tr": "Caza Sasquatches Rey.",
+  "max": 35
+ },
+ {
+  "en": "Hunting King Tentacles",
+  "tr": "Cazar Tentáculos Rey",
+  "max": 31
+ },
+ {
+  "en": "Hunt King Tentacles.",
+  "tr": "Caza Tentáculos Rey.",
+  "max": 35
+ },
+ {
+  "en": "Hunting Shadow Sorcerers",
+  "tr": "Cazar Hechiceros Sombríos",
+  "max": 31
+ },
+ {
+  "en": "Hunt Shadow Sorcerers.",
+  "tr": "Caza Hechiceros Sombríos.",
+  "max": 35
+ },
+ {
+  "en": "Subjugating Flame Spirits",
+  "tr": "Someter Espíritus Llameantes",
+  "max": 31
+ },
+ {
+  "en": "Subjugate Flame Spirits.",
+  "tr": "Somete Espíritus Llameantes.",
+  "max": 35
+ },
+ {
+  "en": "Collecting Mushroom Specimens",
+  "tr": "Recolectar muestras de hongo",
+  "max": 31
+ },
+ {
+  "en": "Mushroom Specimens",
+  "tr": "Muestras de hongo",
+  "max": 35
+ },
+ {
+  "en": "Hunting Dark Funguses",
+  "tr": "Cazar Fungus Oscuros",
+  "max": 31
+ },
+ {
+  "en": "Hunt Dark Funguses.",
+  "tr": "Caza Fungus Oscuros.",
+  "max": 35
+ },
+ {
+  "en": "Hunting Magic Skeletons",
+  "tr": "Cazar Esqueletos Mágicos",
+  "max": 31
+ },
+ {
+  "en": "Hunt Magic Skeletons.",
+  "tr": "Caza Esqueletos Mágicos.",
+  "max": 35
+ },
+ {
+  "en": "Collecting Venom Stings",
+  "tr": "Recolectar aguijones",
+  "max": 31
+ },
+ {
+  "en": "Venom Sting",
+  "tr": "Aguijón venenoso",
+  "max": 35
+ },
+ {
+  "en": "Collecting Specimens",
+  "tr": "Recolectar muestras",
+  "max": 31
+ },
+ {
+  "en": "Insect Specimens",
+  "tr": "Muestras de insecto",
+  "max": 35
+ },
+ {
+  "en": "Hunting Dark Followers",
+  "tr": "Cazar Seguidores Oscuros",
+  "max": 31
+ },
+ {
+  "en": "Subjugate Dark Followers.",
+  "tr": "Somete Seguidores Oscuros.",
+  "max": 35
+ },
+ {
+  "en": "To Magus",
+  "tr": "Hacia Magus",
+  "max": 31
+ },
+ {
+  "en": "Go to Magus.",
+  "tr": "Ve con Magus.",
+  "max": 35
+ },
+ {
+  "en": "Exterminating King Wasps",
+  "tr": "Exterminar Avispas Reina",
+  "max": 31
+ },
+ {
+  "en": "Hunt King Wasps.",
+  "tr": "Caza Avispas Reina.",
+  "max": 35
+ },
+ {
+  "en": "Exterminating Dark Slimes",
+  "tr": "Exterminar Slimes Oscuros",
+  "max": 31
+ },
+ {
+  "en": "Hunt Dark Slimes.",
+  "tr": "Caza Slimes Oscuros.",
+  "max": 35
+ },
+ {
+  "en": "Killing Deserter Soldiers",
+  "tr": "Matar Soldados Desertores",
+  "max": 31
+ },
+ {
+  "en": "Kill Deserter Soldiers.",
+  "tr": "Mata Soldados Desertores.",
+  "max": 35
+ },
+ {
+  "en": "Hunting Dark Curimons",
+  "tr": "Cazar Curimons Oscuros",
+  "max": 31
+ },
+ {
+  "en": "Hunt Dark Curimons.",
+  "tr": "Caza Curimons Oscuros.",
+  "max": 35
+ },
+ {
+  "en": "Eliminating Lava Guardian",
+  "tr": "Eliminar al Guardián de Lava",
+  "max": 31
+ },
+ {
+  "en": "Lava Guardian",
+  "tr": "Guardián de Lava",
+  "max": 35
+ },
+ {
+  "en": "Hunting Demon Sasquatches",
+  "tr": "Cazar Sasquatches Demonio",
+  "max": 31
+ },
+ {
+  "en": "Hunt Demon Sasquatches.",
+  "tr": "Caza Sasquatches Demonio.",
+  "max": 35
+ },
+ {
+  "en": "Hunting Demon Lycanthropes",
+  "tr": "Cazar Licántropos Demonio",
+  "max": 31
+ },
+ {
+  "en": "Hunt Demon Lycanthropes.",
+  "tr": "Caza Licántropos Demonio.",
+  "max": 35
+ },
+ {
+  "en": "Collecting Nippers",
+  "tr": "Recolectar pinzas",
+  "max": 31
+ },
+ {
+  "en": "Nippers",
+  "tr": "Pinzas",
+  "max": 35
+ },
+ {
+  "en": "Flame Fragments",
+  "tr": "Fragmentos de llama",
+  "max": 31
+ },
+ {
+  "en": "Hunting Shadow Tentacles",
+  "tr": "Cazar Tentáculos Sombríos",
+  "max": 31
+ },
+ {
+  "en": "Hunt Shadow Tentacles.",
+  "tr": "Caza Tentáculos Sombríos.",
+  "max": 35
+ },
+ {
+  "en": "Exterminating Great Worms",
+  "tr": "Exterminar Gusanos Gigantes",
+  "max": 31
+ },
+ {
+  "en": "Dark Skeletons",
+  "tr": "Esqueletos Oscuros",
+  "max": 31
+ },
+ {
+  "en": "Subjugate Dark Skeletons.",
+  "tr": "Somete Esqueletos Oscuros.",
+  "max": 35
+ },
+ {
+  "en": "Hunting Dark Pumpkins",
+  "tr": "Cazar Calabazas Oscuras",
+  "max": 31
+ },
+ {
+  "en": "Hunt Dark Pumpkins.",
+  "tr": "Caza Calabazas Oscuras.",
+  "max": 35
+ },
+ {
+  "en": "Dark Talismans",
+  "tr": "Talismanes oscuros",
+  "max": 31
+ },
+ {
+  "en": "Slime Serums",
+  "tr": "Sueros de slime",
+  "max": 31
+ },
+ {
+  "en": "Subjugating Ramus",
+  "tr": "Someter Ramus",
+  "max": 31
+ },
+ {
+  "en": "Subjugate Ramus.",
+  "tr": "Somete Ramus.",
+  "max": 35
+ },
+ {
+  "en": "Subjugating Bearmen",
+  "tr": "Someter Hombres Oso",
+  "max": 31
+ },
+ {
+  "en": "Subjugate Bearmen.",
+  "tr": "Somete Hombres Oso.",
+  "max": 35
+ },
+ {
+  "en": "Subjugating Piccolos",
+  "tr": "Someter Piccolos",
+  "max": 31
+ },
+ {
+  "en": "Subjugate Piccolos.",
+  "tr": "Somete Piccolos.",
+  "max": 35
+ },
+ {
+  "en": "Exterminating Curimons",
+  "tr": "Exterminar Curimons",
+  "max": 31
+ },
+ {
+  "en": "Hunt Curimons.",
+  "tr": "Caza Curimons.",
+  "max": 35
+ },
+ {
+  "en": "Subjugating Fire Spirits",
+  "tr": "Someter Espíritus de Fuego",
+  "max": 31
+ },
+ {
+  "en": "Subjugate Fire Spirits.",
+  "tr": "Somete Espíritus de Fuego.",
+  "max": 35
+ },
+ {
+  "en": "Exterminating Mimics",
+  "tr": "Exterminar Mímicos",
+  "max": 31
+ },
+ {
+  "en": "Exterminate Mimics.",
+  "tr": "Extermina Mímicos.",
+  "max": 35
+ },
+ {
+  "en": "Hunting Elite Soldiers",
+  "tr": "Cazar Soldados de Élite",
+  "max": 31
+ },
+ {
+  "en": "Subjugate Elite Soldiers.",
+  "tr": "Somete Soldados de Élite.",
+  "max": 35
+ },
+ {
+  "en": "Subjugate Black Mages.",
+  "tr": "Somete Magos Negros.",
+  "max": 35
+ }
+]

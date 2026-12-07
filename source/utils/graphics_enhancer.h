@@ -27,6 +27,8 @@ void graphics_enhancer_init(void);
 void graphics_enhancer_render(GLuint tex);
 void graphics_enhancer_cycle_filter(void);
 void graphics_enhancer_cycle_aspect(void);
+void graphics_enhancer_set_filter(GraphicsFilterMode mode);
+void graphics_enhancer_set_aspect(GraphicsAspectMode mode);
 const char *graphics_enhancer_get_filter_name(void);
 const char *graphics_enhancer_get_aspect_name(void);
 GraphicsFilterMode graphics_enhancer_get_filter(void);

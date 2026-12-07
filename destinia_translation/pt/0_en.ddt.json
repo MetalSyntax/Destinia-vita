@@ -1,0 +1,4234 @@
+[
+ {
+  "en": "Why do you refuse to follow my orders?",
+  "tr": "Por que você se recusa a seguir minhas ordens?"
+ },
+ {
+  "en": "You might be my favorite student, but I won't tolerate insubordination!",
+  "tr": "Você pode ser meu aluno favorito, mas não vou tolerar insubordinação!"
+ },
+ {
+  "en": "Captain, please! What changed you so much?",
+  "tr": "Capitão, por favor! O que mudou tanto em você?"
+ },
+ {
+  "en": "I don't like what you've become.",
+  "tr": "Não gosto do que você se tornou."
+ },
+ {
+  "en": "You're... you're no longer the hero I admired.",
+  "tr": "Você... você não é mais o herói que eu admirava."
+ },
+ {
+  "en": "Now you're just a tool of the Empire!",
+  "tr": "Agora você é só uma ferramenta do Império!"
+ },
+ {
+  "en": "Don't be so naive, Duke.",
+  "tr": "Não seja tão ingênuo, Duke."
+ },
+ {
+  "en": "I was never a hero.",
+  "tr": "Eu nunca fui um herói."
+ },
+ {
+  "en": "If I were, I would never have let them do what they did.",
+  "tr": "Se fosse, nunca teria deixado eles fazerem o que fizeram."
+ },
+ {
+  "en": "Now, I can have my revenge!",
+  "tr": "Agora posso ter minha vingança!"
+ },
+ {
+  "en": "You mean you can finally kill the weak without consequences.",
+  "tr": "Quer dizer, agora pode matar os fracos sem consequências."
+ },
+ {
+  "en": "Sorry, but I can't be part of this.",
+  "tr": "Desculpe, mas não posso fazer parte disso."
+ },
+ {
+  "en": "You don't understand, do you?",
+  "tr": "Você não entende, né?"
+ },
+ {
+  "en": "Fine. Talking about this is a waste of time, anyway!",
+  "tr": "Tudo bem. Falar disso é perda de tempo, de qualquer jeito!"
+ },
+ {
+  "en": "It's a shame. You were the best student I ever had.",
+  "tr": "Que pena. Você foi o melhor aluno que já tive."
+ },
+ {
+  "en": "Let's see if you can manage to surpass your master.",
+  "tr": "Vamos ver se consegue superar seu mestre."
+ },
+ {
+  "en": "Kaiser...",
+  "tr": "Kaiser..."
+ },
+ {
+  "en": "You still have a lot to learn, Duke.",
+  "tr": "Você ainda tem muito a aprender, Duke."
+ },
+ {
+  "en": "Ugh...",
+  "tr": "Ugh..."
+ },
+ {
+  "en": "Kaiser, let me finish him off.",
+  "tr": "Kaiser, deixe-me acabar com ele."
+ },
+ {
+  "en": "No.",
+  "tr": "Não."
+ },
+ {
+  "en": "He can't die just yet. Lock him up.",
+  "tr": "Ele não pode morrer ainda. Prendam-no."
+ },
+ {
+  "en": "But he's too dangerous!",
+  "tr": "Mas ele é perigoso demais!"
+ },
+ {
+  "en": "Silence!",
+  "tr": "Silêncio!"
+ },
+ {
+  "en": "Does anyone else have something to say?",
+  "tr": "Mais alguém tem algo a dizer?"
+ },
+ {
+  "en": "No, Captain.",
+  "tr": "Não, Capitão."
+ },
+ {
+  "en": "Good.",
+  "tr": "Ótimo."
+ },
+ {
+  "en": "I'm leaving.",
+  "tr": "Estou indo embora."
+ },
+ {
+  "en": "Put him under lock and key!",
+  "tr": "Tranquem-no a sete chaves!"
+ },
+ {
+  "en": "We're finally going on a mission. Ah, this is exciting!",
+  "tr": "Finalmente vamos numa missão. Ah, que emocionante!"
+ },
+ {
+  "en": "Hey, keep your voice down.",
+  "tr": "Ei, fale baixo."
+ },
+ {
+  "en": "We're behind enemy lines!",
+  "tr": "Estamos atrás das linhas inimigas!"
+ },
+ {
+  "en": "I'll kill you if it keeps the enemy from finding us.",
+  "tr": "Eu te mato se isso impedir o inimigo de nos achar."
+ },
+ {
+  "en": "Okay, okay. Jeez!",
+  "tr": "Tá bom, tá bom. Credo!"
+ },
+ {
+  "en": "Hmpf, I really don't like sneaking like a bunch of thieves.",
+  "tr": "Hmpf, odeio ficar me esgueirando feito um bando de ladrões."
+ },
+ {
+  "en": "Can't we just face them head on?",
+  "tr": "Não dá pra enfrentar eles de frente?"
+ },
+ {
+  "en": "Tamur, shut up before I make you!",
+  "tr": "Tamur, cale a boca antes que eu te cale!"
+ },
+ {
+  "en": "Alright, alright!",
+  "tr": "Tá bom, tá bom!"
+ },
+ {
+  "en": "Everyone, quiet!",
+  "tr": "Todos, silêncio!"
+ },
+ {
+  "en": "Remember why we came here.",
+  "tr": "Lembrem por que viemos aqui."
+ },
+ {
+  "en": "Our mission is to rescue Urpa.",
+  "tr": "Nossa missão é resgatar Urpa."
+ },
+ {
+  "en": "How are we going to find him in this gigantic fortress?",
+  "tr": "Como vamos achá-lo nesta fortaleza gigantesca?"
+ },
+ {
+  "en": "Does anyone have any ideas?",
+  "tr": "Alguém tem alguma ideia?"
+ },
+ {
+  "en": "I've heard that important prisoners are on the first basement floor.",
+  "tr": "Ouvi dizer que os prisioneiros importantes ficam no primeiro subsolo."
+ },
+ {
+  "en": "We can start looking there.",
+  "tr": "Podemos começar a procurar por lá."
+ },
+ {
+  "en": "Why don't we just wipe them all out? That'll be easier.",
+  "tr": "Por que não acabamos com todos eles? Seria mais fácil."
+ },
+ {
+  "en": "Think, Tamur. There might be Dark Knights around.",
+  "tr": "Pense, Tamur. Pode haver Cavaleiros Sombrios por perto."
+ },
+ {
+  "en": "Everyone, stay alert and follow me!",
+  "tr": "Todos, fiquem alertas e me sigam!"
+ },
+ {
+  "en": "So what about Dark Knights?",
+  "tr": "E daí os Cavaleiros Sombrios?"
+ },
+ {
+  "en": "I'm not afraid of them.",
+  "tr": "Não tenho medo deles."
+ },
+ {
+  "en": "Okay, sure, so I've heard that they're not human, but still...",
+  "tr": "Tá, ouvi dizer que eles não são humanos, mas mesmo assim..."
+ },
+ {
+  "en": "Hey, wake up!",
+  "tr": "Ei, acorde!"
+ },
+ {
+  "en": "Come on, open your eyes!",
+  "tr": "Vamos, abra os olhos!"
+ },
+ {
+  "en": "He's dead. Come on, let's go!",
+  "tr": "Ele está morto. Vamos embora!"
+ },
+ {
+  "en": "We can't waste time on some dead guy we don't know.",
+  "tr": "Não podemos perder tempo com um morto que nem conhecemos."
+ },
+ {
+  "en": "Wait.",
+  "tr": "Espere."
+ },
+ {
+  "en": "I think he's breathing!",
+  "tr": "Acho que ele está respirando!"
+ },
+ {
+  "en": "Hey, can you hear me?",
+  "tr": "Ei, está me ouvindo?"
+ },
+ {
+  "en": "He's alive!",
+  "tr": "Ele está vivo!"
+ },
+ {
+  "en": "Hey, get up!",
+  "tr": "Ei, levante-se!"
+ },
+ {
+  "en": "Who... Who are you?",
+  "tr": "Quem... Quem são vocês?"
+ },
+ {
+  "en": "Oh no, there's so much blood coming from his chest!",
+  "tr": "Ah, não, está saindo muito sangue do peito dele!"
+ },
+ {
+  "en": "I need to treat him!",
+  "tr": "Preciso tratá-lo!"
+ },
+ {
+  "en": "How do you feel?",
+  "tr": "Como se sente?"
+ },
+ {
+  "en": "Much better. Thanks...",
+  "tr": "Bem melhor. Obrigado..."
+ },
+ {
+  "en": "Why are you helping me? Who are you?",
+  "tr": "Por que estão me ajudando? Quem são vocês?"
+ },
+ {
+  "en": "Come on, we don't have time to talk to this guy!",
+  "tr": "Vamos, não temos tempo pra conversar com esse cara!"
+ },
+ {
+  "en": "They might find us at any time!",
+  "tr": "Podem nos achar a qualquer momento!"
+ },
+ {
+  "en": "Have you seen a weird looking old man?",
+  "tr": "Você viu um velho de aparência estranha?"
+ },
+ {
+  "en": "You're resistance fighters, aren't you?",
+  "tr": "Vocês são combatentes da resistência, não são?"
+ },
+ {
+  "en": "Well, at least you're not stupid.",
+  "tr": "Bom, pelo menos você não é burro."
+ },
+ {
+  "en": "An old man, huh?",
+  "tr": "Um velho, é?"
+ },
+ {
+  "en": "I think he's imprisoned on the second basement floor.",
+  "tr": "Acho que ele está preso no segundo subsolo."
+ },
+ {
+  "en": "Crud, we have to go down another floor?",
+  "tr": "Droga, temos que descer mais um andar?"
+ },
+ {
+  "en": "Come on, we're wasting time here!",
+  "tr": "Vamos, estamos perdendo tempo aqui!"
+ },
+ {
+  "en": "Let's move!",
+  "tr": "Vamos andando!"
+ },
+ {
+  "en": "I didn't bring the map of the second basement floor.",
+  "tr": "Não trouxe o mapa do segundo subsolo."
+ },
+ {
+  "en": "We can easily get lost in this maze!",
+  "tr": "Podemos nos perder fácil neste labirinto!"
+ },
+ {
+  "en": "Hey, you seem to know about this place. Can you help us?",
+  "tr": "Ei, você parece conhecer este lugar. Pode nos ajudar?"
+ },
+ {
+  "en": "No, I can't.",
+  "tr": "Não, não posso."
+ },
+ {
+  "en": "It's just... It's not a good idea.",
+  "tr": "É que... Não é uma boa ideia."
+ },
+ {
+  "en": "Please, we have to save Urpa!",
+  "tr": "Por favor, temos que salvar Urpa!"
+ },
+ {
+  "en": "Forget it, Crystal! We don't even know who he is.",
+  "tr": "Esquece, Crystal! Nem sabemos quem ele é."
+ },
+ {
+  "en": "But we don't know anything about this place.",
+  "tr": "Mas não sabemos nada sobre este lugar."
+ },
+ {
+  "en": "We need his help to find Urpa!",
+  "tr": "Precisamos da ajuda dele para achar Urpa!"
+ },
+ {
+  "en": "Please help us.",
+  "tr": "Por favor, nos ajude."
+ },
+ {
+  "en": "Sigh... Fine.",
+  "tr": "Suspiro... Tudo bem."
+ },
+ {
+  "en": "I'm only doing this because you save me, you know.",
+  "tr": "Só estou fazendo isso porque você me salvou, sabia?"
+ },
+ {
+  "en": "What a jerk!",
+  "tr": "Que babaca!"
+ },
+ {
+  "en": "Wha-? This place is really creepy. It looks like a haunted house...",
+  "tr": "Hã? Este lugar é sinistro mesmo. Parece uma casa mal-assombrada..."
+ },
+ {
+  "en": "Why, are you scared of ghosts?",
+  "tr": "Por quê, tem medo de fantasmas?"
+ },
+ {
+  "en": "Honestly, ghosts and worms are the only things I'm really afraid of.",
+  "tr": "Sinceramente, fantasmas e minhocas são as únicas coisas que me dão medo."
+ },
+ {
+  "en": "I think the old man you're looking for is somewhere around here.",
+  "tr": "Acho que o velho que procuram está em algum lugar por aqui."
+ },
+ {
+  "en": "At least, that's what I remember the wardens saying.",
+  "tr": "Pelo menos foi o que ouvi os carcereiros dizerem."
+ },
+ {
+  "en": "Let's split up and find him.",
+  "tr": "Vamos nos separar e encontrá-lo."
+ },
+ {
+  "en": "Split up? We can't leave this guy alone. What if he turns us in?",
+  "tr": "Separar? Não podemos deixar esse cara sozinho. E se ele nos entregar?"
+ },
+ {
+  "en": "I'll follow him. Don't try anything suspicious or I'll kill you!",
+  "tr": "Eu vou com ele. Tente algo suspeito e eu te mato!"
+ },
+ {
+  "en": "Fine, whatever.",
+  "tr": "Tá, que seja."
+ },
+ {
+  "en": "Urpa, wake up!",
+  "tr": "Urpa, acorde!"
+ },
+ {
+  "en": "We're too late...",
+  "tr": "Chegamos tarde demais..."
+ },
+ {
+  "en": "Don't say that!",
+  "tr": "Não diga isso!"
+ },
+ {
+  "en": "He's not dead!",
+  "tr": "Ele não está morto!"
+ },
+ {
+  "en": "...",
+  "tr": "..."
+ },
+ {
+  "en": "Ugh... Am I... Am I still alive?",
+  "tr": "Ugh... Eu... Eu ainda estou vivo?"
+ },
+ {
+  "en": "Urpa, are you okay?",
+  "tr": "Urpa, você está bem?"
+ },
+ {
+  "en": "Your Highness? Your Highness, why are you here?",
+  "tr": "Alteza? Alteza, por que está aqui?"
+ },
+ {
+  "en": "Wait, are we both dead?",
+  "tr": "Espere, estamos os dois mortos?"
+ },
+ {
+  "en": "Ah, I'm so dizzy... Where am I...?",
+  "tr": "Ah, estou tão tonto... Onde estou...?"
+ },
+ {
+  "en": "You're going to be okay, Urpa.",
+  "tr": "Você vai ficar bem, Urpa."
+ },
+ {
+  "en": "Hang in there!",
+  "tr": "Aguente firme!"
+ },
+ {
+  "en": "Tamur! Cipher! Help Urpa on his feet!",
+  "tr": "Tamur! Cipher! Ajudem Urpa a se levantar!"
+ },
+ {
+  "en": "Step aside, Crystal. I'll carry him.",
+  "tr": "Afaste-se, Crystal. Eu o carrego."
+ },
+ {
+  "en": "Let's head back to the camp!",
+  "tr": "Vamos voltar para o acampamento!"
+ },
+ {
+  "en": "So you're Duke, huh?",
+  "tr": "Então você é o Duke, é?"
+ },
+ {
+  "en": "Hey, let me introduce myself.",
+  "tr": "Ei, deixa eu me apresentar."
+ },
+ {
+  "en": "I'm Tamur!",
+  "tr": "Eu sou o Tamur!"
+ },
+ {
+  "en": "I'm not here to make friends.",
+  "tr": "Não estou aqui para fazer amigos."
+ },
+ {
+  "en": "I won't be here for long anyway.",
+  "tr": "Não vou ficar muito tempo mesmo."
+ },
+ {
+  "en": "Aw, don't be that way.",
+  "tr": "Ah, não seja assim."
+ },
+ {
+  "en": "We're on the same side, aren't we?",
+  "tr": "Estamos do mesmo lado, não estamos?"
+ },
+ {
+  "en": "By the way, I'm impressed.",
+  "tr": "Aliás, estou impressionado."
+ },
+ {
+  "en": "How did you take care of them so quickly?",
+  "tr": "Como você deu conta deles tão rápido?"
+ },
+ {
+  "en": "I can't trust you.",
+  "tr": "Não posso confiar em você."
+ },
+ {
+  "en": "If you're really wounded, you couldn't have handled those guys so easily.",
+  "tr": "Se estivesse mesmo ferido, não teria derrubado aqueles caras tão fácil."
+ },
+ {
+  "en": "Just what the heck are you?",
+  "tr": "Afinal, o que diabos você é?"
+ },
+ {
+  "en": "It's none of your concern.",
+  "tr": "Não é da sua conta."
+ },
+ {
+  "en": "Don't worry about me. I'll be gone before you know it.",
+  "tr": "Não se preocupe comigo. Vou sumir antes que perceba."
+ },
+ {
+  "en": "Duke, it looks like you've fully recovered already.",
+  "tr": "Duke, parece que você já se recuperou totalmente."
+ },
+ {
+  "en": "Yes, thanks to you. I waited so I could thank you before I leave.",
+  "tr": "Sim, graças a você. Esperei para agradecer antes de partir."
+ },
+ {
+  "en": "How's Urpa?",
+  "tr": "Como está o Urpa?"
+ },
+ {
+  "en": "Not good. He's been tortured really badly, and he's been slipping in and out of consciousness.",
+  "tr": "Nada bem. Foi torturado brutalmente, e fica perdendo e recobrando a consciência."
+ },
+ {
+  "en": "I'm afraid he might not make it...",
+  "tr": "Receio que ele não sobreviva..."
+ },
+ {
+  "en": "I'm sorry to hear that.",
+  "tr": "Sinto muito ouvir isso."
+ },
+ {
+  "en": "No conventional treatment can help him at this point.",
+  "tr": "Nenhum tratamento comum pode ajudá-lo agora."
+ },
+ {
+  "en": "No, we need to him to break the Empire's spell!",
+  "tr": "Não, precisamos dele para quebrar o feitiço do Império!"
+ },
+ {
+  "en": "We're doomed!",
+  "tr": "Estamos perdidos!"
+ },
+ {
+  "en": "Maybe... we could use a Life Plant?",
+  "tr": "Talvez... pudéssemos usar uma Planta da Vida?"
+ },
+ {
+  "en": "Life Plant? That's the herb that can bring the dying back to life?",
+  "tr": "Planta da Vida? A erva que pode trazer os moribundos de volta à vida?"
+ },
+ {
+  "en": "Yes. Urpa doesn't have much time left, and we're running out of options.",
+  "tr": "Sim. Urpa não tem muito tempo, e as opções estão acabando."
+ },
+ {
+  "en": "Look, can anyone find that Life Plant while I'm trying to buy him some time?",
+  "tr": "Olha, alguém pode achar essa Planta da Vida enquanto eu ganho tempo para ele?"
+ },
+ {
+  "en": "Sorry to interrupt, but...",
+  "tr": "Desculpe interromper, mas..."
+ },
+ {
+  "en": "I better get going.",
+  "tr": "É melhor eu ir andando."
+ },
+ {
+  "en": "Hey, this isn't how you repay someone for saving your life!",
+  "tr": "Ei, não é assim que se agradece a quem salvou sua vida!"
+ },
+ {
+  "en": "And I could have had you killed anytime I wanted!",
+  "tr": "E eu podia ter mandado te matar quando quisesse!"
+ },
+ {
+  "en": "Let him go.",
+  "tr": "Deixe-o ir."
+ },
+ {
+  "en": "We don't need his help, and we still can't trust him.",
+  "tr": "Não precisamos da ajuda dele, e ainda não dá pra confiar nele."
+ },
+ {
+  "en": "But he's a great fighter!",
+  "tr": "Mas ele é um ótimo lutador!"
+ },
+ {
+  "en": "I think he could really use him!",
+  "tr": "Acho que ele seria muito útil!"
+ },
+ {
+  "en": "Would you help us, Duke?",
+  "tr": "Você nos ajudaria, Duke?"
+ },
+ {
+  "en": "Umm...",
+  "tr": "Hmm..."
+ },
+ {
+  "en": "Fine, but I'm leaving once this is over.",
+  "tr": "Tudo bem, mas vou embora assim que isso acabar."
+ },
+ {
+  "en": "Okay, cool!",
+  "tr": "Beleza, legal!"
+ },
+ {
+  "en": "Thank you. You can start your search for the herb tomorrow at dawn.",
+  "tr": "Obrigada. Você pode começar a buscar a erva amanhã ao amanhecer."
+ },
+ {
+  "en": "Why do you do this?",
+  "tr": "Por que você faz isso?"
+ },
+ {
+  "en": "Do what?",
+  "tr": "Faço o quê?"
+ },
+ {
+  "en": "Why do you want to keep that guy around?",
+  "tr": "Por que quer manter aquele cara por perto?"
+ },
+ {
+  "en": "What are you thinking?",
+  "tr": "O que está pensando?"
+ },
+ {
+  "en": "What do you mean?",
+  "tr": "Como assim?"
+ },
+ {
+  "en": "He's got great skills, and we could use all the help we can get.",
+  "tr": "Ele tem grandes habilidades, e toda ajuda é bem-vinda."
+ },
+ {
+  "en": "Are you sure that's all, Princess Crystal?",
+  "tr": "Tem certeza de que é só isso, Princesa Crystal?"
+ },
+ {
+  "en": "Yes, I'm sure.",
+  "tr": "Sim, tenho certeza."
+ },
+ {
+  "en": "Stop asking me silly questions!",
+  "tr": "Pare de me fazer perguntas bobas!"
+ },
+ {
+  "en": "And don't call me Princess until we accomplish our goal. Did you already forget?",
+  "tr": "E não me chame de Princesa até cumprirmos nosso objetivo. Já esqueceu?"
+ },
+ {
+  "en": "Okay!",
+  "tr": "Tá bom!"
+ },
+ {
+  "en": "You didn't forget your promise, did you?",
+  "tr": "Você não esqueceu sua promessa, esqueceu?"
+ },
+ {
+  "en": "No, I didn't.",
+  "tr": "Não, não esqueci."
+ },
+ {
+  "en": "Don't worry. I intend to keep it!",
+  "tr": "Não se preocupe. Pretendo cumpri-la!"
+ },
+ {
+  "en": "Everyone, are you ready to go?",
+  "tr": "Pessoal, prontos para ir?"
+ },
+ {
+  "en": "Don't forget to bring enough potions, just in case.",
+  "tr": "Não esqueçam de levar poções suficientes, por via das dúvidas."
+ },
+ {
+  "en": "I'm sorry, but only you two will be going. Rebecca and Cipher left to handle an emergency.",
+  "tr": "Desculpem, mas só vocês dois vão. Rebecca e Cipher saíram para cuidar de uma emergência."
+ },
+ {
+  "en": "Got it.",
+  "tr": "Entendido."
+ },
+ {
+  "en": "Where's the Life Plant?",
+  "tr": "Onde fica a Planta da Vida?"
+ },
+ {
+  "en": "In the Spirit Den that's north of this camp.",
+  "tr": "No Covil dos Espíritos, ao norte deste acampamento."
+ },
+ {
+  "en": "Spirit Den? I hope it's not haunted...",
+  "tr": "Covil dos Espíritos? Tomara que não seja assombrado..."
+ },
+ {
+  "en": "We'll be back.",
+  "tr": "Voltaremos logo."
+ },
+ {
+  "en": "*Pant Pant*",
+  "tr": "*Arf Arf*"
+ },
+ {
+  "en": "(I'm getting dizzy... I guess I'm not quite fully recovered yet.)",
+  "tr": "(Estou ficando tonto... Acho que ainda não me recuperei totalmente.)"
+ },
+ {
+  "en": "Duke, are you okay?",
+  "tr": "Duke, você está bem?"
+ },
+ {
+  "en": "You look a little pale.",
+  "tr": "Você está meio pálido."
+ },
+ {
+  "en": "Something wrong?",
+  "tr": "Algo errado?"
+ },
+ {
+  "en": "I'm... I'm okay... *Pant Pant*",
+  "tr": "Eu... eu estou bem... *Arf Arf*"
+ },
+ {
+  "en": "Is this because of your chest wound?",
+  "tr": "É por causa do ferimento no peito?"
+ },
+ {
+  "en": "Maybe we should take a rest.",
+  "tr": "Talvez devêssemos descansar."
+ },
+ {
+  "en": "No, I'm fine... *Pant Pant*",
+  "tr": "Não, estou bem... *Arf Arf*"
+ },
+ {
+  "en": "Just hurry... Ugh...",
+  "tr": "Só se apressem... Ugh..."
+ },
+ {
+  "en": "Duke!",
+  "tr": "Duke!"
+ },
+ {
+  "en": "Wake up!",
+  "tr": "Acorde!"
+ },
+ {
+  "en": "Duke, I expect that you've been diligent with your training.",
+  "tr": "Duke, espero que tenha sido dedicado ao seu treino."
+ },
+ {
+  "en": "Yes, Captain!",
+  "tr": "Sim, Capitão!"
+ },
+ {
+  "en": "It's been two years since you joined us.",
+  "tr": "Faz dois anos que você se juntou a nós."
+ },
+ {
+  "en": "How has your training been coming along?",
+  "tr": "Como anda o seu treinamento?"
+ },
+ {
+  "en": "I won the Candidate Simulation Battle yesterday!",
+  "tr": "Venci a Batalha Simulada dos Candidatos ontem!"
+ },
+ {
+  "en": "Captain, I'm ready for some real action!",
+  "tr": "Capitão, estou pronto para ação de verdade!"
+ },
+ {
+  "en": "Are you?",
+  "tr": "Está mesmo?"
+ },
+ {
+  "en": "Everyone's risking their life for this country.",
+  "tr": "Todos estão arriscando a vida por este país."
+ },
+ {
+  "en": "Aren't you afraid of dying?",
+  "tr": "Você não tem medo de morrer?"
+ },
+ {
+  "en": "Of course I am, but I've made a promise.",
+  "tr": "Claro que tenho, mas fiz uma promessa."
+ },
+ {
+  "en": "A promise?",
+  "tr": "Uma promessa?"
+ },
+ {
+  "en": "Yes, I've made a promise to become stronger.",
+  "tr": "Sim, prometi que ficaria mais forte."
+ },
+ {
+  "en": "There's someone out there that I want to protect.",
+  "tr": "Tem alguém lá fora que eu quero proteger."
+ },
+ {
+  "en": "I want to be a hero like you Captain!",
+  "tr": "Quero ser um herói como você, Capitão!"
+ },
+ {
+  "en": "A hero, huh? That's really what you want to be, Duke?",
+  "tr": "Um herói, é? É isso mesmo que você quer ser, Duke?"
+ },
+ {
+  "en": "Yes, sir. And you're everyone's hero!",
+  "tr": "Sim, senhor. E você é o herói de todos!"
+ },
+ {
+  "en": "All of us believe that you'll wipe out the entire Imperial Army soon!",
+  "tr": "Todos acreditamos que logo você vai varrer o Exército Imperial inteiro!"
+ },
+ {
+  "en": "Duke, I'm no hero. I'm just a simple soldier.",
+  "tr": "Duke, não sou herói. Sou só um simples soldado."
+ },
+ {
+  "en": "To be honest with you, I'm afraid this war won't end anytime soon.",
+  "tr": "Para ser sincero, receio que esta guerra não vá acabar tão cedo."
+ },
+ {
+  "en": "I don't think our enemies are merely human. I feel like I'm fighting monsters...",
+  "tr": "Acho que nossos inimigos não são meros humanos. Sinto que luto contra monstros..."
+ },
+ {
+  "en": "They can't be beat by any normal weaponry.",
+  "tr": "Eles não podem ser vencidos por armas comuns."
+ },
+ {
+  "en": "I'm not worried, as long as we've got the greatest swordsman, Kaiser, on our side.",
+  "tr": "Não me preocupo, enquanto o maior espadachim, Kaiser, estiver do nosso lado."
+ },
+ {
+  "en": "I don't know, Duke.",
+  "tr": "Não sei, Duke."
+ },
+ {
+  "en": "Don't know what?",
+  "tr": "Não sabe o quê?"
+ },
+ {
+  "en": "I don't know what I'm fighting for.",
+  "tr": "Não sei pelo que estou lutando."
+ },
+ {
+  "en": "I've joined the Allied Forces to fight the Empire,",
+  "tr": "Entrei para as Forças Aliadas para combater o Império,"
+ },
+ {
+  "en": "but recently I've been having second thoughts...",
+  "tr": "mas ultimamente tenho tido dúvidas..."
+ },
+ {
+  "en": "Things aren't simple as I thought they'd be.",
+  "tr": "As coisas não são tão simples quanto eu pensava."
+ },
+ {
+  "en": "Is it because of that arrogant royal family and those noblemen?",
+  "tr": "É por causa daquela família real arrogante e daqueles nobres?"
+ },
+ {
+  "en": "They're just afraid of you becoming more powerful than them!",
+  "tr": "Eles só têm medo de você ficar mais poderoso que eles!"
+ },
+ {
+  "en": "Those idiots don't know we're fighting for them.",
+  "tr": "Esses idiotas não sabem que lutamos por eles."
+ },
+ {
+  "en": "Sorry. It's just that those boneheaded nobles make me sick.",
+  "tr": "Desculpe. É que esses nobres cabeças-duras me dão nojo."
+ },
+ {
+  "en": "Watch what you say, Duke. You could be executed for treachery.",
+  "tr": "Cuidado com o que diz, Duke. Pode ser executado por traição."
+ },
+ {
+  "en": "Now is not a good time to speak your mind so freely.",
+  "tr": "Agora não é hora de falar o que pensa tão livremente."
+ },
+ {
+  "en": "Yes, sir!",
+  "tr": "Sim, senhor!"
+ },
+ {
+  "en": "I'll be careful!",
+  "tr": "Vou tomar cuidado!"
+ },
+ {
+  "en": "Captain Kaiser...",
+  "tr": "Capitão Kaiser..."
+ },
+ {
+  "en": "Hey Duke, are you okay?",
+  "tr": "Ei, Duke, você está bem?"
+ },
+ {
+  "en": "Ah... Where am I...?",
+  "tr": "Ah... Onde estou...?"
+ },
+ {
+  "en": "I think you fainted from hunger.",
+  "tr": "Acho que você desmaiou de fome."
+ },
+ {
+  "en": "Here, eat this. It's just a little something I cooked up.",
+  "tr": "Tome, coma isto. É só uma coisinha que eu preparei."
+ },
+ {
+  "en": "Come on, try it. I'm sure you'll love it!",
+  "tr": "Vamos, prove. Tenho certeza de que vai adorar!"
+ },
+ {
+  "en": "Alright then...",
+  "tr": "Tudo bem, então..."
+ },
+ {
+  "en": "Say, it's good. Isn't it?",
+  "tr": "E aí, está bom, né?"
+ },
+ {
+  "en": "I used to be the best cook in town, you know!",
+  "tr": "Eu era o melhor cozinheiro da cidade, sabia?"
+ },
+ {
+  "en": "People had to make a reservation a month in advance to enjoy my cooking. Ha ha ha!",
+  "tr": "O pessoal reservava com um mês de antecedência pra provar minha comida. Ha ha ha!"
+ },
+ {
+  "en": "Yeah, I can tell.",
+  "tr": "É, dá pra perceber."
+ },
+ {
+  "en": "When this is over, I want to go back home and open my own restaurant.",
+  "tr": "Quando isso acabar, quero voltar pra casa e abrir meu próprio restaurante."
+ },
+ {
+  "en": "It'll be a huge success, I guarantee it! Ha ha ha!",
+  "tr": "Vai ser um sucesso enorme, eu garanto! Ha ha ha!"
+ },
+ {
+  "en": "If you come, I'll make sure you have whatever you want, even without a reservation.",
+  "tr": "Se você for, garanto que terá o que quiser, mesmo sem reserva."
+ },
+ {
+  "en": "You should be honored!",
+  "tr": "Sinta-se honrado!"
+ },
+ {
+  "en": "Well, I don't know.",
+  "tr": "Bom, não sei."
+ },
+ {
+  "en": "I don't think this war will end anytime soon.",
+  "tr": "Não acho que esta guerra vá acabar tão cedo."
+ },
+ {
+  "en": "Sigh... I guess you're right.",
+  "tr": "Suspiro... Acho que você tem razão."
+ },
+ {
+  "en": "How dare you intrude upon my territory?",
+  "tr": "Como ousa invadir meu território?"
+ },
+ {
+  "en": "Hmpf. This isn't going to be easy.",
+  "tr": "Hmpf. Isso não vai ser fácil."
+ },
+ {
+  "en": "Let's get this over with. You're in my way!",
+  "tr": "Vamos acabar logo com isso. Você está no meu caminho!"
+ },
+ {
+  "en": "*Giggle Giggle* You must have a death wish. So be it!",
+  "tr": "*Risadinha* Você deve querer morrer. Que assim seja!"
+ },
+ {
+  "en": "This must be the Life Plant.",
+  "tr": "Esta deve ser a Planta da Vida."
+ },
+ {
+  "en": "I really hope this will save Urpa.",
+  "tr": "Espero mesmo que isso salve o Urpa."
+ },
+ {
+  "en": "We'll see soon enough. Let's go back for now.",
+  "tr": "Logo veremos. Vamos voltar por enquanto."
+ },
+ {
+  "en": "Here's the Life Plant.",
+  "tr": "Aqui está a Planta da Vida."
+ },
+ {
+  "en": "Thank you.",
+  "tr": "Obrigada."
+ },
+ {
+  "en": "Don't mention it.",
+  "tr": "Não há de quê."
+ },
+ {
+  "en": "We just did what we had to do.",
+  "tr": "Só fizemos o que tínhamos que fazer."
+ },
+ {
+  "en": "Hey, don't hesitate to ask if you ever need anything, okay? I'm here for you.",
+  "tr": "Ei, se precisar de algo, não hesite em pedir, tá? Estou aqui por você."
+ },
+ {
+  "en": "Thank you. I'd better bring this to Urpa.",
+  "tr": "Obrigada. É melhor eu levar isto ao Urpa."
+ },
+ {
+  "en": "Hrm...",
+  "tr": "Hum..."
+ },
+ {
+  "en": "You talk too much, though you don't look like you would.",
+  "tr": "Você fala demais, embora não pareça."
+ },
+ {
+  "en": "Do I? Ha ha ha!",
+  "tr": "Falo? Ha ha ha!"
+ },
+ {
+  "en": "Okay, my job here is done. I better get moving.",
+  "tr": "Bom, meu trabalho aqui acabou. É melhor eu ir."
+ },
+ {
+  "en": "Hey!",
+  "tr": "Ei!"
+ },
+ {
+  "en": "Were you going to leave without saying goodbye?",
+  "tr": "Ia embora sem se despedir?"
+ },
+ {
+  "en": "I just didn't want to bother anyone...",
+  "tr": "Só não queria incomodar ninguém..."
+ },
+ {
+  "en": "I wanted to say thank you, Duke. You've saved Urpa's life.",
+  "tr": "Eu queria te agradecer, Duke. Você salvou a vida do Urpa."
+ },
+ {
+  "en": "He must be very important to you.",
+  "tr": "Ele deve ser muito importante para você."
+ },
+ {
+  "en": "Urpa is the greatest sage and mage of Peona Kingdom.",
+  "tr": "Urpa é o maior sábio e mago do Reino de Peona."
+ },
+ {
+  "en": "He was also my father's most faithful retainer. He treated me like his own daughter when I was young.",
+  "tr": "Também era o servo mais fiel do meu pai. Me tratava como filha quando eu era pequena."
+ },
+ {
+  "en": "He was captured by the Imperial Army when they invaded us...",
+  "tr": "Ele foi capturado pelo Exército Imperial quando nos invadiram..."
+ },
+ {
+  "en": "I'm sorry.",
+  "tr": "Sinto muito."
+ },
+ {
+  "en": "Can't you stay with us and fight the Empire?",
+  "tr": "Você não pode ficar conosco e lutar contra o Império?"
+ },
+ {
+  "en": "You guys are reckless.",
+  "tr": "Vocês são imprudentes."
+ },
+ {
+  "en": "I can't get involved with that kind of trouble right now.",
+  "tr": "Não posso me meter nesse tipo de encrenca agora."
+ },
+ {
+  "en": "Who are you if you don't mind me asking?",
+  "tr": "Quem é você, se não se importa que eu pergunte?"
+ },
+ {
+  "en": "What is it that you want to do?",
+  "tr": "O que é que você quer fazer?"
+ },
+ {
+  "en": "I don't like talking about myself.",
+  "tr": "Não gosto de falar de mim."
+ },
+ {
+  "en": "I can understand...",
+  "tr": "Eu entendo..."
+ },
+ {
+  "en": "Your Highness!",
+  "tr": "Alteza!"
+ },
+ {
+  "en": "Oh, pardon me if I'm interrupting.",
+  "tr": "Oh, perdoe-me se estou interrompendo."
+ },
+ {
+  "en": "Urpa, I didn't know you were awake. Are you okay?",
+  "tr": "Urpa, não sabia que estava acordado. Você está bem?"
+ },
+ {
+  "en": "Thanks to the Life Plant, I've never felt better!",
+  "tr": "Graças à Planta da Vida, nunca me senti melhor!"
+ },
+ {
+  "en": "I feel like I'm bursting with energy! In fact, I feel so young, I want to go on a date with a beautiful young lady!",
+  "tr": "Estou transbordando de energia! Me sinto tão jovem que quero sair com uma bela moça!"
+ },
+ {
+  "en": "You know anyone?",
+  "tr": "Conhece alguma?"
+ },
+ {
+  "en": "Urpa...",
+  "tr": "Urpa..."
+ },
+ {
+  "en": "I'm glad you're okay.",
+  "tr": "Fico feliz que esteja bem."
+ },
+ {
+  "en": "Oh, this must be the person",
+  "tr": "Oh, esta deve ser a pessoa"
+ },
+ {
+  "en": "whom you've met in the prison.",
+  "tr": "que você conheceu na prisão."
+ },
+ {
+  "en": "Yes.",
+  "tr": "Sim."
+ },
+ {
+  "en": "Wait, are you...?",
+  "tr": "Espere, você é...?"
+ },
+ {
+  "en": "Something's not quite right. I'm sense this darkness from within you!",
+  "tr": "Há algo errado. Sinto uma escuridão dentro de você!"
+ },
+ {
+  "en": "Wh-what?",
+  "tr": "O-o quê?"
+ },
+ {
+  "en": "Urpa, what are you talking about?",
+  "tr": "Urpa, do que está falando?"
+ },
+ {
+  "en": "Who are you?",
+  "tr": "Quem é você?"
+ },
+ {
+  "en": "Are you from the Empire?",
+  "tr": "Você é do Império?"
+ },
+ {
+  "en": "Please stop, Urpa!",
+  "tr": "Pare, por favor, Urpa!"
+ },
+ {
+  "en": "He saved your life!",
+  "tr": "Ele salvou sua vida!"
+ },
+ {
+  "en": "*Sweat* I'm sorry, Your Highness.",
+  "tr": "*Suor* Perdão, Alteza."
+ },
+ {
+  "en": "Perhaps I'm not as well as I thought.",
+  "tr": "Talvez eu não esteja tão bem quanto pensava."
+ },
+ {
+  "en": "I must be hallucinating.",
+  "tr": "Devo estar alucinando."
+ },
+ {
+  "en": "I'm sorry, Duke. Please accept my apology.",
+  "tr": "Desculpe, Duke. Aceite minhas desculpas, por favor."
+ },
+ {
+  "en": "You don't have to apologize.",
+  "tr": "Não precisa se desculpar."
+ },
+ {
+  "en": "I'd better go now.",
+  "tr": "É melhor eu ir agora."
+ },
+ {
+  "en": "Why don't you stay for the night and leave in the morning? I won't ask you to stay any longer.",
+  "tr": "Por que não passa a noite e parte de manhã? Não vou pedir que fique mais."
+ },
+ {
+  "en": "That's fine. Good night.",
+  "tr": "Tudo bem. Boa noite."
+ },
+ {
+  "en": "Good night...",
+  "tr": "Boa noite..."
+ },
+ {
+  "en": "Demons? Dark Knights?",
+  "tr": "Demônios? Cavaleiros Sombrios?"
+ },
+ {
+  "en": "Yes, Dark Knights are a new race of humans whose spirit has been replaced by that of a demon.",
+  "tr": "Sim, Cavaleiros Sombrios são uma nova raça de humanos cujo espírito foi trocado pelo de um demônio."
+ },
+ {
+  "en": "Most people die before the demons take over their mind, but...",
+  "tr": "A maioria morre antes de os demônios dominarem sua mente, mas..."
+ },
+ {
+  "en": "Some of them survive and return to this world as a whole new race,",
+  "tr": "Alguns sobrevivem e voltam a este mundo como uma raça totalmente nova,"
+ },
+ {
+  "en": "but it's their fate to become monsters from the inside out.",
+  "tr": "mas seu destino é virar monstros de dentro para fora."
+ },
+ {
+  "en": "Are you saying you're sensing the same darkness from Duke?",
+  "tr": "Está dizendo que sente a mesma escuridão no Duke?"
+ },
+ {
+  "en": "Yes, but somehow his spirit is protected by something stronger than demon that's trying to corrupt him.",
+  "tr": "Sim, mas de algum modo o espírito dele é protegido por algo mais forte que o demônio que tenta corrompê-lo."
+ },
+ {
+  "en": "I want to know who he is",
+  "tr": "Quero saber quem ele é"
+ },
+ {
+  "en": "and how his spirit can resist the demon inside him.",
+  "tr": "e como o espírito dele resiste ao demônio interior."
+ },
+ {
+  "en": "I see...",
+  "tr": "Entendo..."
+ },
+ {
+  "en": "But Duke helped us.",
+  "tr": "Mas o Duke nos ajudou."
+ },
+ {
+  "en": "I don't think he's a bad person.",
+  "tr": "Não acho que ele seja uma má pessoa."
+ },
+ {
+  "en": "Yes, I'm sure of it. I can tell from his eyes.",
+  "tr": "Sim, tenho certeza. Dá pra ver nos olhos dele."
+ },
+ {
+  "en": "Maybe you're right,",
+  "tr": "Talvez tenha razão,"
+ },
+ {
+  "en": "but I want you to be careful, Your Highness.",
+  "tr": "mas quero que tenha cuidado, Alteza."
+ },
+ {
+  "en": "Don't worry, Urpa.",
+  "tr": "Não se preocupe, Urpa."
+ },
+ {
+  "en": "It's time to say goodbye.",
+  "tr": "É hora de dizer adeus."
+ },
+ {
+  "en": "Hey, come back whenever you have a craving for my food!",
+  "tr": "Ei, volte sempre que bater vontade da minha comida!"
+ },
+ {
+  "en": "I guess I'm already used to having you around. I feel kind of sad...",
+  "tr": "Acho que já me acostumei com você por aqui. Fico meio triste..."
+ },
+ {
+  "en": "*Tears*",
+  "tr": "*Lágrimas*"
+ },
+ {
+  "en": "Tamur, you're an embarrassment!",
+  "tr": "Tamur, você é uma vergonha!"
+ },
+ {
+  "en": "I'd like to have a friendly match with you when we meet again.",
+  "tr": "Quero ter um duelo amistoso com você quando nos reencontrarmos."
+ },
+ {
+  "en": "If I'm still alive, I mean.",
+  "tr": "Se eu ainda estiver vivo, quero dizer."
+ },
+ {
+  "en": "What's this? I can't believe you guys are getting so sentimental over this guy!",
+  "tr": "O que é isso? Não acredito que vocês estão tão sentimentais por esse cara!"
+ },
+ {
+  "en": "Hey, young man.",
+  "tr": "Ei, rapaz."
+ },
+ {
+  "en": "I get the feeling that we'll meet again.",
+  "tr": "Tenho a sensação de que nos veremos de novo."
+ },
+ {
+  "en": "If you don't mind, would you tell me where you're going?",
+  "tr": "Se não se importa, poderia me dizer para onde vai?"
+ },
+ {
+  "en": "Bergheim.",
+  "tr": "Bergheim."
+ },
+ {
+  "en": "I'm going back home.",
+  "tr": "Vou voltar para casa."
+ },
+ {
+  "en": "It's been seven years, but this place looks the same as I remember.",
+  "tr": "Faz sete anos, mas este lugar está igual ao que lembro."
+ },
+ {
+  "en": "I wonder how Raina is doing...",
+  "tr": "Como será que a Raina está..."
+ },
+ {
+  "en": "Hey, you're not a resident here, are you?",
+  "tr": "Ei, você não é morador daqui, é?"
+ },
+ {
+  "en": "Why do you ask?",
+  "tr": "Por que pergunta?"
+ },
+ {
+  "en": "You look suspicious. What are you?",
+  "tr": "Você parece suspeito. O que você é?"
+ },
+ {
+  "en": "I'm just a traveller.",
+  "tr": "Sou só um viajante."
+ },
+ {
+  "en": "We've got intelligence that some of the villagers are assisting the resistance force.",
+  "tr": "Temos informações de que alguns aldeões ajudam a força da resistência."
+ },
+ {
+  "en": "If you don't want any trouble, then you'll cooperate with us.",
+  "tr": "Se não quer encrenca, vai cooperar conosco."
+ },
+ {
+  "en": "Look at this picture. Do you know her?",
+  "tr": "Olhe esta imagem. Você a conhece?"
+ },
+ {
+  "en": "(Oh no, it's Raina...!)",
+  "tr": "(Ah, não, é a Raina...!)"
+ },
+ {
+  "en": "Who is she?",
+  "tr": "Quem é ela?"
+ },
+ {
+  "en": "That's none of your business. Just tell me if you know her!",
+  "tr": "Não é da sua conta. Só diga se a conhece!"
+ },
+ {
+  "en": "I... I haven't seen her before.",
+  "tr": "Eu... eu nunca a vi antes."
+ },
+ {
+  "en": "Why are you stuttering? Are you hiding something?",
+  "tr": "Por que está gaguejando? Está escondendo algo?"
+ },
+ {
+  "en": "No, I've never been in this village before!",
+  "tr": "Não, nunca estive nesta vila antes!"
+ },
+ {
+  "en": "What's going on?",
+  "tr": "O que está acontecendo?"
+ },
+ {
+  "en": "Good day, sir! We're in the middle of investigating this suspicious person!",
+  "tr": "Bom dia, senhor! Estamos investigando esta pessoa suspeita!"
+ },
+ {
+  "en": "Let me see...",
+  "tr": "Deixe-me ver..."
+ },
+ {
+  "en": "He doesn't look suspicious to me.",
+  "tr": "Ele não me parece suspeito."
+ },
+ {
+  "en": "He seems pretty harmless, actually. Maybe even the timid type.",
+  "tr": "Parece bem inofensivo, na verdade. Talvez até do tipo tímido."
+ },
+ {
+  "en": "Well, I haven't seen him before, so...",
+  "tr": "Bom, eu nunca o vi antes, então..."
+ },
+ {
+  "en": "Boy, you're helpless.",
+  "tr": "Rapaz, você é um caso perdido."
+ },
+ {
+  "en": "Soldiers like you are the reason why I never get promoted!",
+  "tr": "Soldados como você são o motivo de eu nunca ser promovido!"
+ },
+ {
+  "en": "Sorry, sir!",
+  "tr": "Desculpe, senhor!"
+ },
+ {
+  "en": "My life is already miserable as it is, thanks to Kaiser. That guy's really on a roll these days.",
+  "tr": "Minha vida já é bem miserável, graças ao Kaiser. Esse cara está com tudo ultimamente."
+ },
+ {
+  "en": "So don't get me angry, got it?",
+  "tr": "Então não me irrite, entendeu?"
+ },
+ {
+  "en": "Hey, you!",
+  "tr": "Ei, você!"
+ },
+ {
+  "en": "Do you see? He's so scared that he can't even answer me. Ha ha ha!",
+  "tr": "Viu? Está tão assustado que nem consegue me responder. Ha ha ha!"
+ },
+ {
+  "en": "Well, that's a good thing. I want everyone to fear me!",
+  "tr": "Bom, isso é ótimo. Quero que todos me temam!"
+ },
+ {
+  "en": "You're right, sir!",
+  "tr": "Tem razão, senhor!"
+ },
+ {
+  "en": "After all, I'm the only one in the world who knocked down Kaiser.",
+  "tr": "Afinal, sou o único no mundo que derrubou o Kaiser."
+ },
+ {
+  "en": "Did I tell you about the fight between Kaiser and me?",
+  "tr": "Já contei da luta entre mim e o Kaiser?"
+ },
+ {
+  "en": "Yes, sir! Amazing, sir!",
+  "tr": "Sim, senhor! Incrível, senhor!"
+ },
+ {
+  "en": "(I've heard this story a hundred times...)",
+  "tr": "(Já ouvi essa história cem vezes...)"
+ },
+ {
+  "en": "Yes, Kaiser knelt before me, begging for his life. He was crying like a baby.",
+  "tr": "Sim, o Kaiser se ajoelhou diante de mim, implorando pela vida. Chorava feito um bebê."
+ },
+ {
+  "en": "That's why I didn't finish him off. *Giggle Giggle*",
+  "tr": "Por isso não acabei com ele. *Risadinha*"
+ },
+ {
+  "en": "He even looks like a girl, with that long hair of his. Ha ha ha!",
+  "tr": "Ele até parece uma garota, com aquele cabelo comprido. Ha ha ha!"
+ },
+ {
+  "en": "No one would survive my wrath, so never make me angry. You got it?",
+  "tr": "Ninguém sobreviveria à minha ira, então nunca me irrite. Entendeu?"
+ },
+ {
+  "en": "Yes, you're invincible!",
+  "tr": "Sim, o senhor é invencível!"
+ },
+ {
+  "en": "Ha ha ha!",
+  "tr": "Ha ha ha!"
+ },
+ {
+  "en": "I'd better move on now.",
+  "tr": "É melhor eu seguir em frente."
+ },
+ {
+  "en": "Ah, wait!",
+  "tr": "Ah, espere!"
+ },
+ {
+  "en": "Did you find her yet?",
+  "tr": "Já a encontraram?"
+ },
+ {
+  "en": "Not yet, sir...",
+  "tr": "Ainda não, senhor..."
+ },
+ {
+  "en": "Oh, my goddess Raina!",
+  "tr": "Oh, minha deusa Raina!"
+ },
+ {
+  "en": "Why can't she accept my love?",
+  "tr": "Por que ela não aceita meu amor?"
+ },
+ {
+  "en": "Perhaps she thinks she's unworthy of my handsome looks...",
+  "tr": "Talvez ela se ache indigna da minha beleza..."
+ },
+ {
+  "en": "Heh...",
+  "tr": "Heh..."
+ },
+ {
+  "en": "Who just laughed? Who was it?",
+  "tr": "Quem riu agora? Quem foi?"
+ },
+ {
+  "en": "No one, sir!",
+  "tr": "Ninguém, senhor!"
+ },
+ {
+  "en": "Find her before the end of the month or I'll kill you both! Got it?",
+  "tr": "Achem-na antes do fim do mês ou mato vocês dois! Entenderam?"
+ },
+ {
+  "en": "Now, hold down the fort!",
+  "tr": "Agora, guardem o posto!"
+ },
+ {
+  "en": "I'd run away if I were her.",
+  "tr": "Eu fugiria se fosse ela."
+ },
+ {
+  "en": "I feel sorry for her, being targeted by our captain.",
+  "tr": "Tenho pena dela, sendo o alvo do nosso capitão."
+ },
+ {
+  "en": "Hey! Tell us if you see anything suspicious, alright?",
+  "tr": "Ei! Avise se vir algo suspeito, certo?"
+ },
+ {
+  "en": "Okay.",
+  "tr": "Certo."
+ },
+ {
+  "en": "Are you... Duke?",
+  "tr": "Você é... o Duke?"
+ },
+ {
+  "en": "Pierre?",
+  "tr": "Pierre?"
+ },
+ {
+  "en": "Wow, Duke! You've grown so much, I didn't even recognize you. It's been at least seven years, hasn't it?",
+  "tr": "Uau, Duke! Você cresceu tanto que nem te reconheci. Faz pelo menos sete anos, não?"
+ },
+ {
+  "en": "Welcome back home.",
+  "tr": "Bem-vindo de volta."
+ },
+ {
+  "en": "What happened to the village?",
+  "tr": "O que aconteceu com a vila?"
+ },
+ {
+  "en": "Oh, let me tell you.",
+  "tr": "Ah, deixe-me contar."
+ },
+ {
+  "en": "They took away everyone who refused to convert to the Amon Order.",
+  "tr": "Levaram todos que se recusaram a se converter à Ordem de Amon."
+ },
+ {
+  "en": "People are saying that those who refuse end up becoming being used in strange experiments.",
+  "tr": "Dizem que quem se recusa acaba sendo usado em experimentos estranhos."
+ },
+ {
+  "en": "What about Raina?",
+  "tr": "E a Raina?"
+ },
+ {
+  "en": "I met some Imperial Soldiers asking about Raina.",
+  "tr": "Encontrei uns Soldados Imperiais perguntando pela Raina."
+ },
+ {
+  "en": "Ah... Raina is...",
+  "tr": "Ah... A Raina está..."
+ },
+ {
+  "en": "I've heard she fled to the Refuge Camp deep inside the Berwin Woodlands.",
+  "tr": "Ouvi dizer que ela fugiu para o Acampamento Refúgio, no fundo do Bosque de Berwin."
+ },
+ {
+  "en": "The Refuge Camp is safe from the Imperial Army since it's surrounded by dangerous monsters.",
+  "tr": "O Acampamento Refúgio está a salvo do Exército Imperial, pois é cercado de monstros perigosos."
+ },
+ {
+  "en": "I hope she's still alive.",
+  "tr": "Espero que ela ainda esteja viva."
+ },
+ {
+  "en": "Thanks for letting me know, Pierre.",
+  "tr": "Obrigado por me avisar, Pierre."
+ },
+ {
+  "en": "Hey, why don't you inside. They might take you away if you stay outside for too long.",
+  "tr": "Ei, por que não entra? Podem te levar se ficar muito tempo aqui fora."
+ },
+ {
+  "en": "Thanks, Pierre!",
+  "tr": "Valeu, Pierre!"
+ },
+ {
+  "en": "Hey, kid!",
+  "tr": "Ei, garoto!"
+ },
+ {
+  "en": "Wha-? Who the heck are you?",
+  "tr": "Hã? Quem diabos é você?"
+ },
+ {
+  "en": "And don't call me kid.",
+  "tr": "E não me chame de garoto."
+ },
+ {
+  "en": "My name's Bock!",
+  "tr": "Meu nome é Bock!"
+ },
+ {
+  "en": "Do you know Raina?",
+  "tr": "Você conhece a Raina?"
+ },
+ {
+  "en": "Raina?",
+  "tr": "Raina?"
+ },
+ {
+  "en": "Yeah. Who wants to know?",
+  "tr": "É. Quem quer saber?"
+ },
+ {
+  "en": "You're not one of those guys trying to take her away, huh?",
+  "tr": "Você não é um daqueles caras que querem levá-la embora, né?"
+ },
+ {
+  "en": "No, I'm her friend.",
+  "tr": "Não, sou amigo dela."
+ },
+ {
+  "en": "Yeah? How am I supposed to believe you?",
+  "tr": "É? E como vou acreditar em você?"
+ },
+ {
+  "en": "Come on, I don't have time for games!",
+  "tr": "Vamos, não tenho tempo pra brincadeira!"
+ },
+ {
+  "en": "Tell me where Raina is!",
+  "tr": "Diga onde está a Raina!"
+ },
+ {
+  "en": "No-!",
+  "tr": "Não-!"
+ },
+ {
+  "en": "I'm gonna marry her when I grow up!",
+  "tr": "Vou me casar com ela quando crescer!"
+ },
+ {
+  "en": "I won't let you take her away!",
+  "tr": "Não vou deixar você levá-la!"
+ },
+ {
+  "en": "I just told you I'm her friend.",
+  "tr": "Acabei de dizer que sou amigo dela."
+ },
+ {
+  "en": "Then prove it!",
+  "tr": "Então prove!"
+ },
+ {
+  "en": "Prove it?",
+  "tr": "Provar?"
+ },
+ {
+  "en": "I knew you couldn't!",
+  "tr": "Eu sabia que não conseguiria!"
+ },
+ {
+  "en": "Help, help!",
+  "tr": "Socorro, socorro!"
+ },
+ {
+  "en": "Miko, what's wrong?",
+  "tr": "Miko, o que houve?"
+ },
+ {
+  "en": "Raina! Raina is sick!",
+  "tr": "A Raina! A Raina está doente!"
+ },
+ {
+  "en": "What? What happened?",
+  "tr": "O quê? O que aconteceu?"
+ },
+ {
+  "en": "She wanted the mushrooms in the cave to help the people who were sick, and...",
+  "tr": "Ela queria os cogumelos da caverna pra ajudar os doentes, e..."
+ },
+ {
+  "en": "She was stung by a scorpion!",
+  "tr": "Ela foi picada por um escorpião!"
+ },
+ {
+  "en": "Wh-what? Where is she?",
+  "tr": "O-o quê? Onde ela está?"
+ },
+ {
+  "en": "In the Mushroom Cave at South Savanna. Wait, who's this guy?",
+  "tr": "Na Caverna dos Cogumelos, na Savana do Sul. Espera, quem é esse cara?"
+ },
+ {
+  "en": "We can't waste time! Let's go!",
+  "tr": "Não podemos perder tempo! Vamos!"
+ },
+ {
+  "en": "Raina!",
+  "tr": "Raina!"
+ },
+ {
+  "en": "Wake up, Raina!",
+  "tr": "Acorde, Raina!"
+ },
+ {
+  "en": "Duke...?",
+  "tr": "Duke...?"
+ },
+ {
+  "en": "Hey, you recognize me?",
+  "tr": "Ei, você me reconhece?"
+ },
+ {
+  "en": "Is this a dream? I feel dizzy...",
+  "tr": "Isto é um sonho? Estou tonta..."
+ },
+ {
+  "en": "Captain, there they are!",
+  "tr": "Capitão, lá estão eles!"
+ },
+ {
+  "en": "Oh, Raina! What happened to you?",
+  "tr": "Oh, Raina! O que fizeram com você?"
+ },
+ {
+  "en": "You!",
+  "tr": "Você!"
+ },
+ {
+  "en": "What have you done to my Raina?",
+  "tr": "O que fez com a minha Raina?"
+ },
+ {
+  "en": "This is unforgivable!",
+  "tr": "Isso é imperdoável!"
+ },
+ {
+  "en": "Prepare to meet death by my sword of judgment!",
+  "tr": "Prepare-se para a morte pela minha espada do julgamento!"
+ },
+ {
+  "en": "Oh no, it's... My back! I strained my back yesterday...",
+  "tr": "Ah, não, é... Minhas costas! Distendi as costas ontem..."
+ },
+ {
+  "en": "Captain, are you okay?",
+  "tr": "Capitão, o senhor está bem?"
+ },
+ {
+  "en": "Geez, lay off!",
+  "tr": "Credo, me deixe!"
+ },
+ {
+  "en": "I'm fine!",
+  "tr": "Estou ótimo!"
+ },
+ {
+  "en": "Ah, so distracted. It must be because of that urgent paperwork I left at the office.",
+  "tr": "Ah, que distração. Deve ser aquela papelada urgente que deixei no escritório."
+ },
+ {
+  "en": "Let's go!",
+  "tr": "Vamos!"
+ },
+ {
+  "en": "But Captain, are we going to leave him alone?",
+  "tr": "Mas, Capitão, vamos deixá-lo assim?"
+ },
+ {
+  "en": "You dare question my judgment?",
+  "tr": "Ousa questionar meu julgamento?"
+ },
+ {
+  "en": "Everything must be done in the right order.",
+  "tr": "Tudo deve ser feito na ordem certa."
+ },
+ {
+  "en": "Right now, that paperwork is more important than him.",
+  "tr": "Agora, aquela papelada é mais importante que ele."
+ },
+ {
+  "en": "Listen, you ugly fiend.",
+  "tr": "Escute aqui, seu monstro feioso."
+ },
+ {
+  "en": "You got lucky today!",
+  "tr": "Você teve sorte hoje!"
+ },
+ {
+  "en": "Raina, wake up!",
+  "tr": "Raina, acorde!"
+ },
+ {
+  "en": "This isn't good. We should get her to the Refuge Camp!",
+  "tr": "Isso não é bom. Devemos levá-la ao Acampamento Refúgio!"
+ },
+ {
+  "en": "How's Raina?",
+  "tr": "Como está a Raina?"
+ },
+ {
+  "en": "The scorpion's venom is spreading throughout her entire body.",
+  "tr": "O veneno do escorpião está se espalhando pelo corpo todo."
+ },
+ {
+  "en": "Sigh... She was such a good girl...",
+  "tr": "Suspiro... Ela era uma moça tão boa..."
+ },
+ {
+  "en": "Come on! Why can't you do something?",
+  "tr": "Vamos! Por que não pode fazer nada?"
+ },
+ {
+  "en": "I did, and it's a miracle that she's still alive.",
+  "tr": "Eu fiz, e é um milagre que ela ainda esteja viva."
+ },
+ {
+  "en": "You should be by her side while there's still time...",
+  "tr": "Fique ao lado dela enquanto ainda há tempo..."
+ },
+ {
+  "en": "No, no way!",
+  "tr": "Não, de jeito nenhum!"
+ },
+ {
+  "en": "Hey Duke, you came back!",
+  "tr": "Ei, Duke, você voltou!"
+ },
+ {
+  "en": "My friend Raina is dying. She was poisoned by a scorpion.",
+  "tr": "Minha amiga Raina está morrendo. Foi envenenada por um escorpião."
+ },
+ {
+  "en": "Scorpion venom?! That's not good...",
+  "tr": "Veneno de escorpião?! Isso não é bom..."
+ },
+ {
+  "en": "Wait, we can save her!",
+  "tr": "Espere, podemos salvá-la!"
+ },
+ {
+  "en": "How? Tell me!",
+  "tr": "Como? Me diga!"
+ },
+ {
+  "en": "Calm down, young man.",
+  "tr": "Calma, rapaz."
+ },
+ {
+  "en": "Poison can be treated by stronger poison,",
+  "tr": "Veneno se trata com um veneno mais forte,"
+ },
+ {
+  "en": "just like how a more beautiful woman can mend a heart broken by a lesser beautiful woman.",
+  "tr": "assim como uma mulher mais bela cura um coração partido por uma menos bela."
+ },
+ {
+  "en": "Stop babbling and get to the point!",
+  "tr": "Pare de tagarelar e vá direto ao ponto!"
+ },
+ {
+  "en": "Calm down, I'm getting there.",
+  "tr": "Calma, já estou chegando lá."
+ },
+ {
+  "en": "I'm just trying to help you understand the principle.",
+  "tr": "Só quero que entenda o princípio."
+ },
+ {
+  "en": "Basically, there's only one treatment for your friend: you need the venom of Salas, the king of poison!",
+  "tr": "Basicamente, só há um tratamento para sua amiga: o veneno de Salas, o rei dos venenos!"
+ },
+ {
+  "en": "Salas Venom!",
+  "tr": "Veneno de Salas!"
+ },
+ {
+  "en": "That's right, Salas Venom. It's so deadly that it can kill a thousand men with just a single drop.",
+  "tr": "Isso mesmo, Veneno de Salas. É tão letal que uma única gota mata mil homens."
+ },
+ {
+  "en": "Fortunately there's a Salas Lair not far away from here.",
+  "tr": "Felizmente há um Covil de Salas não muito longe daqui."
+ },
+ {
+  "en": "Where is it?",
+  "tr": "Onde fica?"
+ },
+ {
+  "en": "North of the forest, I think.",
+  "tr": "Ao norte da floresta, eu acho."
+ },
+ {
+  "en": "Crystal, please take care of Raina while I'm gone.",
+  "tr": "Crystal, cuide da Raina enquanto eu estiver fora, por favor."
+ },
+ {
+  "en": "Don't worry!",
+  "tr": "Não se preocupe!"
+ },
+ {
+  "en": "Come with me, Duke!",
+  "tr": "Venha comigo, Duke!"
+ },
+ {
+  "en": "*Pant Pant* I can't breathe!",
+  "tr": "*Arf Arf* Não consigo respirar!"
+ },
+ {
+  "en": "I can't walk any further!",
+  "tr": "Não consigo andar mais!"
+ },
+ {
+  "en": "Hey, maybe we should rest a bit, right?",
+  "tr": "Ei, talvez devêssemos descansar um pouco, né?"
+ },
+ {
+  "en": "Oh, come on!",
+  "tr": "Ah, qual é!"
+ },
+ {
+  "en": "We don't have time to waste!",
+  "tr": "Não temos tempo a perder!"
+ },
+ {
+  "en": "We've run for 6 hours straight!",
+  "tr": "Corremos 6 horas sem parar!"
+ },
+ {
+  "en": "Fine. You rest. I'm going!",
+  "tr": "Tudo bem. Descanse. Eu vou!"
+ },
+ {
+  "en": "Argh, okay.",
+  "tr": "Argh, tá bom."
+ },
+ {
+  "en": "Go ahead. I'll follow you as soon as I can!",
+  "tr": "Pode ir. Eu te sigo assim que puder!"
+ },
+ {
+  "en": "That must be the Salas.",
+  "tr": "Aquele deve ser o Salas."
+ },
+ {
+  "en": "I'm sorry, but I need your venom.",
+  "tr": "Desculpe, mas preciso do seu veneno."
+ },
+ {
+  "en": "Grr!",
+  "tr": "Grr!"
+ },
+ {
+  "en": "I've got the venom glands. Let's go!",
+  "tr": "Peguei as glândulas de veneno. Vamos!"
+ },
+ {
+  "en": "It's you! It seems we meet again.",
+  "tr": "É você! Parece que nos encontramos de novo."
+ },
+ {
+  "en": "What is it now?",
+  "tr": "O que foi agora?"
+ },
+ {
+  "en": "You got lucky last time because I was busy, but not anymore. Prepare to die!",
+  "tr": "Você teve sorte da última vez porque eu estava ocupado, mas não mais. Prepare-se para morrer!"
+ },
+ {
+  "en": "Come on! I really don't have time for this.",
+  "tr": "Ah, qual é! Não tenho tempo pra isso."
+ },
+ {
+  "en": "Ugh... Of course... I must be suffering from food poisoning... Yes, dinner last night didn't taste right...",
+  "tr": "Ugh... Claro... Devo estar com intoxicação alimentar... Sim, o jantar de ontem estava estranho..."
+ },
+ {
+  "en": "I will be... Ugh...",
+  "tr": "Eu vou... Ugh..."
+ },
+ {
+  "en": "...Once I find a bathroom.",
+  "tr": "...Assim que achar um banheiro."
+ },
+ {
+  "en": "...What's wrong with that guy?",
+  "tr": "...Qual é o problema desse cara?"
+ },
+ {
+  "en": "Duke, did you find Salas Venom?",
+  "tr": "Duke, achou o Veneno de Salas?"
+ },
+ {
+  "en": "I just saw some Imperial soldiers running. What happened?",
+  "tr": "Acabei de ver uns soldados imperiais correndo. O que houve?"
+ },
+ {
+  "en": "It's nothing.",
+  "tr": "Não foi nada."
+ },
+ {
+  "en": "Hey, you're sweating pretty badly.",
+  "tr": "Ei, você está suando muito."
+ },
+ {
+  "en": "Are you okay?",
+  "tr": "Você está bem?"
+ },
+ {
+  "en": "I don't feel very well...",
+  "tr": "Não estou me sentindo muito bem..."
+ },
+ {
+  "en": "I think I was poisoned by Salas...",
+  "tr": "Acho que fui envenenado pelo Salas..."
+ },
+ {
+  "en": "Everything's getting kind of blurry...",
+  "tr": "Está tudo ficando meio embaçado..."
+ },
+ {
+  "en": "Duke, are you okay? Hey!",
+  "tr": "Duke, você está bem? Ei!"
+ },
+ {
+  "en": "Duke, why are you alone?",
+  "tr": "Duke, por que está sozinho?"
+ },
+ {
+  "en": "Oh, you're bruised!",
+  "tr": "Ah, você está machucado!"
+ },
+ {
+  "en": "Who did you fight this time?",
+  "tr": "Com quem brigou desta vez?"
+ },
+ {
+  "en": "It's not my fault.",
+  "tr": "Não é culpa minha."
+ },
+ {
+  "en": "They kept calling me an orphan!",
+  "tr": "Eles ficavam me chamando de órfão!"
+ },
+ {
+  "en": "Well, just ignore them.",
+  "tr": "Bom, simplesmente ignore."
+ },
+ {
+  "en": "If you keep fighting, the director will kick you out of the orphanage.",
+  "tr": "Se continuar brigando, o diretor vai te expulsar do orfanato."
+ },
+ {
+  "en": "You won't have anywhere to live!",
+  "tr": "Você não terá onde morar!"
+ },
+ {
+  "en": "I don't care!",
+  "tr": "Não me importo!"
+ },
+ {
+  "en": "I won't let anyone make fun of me!",
+  "tr": "Não vou deixar ninguém zombar de mim!"
+ },
+ {
+  "en": "You said your father was a great soldier.",
+  "tr": "Você disse que seu pai era um grande soldado."
+ },
+ {
+  "en": "He'd be ashamed of you if he saw you like this.",
+  "tr": "Ele teria vergonha de você se te visse assim."
+ },
+ {
+  "en": "He was a great soldier, alright.",
+  "tr": "Ele era um grande soldado, sim."
+ },
+ {
+  "en": "But he chose his country over me and my mom when she was sick.",
+  "tr": "Mas escolheu o país em vez de mim e da minha mãe quando ela estava doente."
+ },
+ {
+  "en": "He let her die!",
+  "tr": "Ele a deixou morrer!"
+ },
+ {
+  "en": "It's his fault that I'm an orphan!",
+  "tr": "É culpa dele eu ser órfão!"
+ },
+ {
+  "en": "Stop it, Duke!",
+  "tr": "Pare com isso, Duke!"
+ },
+ {
+  "en": "You're not alone.",
+  "tr": "Você não está sozinho."
+ },
+ {
+  "en": "That's because I'm your family.",
+  "tr": "Porque eu sou sua família."
+ },
+ {
+  "en": "No, you're not.",
+  "tr": "Não, não é."
+ },
+ {
+  "en": "Well, my dad told me...",
+  "tr": "Bom, meu pai me disse..."
+ },
+ {
+  "en": "Family isn't being related to each other. Love is what makes a family.",
+  "tr": "Família não é ter o mesmo sangue. É o amor que faz uma família."
+ },
+ {
+  "en": "Raina...",
+  "tr": "Raina..."
+ },
+ {
+  "en": "Well, let's get you cleaned up and go back in.",
+  "tr": "Bom, vamos te limpar e voltar lá pra dentro."
+ },
+ {
+  "en": "The director will be angry if he finds out what you did.",
+  "tr": "O diretor vai ficar bravo se descobrir o que você fez."
+ },
+ {
+  "en": "Alright...",
+  "tr": "Tá bom..."
+ },
+ {
+  "en": "Hey, are you awake?",
+  "tr": "Ei, você acordou?"
+ },
+ {
+  "en": "Did you know you were poisoned by Salas?",
+  "tr": "Sabia que foi envenenado pelo Salas?"
+ },
+ {
+  "en": "By the way, its venom really works... Even on itself!",
+  "tr": "Aliás, o veneno dele funciona mesmo... Até contra ele próprio!"
+ },
+ {
+  "en": "You're already cured!",
+  "tr": "Você já está curado!"
+ },
+ {
+  "en": "I thought you were going to die, you know.",
+  "tr": "Achei que você ia morrer, sabia?"
+ },
+ {
+  "en": "I got to see Raina!",
+  "tr": "Eu tenho que ver a Raina!"
+ },
+ {
+  "en": "Argh, you stubborn idiot!",
+  "tr": "Argh, seu idiota teimoso!"
+ },
+ {
+  "en": "Here, ride on my back. I'll carry you!",
+  "tr": "Tome, suba nas minhas costas. Eu te carrego!"
+ },
+ {
+  "en": "Get off! I can walk just fine!",
+  "tr": "Me larga! Consigo andar muito bem!"
+ },
+ {
+  "en": "We've got it!",
+  "tr": "Conseguimos!"
+ },
+ {
+  "en": "Good!",
+  "tr": "Ótimo!"
+ },
+ {
+  "en": "Urpa, please make the antidote!",
+  "tr": "Urpa, prepare o antídoto, por favor!"
+ },
+ {
+  "en": "Sure, give me a moment!",
+  "tr": "Claro, me dê um momento!"
+ },
+ {
+  "en": "Ah, she's out of the woods now.",
+  "tr": "Ah, agora ela está fora de perigo."
+ },
+ {
+  "en": "Her breathing is stable.",
+  "tr": "A respiração dela está estável."
+ },
+ {
+  "en": "Wow, Salas Venom is amazing!",
+  "tr": "Uau, o Veneno de Salas é incrível!"
+ },
+ {
+  "en": "It'll take a while for her to wake up, though.",
+  "tr": "Mas vai demorar um pouco para ela acordar."
+ },
+ {
+  "en": "Everyone, it's late. We should get to bed if we want to take off early tomorrow morning.",
+  "tr": "Pessoal, está tarde. Vamos dormir se quisermos partir cedo amanhã."
+ },
+ {
+  "en": "Ah, suppose I'll sleep in the women's quarters. I mean, there's not enough room with the men since Duke's around, and I've got to watch Raina, so...",
+  "tr": "Ah, acho que vou dormir no quarto das mulheres. Quer dizer, não há espaço com os homens agora que o Duke está aqui, e preciso vigiar a Raina, então..."
+ },
+ {
+  "en": "Wh-what did you say?",
+  "tr": "O-o que você disse?"
+ },
+ {
+  "en": "You old pervert! I've put up with your craziness because of Crystal, but not anymore!",
+  "tr": "Seu velho tarado! Aguentei suas loucuras por causa da Crystal, mas chega!"
+ },
+ {
+  "en": "Mention it one more time,",
+  "tr": "Fale isso mais uma vez"
+ },
+ {
+  "en": "and I'll shoot you in the head!",
+  "tr": "e eu te dou um tiro na cabeça!"
+ },
+ {
+  "en": "Whoa! I was kidding, kidding!",
+  "tr": "Opa! Era brincadeira, brincadeira!"
+ },
+ {
+  "en": "Hm. So you're here again.",
+  "tr": "Hm. Então você está aqui de novo."
+ },
+ {
+  "en": "Nice to meet you, too.",
+  "tr": "Prazer em te ver também."
+ },
+ {
+  "en": "Don't even think of staying with us for long!",
+  "tr": "Nem pense em ficar muito tempo conosco!"
+ },
+ {
+  "en": "Don't worry. I don't want to get involved with whatever you're doing.",
+  "tr": "Não se preocupe. Não quero me envolver no que vocês estão fazendo."
+ },
+ {
+  "en": "Hmm. We'll see.",
+  "tr": "Hmm. Veremos."
+ },
+ {
+  "en": "I'm worried if Raina is okay.",
+  "tr": "Estou preocupado se a Raina está bem."
+ },
+ {
+  "en": "Duke, I knew it was you.",
+  "tr": "Duke, eu sabia que era você."
+ },
+ {
+  "en": "How do you feel, Raina?",
+  "tr": "Como se sente, Raina?"
+ },
+ {
+  "en": "Much better.",
+  "tr": "Bem melhor."
+ },
+ {
+  "en": "It's been seven years, hasn't it?",
+  "tr": "Faz sete anos, não faz?"
+ },
+ {
+  "en": "Yes, seven years.",
+  "tr": "Sim, sete anos."
+ },
+ {
+  "en": "You idiot. How could you do this to me?",
+  "tr": "Seu idiota. Como pôde fazer isso comigo?"
+ },
+ {
+  "en": "Did you forget our promise already?",
+  "tr": "Já esqueceu nossa promessa?"
+ },
+ {
+  "en": "What promise?",
+  "tr": "Que promessa?"
+ },
+ {
+  "en": "...You really forgot.",
+  "tr": "...Você esqueceu mesmo."
+ },
+ {
+  "en": "You...!",
+  "tr": "Seu...!"
+ },
+ {
+  "en": "No, I remember it like it was yesterday.",
+  "tr": "Não, lembro como se fosse ontem."
+ },
+ {
+  "en": "What do you want to talk about?",
+  "tr": "Sobre o que quer falar?"
+ },
+ {
+  "en": "I've made up my mind. I'm leaving town.",
+  "tr": "Já me decidi. Vou embora da cidade."
+ },
+ {
+  "en": "Wh-what? Why?",
+  "tr": "O-o quê? Por quê?"
+ },
+ {
+  "en": "I want to join the mercenaries.",
+  "tr": "Quero me juntar aos mercenários."
+ },
+ {
+  "en": "I want to be a hero like Kaiser.",
+  "tr": "Quero ser um herói como o Kaiser."
+ },
+ {
+  "en": "Wait, you're going to join Kaiser's group? That sounds great!",
+  "tr": "Espera, vai entrar no grupo do Kaiser? Que incrível!"
+ },
+ {
+  "en": "Sure it does! I'll be a member of Kaiser's Eagle Mercenaries.",
+  "tr": "Claro que é! Serei membro dos Mercenários Águia do Kaiser."
+ },
+ {
+  "en": "You'll be a famous hero!",
+  "tr": "Você vai ser um herói famoso!"
+ },
+ {
+  "en": "That's right!",
+  "tr": "Isso mesmo!"
+ },
+ {
+  "en": "Then... promise me.",
+  "tr": "Então... me prometa."
+ },
+ {
+  "en": "Promise you what?",
+  "tr": "Prometer o quê?"
+ },
+ {
+  "en": "Promise me that you'll come back to save me when you become strong.",
+  "tr": "Prometa que vai voltar para me salvar quando ficar forte."
+ },
+ {
+  "en": "Err?",
+  "tr": "Hã?"
+ },
+ {
+  "en": "I've dreamed about it.",
+  "tr": "Eu sonhei com isso."
+ },
+ {
+  "en": "Being saved by a great hero.",
+  "tr": "Ser salva por um grande herói."
+ },
+ {
+  "en": "And I want you to be my hero.",
+  "tr": "E quero que você seja o meu herói."
+ },
+ {
+  "en": "Duke, promise me!",
+  "tr": "Duke, prometa!"
+ },
+ {
+  "en": "Okay, I promise that I'll become strong.",
+  "tr": "Tá bom, prometo que vou ficar forte."
+ },
+ {
+  "en": "Strong enough to protect you.",
+  "tr": "Forte o bastante para te proteger."
+ },
+ {
+  "en": "You've finally come back to me as a hero.",
+  "tr": "Você finalmente voltou para mim como um herói."
+ },
+ {
+  "en": "No, I'm...",
+  "tr": "Não, eu sou..."
+ },
+ {
+  "en": "Ha ha, don't be shy.",
+  "tr": "Ha ha, não seja tímido."
+ },
+ {
+  "en": "Well, I don't care, even if you're not a hero.",
+  "tr": "Bom, não me importo se você não for um herói."
+ },
+ {
+  "en": "I like you just the way you are.",
+  "tr": "Gosto de você do jeito que é."
+ },
+ {
+  "en": "I'm sorry, Raina.",
+  "tr": "Desculpe, Raina."
+ },
+ {
+  "en": "Are you going to the Ancient Ruins?",
+  "tr": "Vocês vão às Ruínas Antigas?"
+ },
+ {
+  "en": "Do you know Baramus, the leader of the Amon Order? The Empire is forcing everyone to convert and join them.",
+  "tr": "Conhece Baramus, o líder da Ordem de Amon? O Império está forçando todos a se converterem."
+ },
+ {
+  "en": "Baramus...",
+  "tr": "Baramus..."
+ },
+ {
+  "en": "Baramus is controlling his followers by planting the spirits of demons in them.",
+  "tr": "Baramus controla seus seguidores implantando neles espíritos de demônios."
+ },
+ {
+  "en": "You know that, don't you?",
+  "tr": "Você sabe disso, não sabe?"
+ },
+ {
+  "en": "Yeah. You're talking about the Dark Knights.",
+  "tr": "Sim. Está falando dos Cavaleiros Sombrios."
+ },
+ {
+  "en": "And those demons take over those people from the inside out, turning them into monsters.",
+  "tr": "E esses demônios dominam as pessoas de dentro para fora, transformando-as em monstros."
+ },
+ {
+  "en": "We can't fight them with conventional weapons.",
+  "tr": "Não podemos enfrentá-los com armas comuns."
+ },
+ {
+  "en": "Especially their leader, Kaiser.",
+  "tr": "Especialmente o líder deles, o Kaiser."
+ },
+ {
+  "en": "There's only one way to break Baramus's spell on them,",
+  "tr": "Só há um jeito de quebrar o feitiço de Baramus sobre eles,"
+ },
+ {
+  "en": "and we need the Holy Spirit Stone in the Hero's Catacomb within the Ancient Ruins.",
+  "tr": "e precisamos da Pedra do Espírito Sagrado, na Catacumba do Herói, nas Ruínas Antigas."
+ },
+ {
+  "en": "Holy Spirit Stone?",
+  "tr": "Pedra do Espírito Sagrado?"
+ },
+ {
+  "en": "According to an ancient record, the Holy Spirit Stone expels demon spirits from human bodies,",
+  "tr": "Segundo um registro antigo, a Pedra do Espírito Sagrado expulsa espíritos demoníacos dos corpos humanos,"
+ },
+ {
+  "en": "but I have no idea how it works.",
+  "tr": "mas não faço ideia de como funciona."
+ },
+ {
+  "en": "We can figure it out later. First, we need to get it.",
+  "tr": "Descobrimos isso depois. Primeiro, precisamos pegá-la."
+ },
+ {
+  "en": "I see.",
+  "tr": "Entendo."
+ },
+ {
+  "en": "We want to come with you.",
+  "tr": "Queremos ir com vocês."
+ },
+ {
+  "en": "They took our family and friends hostage.",
+  "tr": "Eles fizeram nossa família e amigos de reféns."
+ },
+ {
+  "en": "I want to help!",
+  "tr": "Quero ajudar!"
+ },
+ {
+  "en": "...Raina!",
+  "tr": "...Raina!"
+ },
+ {
+  "en": "It's dangerous!",
+  "tr": "É perigoso!"
+ },
+ {
+  "en": "He's right.",
+  "tr": "Ele tem razão."
+ },
+ {
+  "en": "This is more dangerous than you think, Raina.",
+  "tr": "Isso é mais perigoso do que você pensa, Raina."
+ },
+ {
+  "en": "I couldn't do anything when they dragged away my friends.",
+  "tr": "Não pude fazer nada quando arrastaram meus amigos."
+ },
+ {
+  "en": "I won't let them cause more pain!",
+  "tr": "Não vou deixar que causem mais dor!"
+ },
+ {
+  "en": "Please, let me help you guys.",
+  "tr": "Por favor, deixem-me ajudar vocês."
+ },
+ {
+  "en": "What do you think, Duke?",
+  "tr": "O que acha, Duke?"
+ },
+ {
+  "en": "I...",
+  "tr": "Eu..."
+ },
+ {
+  "en": "You don't need his approval. He can't stop me, and he won't let me go without him.",
+  "tr": "Não precisa da aprovação dele. Ele não pode me impedir, e não vai me deixar ir sem ele."
+ },
+ {
+  "en": "Awesome! Let's go!",
+  "tr": "Demais! Vamos!"
+ },
+ {
+  "en": "Tamur, don't get so excited. We're not going on a picnic.",
+  "tr": "Tamur, não se empolgue. Não vamos a um piquenique."
+ },
+ {
+  "en": "Okay, let's go.",
+  "tr": "Certo, vamos."
+ },
+ {
+  "en": "Let's go to the Ancient Ruins in Fermion.",
+  "tr": "Vamos às Ruínas Antigas em Fermion."
+ },
+ {
+  "en": "Geez, Fermion is farther than I thought.",
+  "tr": "Credo, Fermion é mais longe do que eu pensava."
+ },
+ {
+  "en": "We're almost there, though.",
+  "tr": "Mas já estamos quase lá."
+ },
+ {
+  "en": "I hope everyone else behind us is safe.",
+  "tr": "Espero que os que ficaram para trás estejam bem."
+ },
+ {
+  "en": "It didn't seem like there was anything dangerous on the way.",
+  "tr": "Não parecia haver nada perigoso no caminho."
+ },
+ {
+  "en": "Say, Duke... You like her, don't you?",
+  "tr": "Diz aí, Duke... Você gosta dela, né?"
+ },
+ {
+  "en": "What?",
+  "tr": "O quê?"
+ },
+ {
+  "en": "Come on, tell me. I can tell you like Raina.",
+  "tr": "Vamos, conta. Dá pra ver que você gosta da Raina."
+ },
+ {
+  "en": "She's just an old friend.",
+  "tr": "Ela é só uma velha amiga."
+ },
+ {
+  "en": "Ha ha, you're blushing!",
+  "tr": "Ha ha, você está corando!"
+ },
+ {
+  "en": "...What are you going to do when all this is over?",
+  "tr": "...O que você vai fazer quando tudo isso acabar?"
+ },
+ {
+  "en": "I'd have to think about it.",
+  "tr": "Teria que pensar nisso."
+ },
+ {
+  "en": "What about you? Are you really going to open up a restaurant?",
+  "tr": "E você? Vai mesmo abrir um restaurante?"
+ },
+ {
+  "en": "Ah, you remembered!",
+  "tr": "Ah, você lembrou!"
+ },
+ {
+  "en": "Well, there's one more plan.",
+  "tr": "Bom, tenho mais um plano."
+ },
+ {
+  "en": "Plan?",
+  "tr": "Plano?"
+ },
+ {
+  "en": "This is secret,",
+  "tr": "É segredo,"
+ },
+ {
+  "en": "but when this war is over...",
+  "tr": "mas quando esta guerra acabar..."
+ },
+ {
+  "en": "Ugh... I'm really embarrassed, but...",
+  "tr": "Ugh... Fico com muita vergonha, mas..."
+ },
+ {
+  "en": "I'm going to propose to Rebecca!",
+  "tr": "Vou pedir a Rebecca em casamento!"
+ },
+ {
+  "en": "Wh-what, Rebecca?",
+  "tr": "O-o quê, a Rebecca?"
+ },
+ {
+  "en": "She looks tough and all,",
+  "tr": "Ela parece durona e tal,"
+ },
+ {
+  "en": "but she's actually sweet and sensitive on the inside, you know.",
+  "tr": "mas por dentro é doce e sensível, sabia?"
+ },
+ {
+  "en": "Her...? No way!",
+  "tr": "Ela...? Não acredito!"
+ },
+ {
+  "en": "Hey, don't laugh!",
+  "tr": "Ei, não ria!"
+ },
+ {
+  "en": "Alright, good luck with her.",
+  "tr": "Tá bom, boa sorte com ela."
+ },
+ {
+  "en": "She'll take care of the cash register while I'm tending the kitchen.",
+  "tr": "Ela cuida do caixa enquanto eu cuido da cozinha."
+ },
+ {
+  "en": "Doesn't that sound like a good plan?",
+  "tr": "Não parece um bom plano?"
+ },
+ {
+  "en": "Yeah... I guess.",
+  "tr": "É... acho que sim."
+ },
+ {
+  "en": "By the way, Cipher is acting all grumpy these days.",
+  "tr": "Aliás, o Cipher anda todo rabugento ultimamente."
+ },
+ {
+  "en": "I think he's sick of working for a noblewoman.",
+  "tr": "Acho que ele cansou de trabalhar para uma nobre."
+ },
+ {
+  "en": "Don't worry about him, Duke.",
+  "tr": "Não ligue pra ele, Duke."
+ },
+ {
+  "en": "He was the same to me when I first joined.",
+  "tr": "Ele foi igual comigo quando entrei."
+ },
+ {
+  "en": "So she was a noblewoman...",
+  "tr": "Então ela era uma nobre..."
+ },
+ {
+  "en": "Well, I guess that's none of my business.",
+  "tr": "Bom, acho que não é da minha conta."
+ },
+ {
+  "en": "Ahem! I was right to move to this station!",
+  "tr": "Ahem! Fiz bem em me mudar para este posto!"
+ },
+ {
+  "en": "Captain, why did you want to move all the way out here?",
+  "tr": "Capitão, por que quis se mudar para tão longe?"
+ },
+ {
+  "en": "There's nothing around!",
+  "tr": "Não há nada por perto!"
+ },
+ {
+  "en": "You aren't afraid of the resistance force, are you?",
+  "tr": "O senhor não tem medo da força da resistência, tem?"
+ },
+ {
+  "en": "Wh-what? Hell, no! I'm not afraid of anyone!",
+  "tr": "O-o quê? Claro que não! Não tenho medo de ninguém!"
+ },
+ {
+  "en": "It's just that the fresh air is good for my chronic asthma!",
+  "tr": "É só que o ar puro faz bem para minha asma crônica!"
+ },
+ {
+  "en": "Captain, Headquarters sent us a message that a group of resistance fighters is heading toward this direction.",
+  "tr": "Capitão, o Quartel-General avisou que um grupo de rebeldes da resistência vem nesta direção."
+ },
+ {
+  "en": "Wh-what? Ugh, I hope it's not those guys again. It's like they follow me wherever I go.",
+  "tr": "O-o quê? Ugh, espero que não sejam aqueles caras de novo. Parece que me seguem aonde eu vou."
+ },
+ {
+  "en": "Who are you talking about, Captain?",
+  "tr": "De quem está falando, Capitão?"
+ },
+ {
+  "en": "No... No one. Well, this works out just fine. If I see them again,",
+  "tr": "Ninguém... De ninguém. Bom, isso vem a calhar. Se eu os vir de novo,"
+ },
+ {
+  "en": "I'll show them that I'm their superior!",
+  "tr": "vou mostrar a eles que sou superior!"
+ },
+ {
+  "en": "That you are, Captain!",
+  "tr": "Isso o senhor é, Capitão!"
+ },
+ {
+  "en": "Ugh. It's that fool again.",
+  "tr": "Ugh. É aquele tolo de novo."
+ },
+ {
+  "en": "Urpa's friend is south of here, isn't he?",
+  "tr": "O amigo do Urpa fica ao sul daqui, não fica?"
+ },
+ {
+  "en": "Right, let's move!",
+  "tr": "Isso, vamos andando!"
+ },
+ {
+  "en": "Are you students of Urpa?",
+  "tr": "Vocês são alunos do Urpa?"
+ },
+ {
+  "en": "Who said we're his students?",
+  "tr": "Quem disse que somos alunos dele?"
+ },
+ {
+  "en": "Urpa wrote that in his letter.",
+  "tr": "O Urpa escreveu isso na carta dele."
+ },
+ {
+  "en": "Is something wrong?",
+  "tr": "Algum problema?"
+ },
+ {
+  "en": "Grr... That senile old man...",
+  "tr": "Grr... Aquele velho caduco..."
+ },
+ {
+  "en": "The Ancient Ruins are deep inside this forest, but...",
+  "tr": "As Ruínas Antigas ficam no fundo desta floresta, mas..."
+ },
+ {
+  "en": "But what? What's the problem?",
+  "tr": "Mas o quê? Qual é o problema?"
+ },
+ {
+  "en": "The spirit of heroes is resting there. No one can enter that place easily.",
+  "tr": "O espírito dos heróis repousa lá. Ninguém entra naquele lugar facilmente."
+ },
+ {
+  "en": "You see, the entrance is shielded by magic.",
+  "tr": "Sabe, a entrada é protegida por magia."
+ },
+ {
+  "en": "Magic?",
+  "tr": "Magia?"
+ },
+ {
+  "en": "You didn't think such an important place out in the open would have no protection, did you?",
+  "tr": "Não achou que um lugar tão importante estaria a céu aberto sem proteção, achou?"
+ },
+ {
+  "en": "Aw, geez!",
+  "tr": "Ah, credo!"
+ },
+ {
+  "en": "By the way, Urpa wrote in his letter that you'd make preparation to enter the ruins. Are you ready?",
+  "tr": "Aliás, o Urpa escreveu que vocês se preparariam para entrar nas ruínas. Estão prontos?"
+ },
+ {
+  "en": "That old jerk! This is why he wanted us to get here first!",
+  "tr": "Aquele velho safado! Por isso ele queria que chegássemos primeiro!"
+ },
+ {
+  "en": "It's okay. What do we have to do?",
+  "tr": "Tudo bem. O que temos que fazer?"
+ },
+ {
+  "en": "You need the Mystic Crystal from the cave down here to break the magic shield of the ruins.",
+  "tr": "Vocês precisam do Cristal Místico da caverna aqui embaixo para romper o escudo mágico das ruínas."
+ },
+ {
+  "en": "Grr, okay.",
+  "tr": "Grr, tá bom."
+ },
+ {
+  "en": "You've brought it!",
+  "tr": "Vocês trouxeram!"
+ },
+ {
+  "en": "Give me a moment.",
+  "tr": "Me dê um momento."
+ },
+ {
+  "en": "Here's the Shield Breaker Stone.",
+  "tr": "Aqui está a Pedra Quebra-Escudo."
+ },
+ {
+  "en": "Now, take this to the Ancient Ruins.",
+  "tr": "Agora, levem isto às Ruínas Antigas."
+ },
+ {
+  "en": "Thank you, old man!",
+  "tr": "Obrigada, velhote!"
+ },
+ {
+  "en": "This must be the Ancient Ruins.",
+  "tr": "Estas devem ser as Ruínas Antigas."
+ },
+ {
+  "en": "We're finally here.",
+  "tr": "Finalmente chegamos."
+ },
+ {
+  "en": "He said we should put this Shield Breaker Stone right here...",
+  "tr": "Ele disse para colocar esta Pedra Quebra-Escudo bem aqui..."
+ },
+ {
+  "en": "Err, is the shield gone?",
+  "tr": "Hã, o escudo sumiu?"
+ },
+ {
+  "en": "I think so.",
+  "tr": "Acho que sim."
+ },
+ {
+  "en": "Did you break the shield?",
+  "tr": "Você quebrou o escudo?"
+ },
+ {
+  "en": "You old freak!",
+  "tr": "Seu velho esquisito!"
+ },
+ {
+  "en": "Shh, this is holy ground.",
+  "tr": "Shh, este é solo sagrado."
+ },
+ {
+  "en": "Respect the ancient spirits residing here.",
+  "tr": "Respeite os espíritos antigos que residem aqui."
+ },
+ {
+  "en": "Grr...",
+  "tr": "Grr..."
+ },
+ {
+  "en": "We're finally in the Ancient Ruins.",
+  "tr": "Finalmente estamos nas Ruínas Antigas."
+ },
+ {
+  "en": "Wait, let me read this ancient message...",
+  "tr": "Espere, deixe-me ler esta mensagem antiga..."
+ },
+ {
+  "en": "\"Hero Elcid has confined the ancient witch Sileth in here.\"",
+  "tr": "\"O Herói Elcid aprisionou aqui a antiga bruxa Sileth.\""
+ },
+ {
+  "en": "\"Anyone who breaks her seal will be cursed for eternity.\"",
+  "tr": "\"Quem romper o selo dela será amaldiçoado por toda a eternidade.\""
+ },
+ {
+  "en": "So an ancient witch is sealed in here?",
+  "tr": "Então tem uma bruxa antiga selada aqui?"
+ },
+ {
+  "en": "Spooky!",
+  "tr": "Que medo!"
+ },
+ {
+  "en": "I recommend that only one of us enter.",
+  "tr": "Recomendo que só um de nós entre."
+ },
+ {
+  "en": "Duke, can you do it?",
+  "tr": "Duke, você consegue?"
+ },
+ {
+  "en": "Sure, I'll do it.",
+  "tr": "Claro, eu vou."
+ },
+ {
+  "en": "Duke, help!",
+  "tr": "Duke, socorro!"
+ },
+ {
+  "en": "Raina, what happened?",
+  "tr": "Raina, o que aconteceu?"
+ },
+ {
+  "en": "I don't know. When I awoke, I was tied up like this.",
+  "tr": "Não sei. Quando acordei, estava amarrada assim."
+ },
+ {
+  "en": "I think... There's a way to release this trap. A device somewhere around here...",
+  "tr": "Acho que... Há um jeito de soltar esta armadilha. Um mecanismo por aqui..."
+ },
+ {
+  "en": "Remove the red stone over there, will you?",
+  "tr": "Remova a pedra vermelha ali, pode ser?"
+ },
+ {
+  "en": "Huh?",
+  "tr": "Hã?"
+ },
+ {
+  "en": "Hurry! It's killing me!",
+  "tr": "Rápido! Isso está me matando!"
+ },
+ {
+  "en": "...Wait.",
+  "tr": "...Espere."
+ },
+ {
+  "en": "You're not Raina!",
+  "tr": "Você não é a Raina!"
+ },
+ {
+  "en": "You have a strong spirit, Human. Ha ha ha!",
+  "tr": "Você tem um espírito forte, humano. Ha ha ha!"
+ },
+ {
+  "en": "You're Sileth.",
+  "tr": "Você é a Sileth."
+ },
+ {
+  "en": "Oh? I've never met a human who's been able to suppress the demon inside him.",
+  "tr": "Oh? Nunca conheci um humano capaz de conter o demônio dentro de si."
+ },
+ {
+  "en": "How interesting!",
+  "tr": "Que interessante!"
+ },
+ {
+  "en": "How did you know about that?",
+  "tr": "Como você sabe disso?"
+ },
+ {
+  "en": "I'm omniscient and omnipotent.",
+  "tr": "Sou onisciente e onipotente."
+ },
+ {
+  "en": "I may have been imprisoned here by some weasel,",
+  "tr": "Posso ter sido aprisionada aqui por um verme,"
+ },
+ {
+  "en": "but I still have the power to kill worthless humans like you!",
+  "tr": "mas ainda tenho poder para matar humanos inúteis como você!"
+ },
+ {
+  "en": "Shut up!",
+  "tr": "Cale a boca!"
+ },
+ {
+  "en": "I'm impressed. You saw through my mirror image.",
+  "tr": "Estou impressionada. Você viu através da minha ilusão."
+ },
+ {
+  "en": "Your deep-rooted hatred and guilt, however, will eventually be your undoing.",
+  "tr": "Mas seu ódio e sua culpa profundos serão sua ruína."
+ },
+ {
+  "en": "You feel guilty for betraying someone you dearly respected.",
+  "tr": "Você se sente culpado por trair alguém que respeitava muito."
+ },
+ {
+  "en": "Let's see... Is his name Kaiser? Ha ha ha!",
+  "tr": "Vejamos... O nome dele é Kaiser? Ha ha ha!"
+ },
+ {
+  "en": "Shut up! You don't know anything!",
+  "tr": "Cale a boca! Você não sabe de nada!"
+ },
+ {
+  "en": "Kaiser, we're under attack! The royal army is here!",
+  "tr": "Kaiser, estamos sob ataque! O exército real está aqui!"
+ },
+ {
+  "en": "No, they're overpowering us!",
+  "tr": "Não, eles estão nos dominando!"
+ },
+ {
+  "en": "I knew this day would come, but not this soon.",
+  "tr": "Eu sabia que este dia chegaria, mas não tão cedo."
+ },
+ {
+  "en": "We fought the Empire for them and this is how they repay us?",
+  "tr": "Lutamos contra o Império por eles e é assim que nos pagam?"
+ },
+ {
+  "en": "Kaiser, I want to fight by your side!",
+  "tr": "Kaiser, quero lutar ao seu lado!"
+ },
+ {
+  "en": "Stay here, Duke.",
+  "tr": "Fique aqui, Duke."
+ },
+ {
+  "en": "But Kaiser, I want to fight!",
+  "tr": "Mas, Kaiser, eu quero lutar!"
+ },
+ {
+  "en": "I need you to do something for me.",
+  "tr": "Preciso que faça algo por mim."
+ },
+ {
+  "en": "Stay here and keep my sister Euria safe.",
+  "tr": "Fique aqui e proteja minha irmã Euria."
+ },
+ {
+  "en": "Please, you're the only one I trust.",
+  "tr": "Por favor, você é o único em quem confio."
+ },
+ {
+  "en": "But I...",
+  "tr": "Mas eu..."
+ },
+ {
+  "en": "Okay. I'll protect her, no matter what!",
+  "tr": "Certo. Vou protegê-la, aconteça o que acontecer!"
+ },
+ {
+  "en": "Yes, you're right.",
+  "tr": "Sim, você tem razão."
+ },
+ {
+  "en": "Kaiser did this to me...",
+  "tr": "O Kaiser fez isso comigo..."
+ },
+ {
+  "en": "Now you remember. You're a coward!",
+  "tr": "Agora você lembra. Você é um covarde!"
+ },
+ {
+  "en": "I was so scared, I ran.",
+  "tr": "Fiquei com tanto medo que fugi."
+ },
+ {
+  "en": "I couldn't protect Euria...",
+  "tr": "Não consegui proteger a Euria..."
+ },
+ {
+  "en": "She died because of me!",
+  "tr": "Ela morreu por minha causa!"
+ },
+ {
+  "en": "Kaiser never said anything, though...",
+  "tr": "Mas o Kaiser nunca disse nada..."
+ },
+ {
+  "en": "Ha ha, that's right!",
+  "tr": "Ha ha, isso mesmo!"
+ },
+ {
+  "en": "Because he knew you were weak!",
+  "tr": "Porque ele sabia que você era fraco!"
+ },
+ {
+  "en": "Accept my offer. I'll make you stronger than Kaiser.",
+  "tr": "Aceite minha oferta. Vou te deixar mais forte que o Kaiser."
+ },
+ {
+  "en": "I'm not running away anymore.",
+  "tr": "Não vou mais fugir."
+ },
+ {
+  "en": "I'll fight",
+  "tr": "Vou lutar"
+ },
+ {
+  "en": "until I die!",
+  "tr": "até morrer!"
+ },
+ {
+  "en": "Ha ha ha, you're funny.",
+  "tr": "Ha ha ha, você é engraçado."
+ },
+ {
+  "en": "I know what you're trying to do.",
+  "tr": "Sei o que você está tentando fazer."
+ },
+ {
+  "en": "You want to fight Baramus with that Holy Spirit Stone of Elcid. Ho ho ho!",
+  "tr": "Quer enfrentar Baramus com a Pedra do Espírito Sagrado de Elcid. Ho ho ho!"
+ },
+ {
+  "en": "This is getting pretty exciting!",
+  "tr": "Isso está ficando bem emocionante!"
+ },
+ {
+  "en": "Shut up, you witch!",
+  "tr": "Cale a boca, sua bruxa!"
+ },
+ {
+  "en": "Let me tell you what Baramus is doing.",
+  "tr": "Deixe-me contar o que Baramus está fazendo."
+ },
+ {
+  "en": "He's trying to summon Demon King Diablo through a crack in the dimensions. *Giggle Giggle*",
+  "tr": "Ele tenta invocar o Rei Demônio Diablo por uma fenda entre dimensões. *Risadinha*"
+ },
+ {
+  "en": "I'm not sure that he can handle that wild beast, though.",
+  "tr": "Mas não sei se ele dá conta daquela fera selvagem."
+ },
+ {
+  "en": "Summon Diablo?",
+  "tr": "Invocar o Diablo?"
+ },
+ {
+  "en": "I can feel it. Diablo is coming!",
+  "tr": "Posso sentir. O Diablo está vindo!"
+ },
+ {
+  "en": "Go and stop him while there's still time.",
+  "tr": "Vá e impeça-o enquanto há tempo."
+ },
+ {
+  "en": "Why are you telling me this?",
+  "tr": "Por que está me contando isso?"
+ },
+ {
+  "en": "I thought you wanted to destroy the world.",
+  "tr": "Achei que você queria destruir o mundo."
+ },
+ {
+  "en": "True, true. But this planet is mine!",
+  "tr": "É verdade, é verdade. Mas este planeta é meu!"
+ },
+ {
+  "en": "I can't have anyone else stealing my prey. *Giggle Giggle*",
+  "tr": "Não posso deixar ninguém roubar minha presa. *Risadinha*"
+ },
+ {
+  "en": "Prey?",
+  "tr": "Presa?"
+ },
+ {
+  "en": "Hurry, human, before Diablo gets here. *Giggle Giggle*",
+  "tr": "Rápido, humano, antes que o Diablo chegue. *Risadinha*"
+ },
+ {
+  "en": "We'll meet again.",
+  "tr": "Nós nos veremos de novo."
+ },
+ {
+  "en": "Yes, and when that happens, I'll be at full strength. Ha ha ha!",
+  "tr": "Sim, e quando isso acontecer, estarei com força total. Ha ha ha!"
+ },
+ {
+  "en": "Here's the stone you wanted. Take it. *Giggle Giggle*",
+  "tr": "Aqui está a pedra que você queria. Pegue. *Risadinha*"
+ },
+ {
+  "en": "Good! Next time I see you, I'll crush you!",
+  "tr": "Ótimo! Da próxima vez que te vir, vou te esmagar!"
+ },
+ {
+  "en": "Did you find the Spirit Stone?",
+  "tr": "Achou a Pedra do Espírito?"
+ },
+ {
+  "en": "There's no time to explain. Baramus is trying to summon Demon King Diablo!",
+  "tr": "Não há tempo para explicar. Baramus quer invocar o Rei Demônio Diablo!"
+ },
+ {
+  "en": "What?!",
+  "tr": "O quê?!"
+ },
+ {
+  "en": "So, that was his ultimate goal...",
+  "tr": "Então esse era o objetivo final dele..."
+ },
+ {
+  "en": "That crazy...",
+  "tr": "Aquele louco..."
+ },
+ {
+  "en": "Sigh, let's go! We have to stop Baramus!",
+  "tr": "Suspiro, vamos! Temos que deter Baramus!"
+ },
+ {
+  "en": "It's been a long time, Duke.",
+  "tr": "Quanto tempo, Duke."
+ },
+ {
+  "en": "You've done well enough to come all this way.",
+  "tr": "Você se saiu bem para chegar até aqui."
+ },
+ {
+  "en": "Now hand over the Spirit Stone, Duke!",
+  "tr": "Agora entregue a Pedra do Espírito, Duke!"
+ },
+ {
+  "en": "Kaiser, you traitor!",
+  "tr": "Kaiser, seu traidor!"
+ },
+ {
+  "en": "Ha ha, am I?",
+  "tr": "Ha ha, eu sou?"
+ },
+ {
+  "en": "Who has the right to call me that?",
+  "tr": "Quem tem o direito de me chamar assim?"
+ },
+ {
+  "en": "You and your father's retainers? Princess Crystal?",
+  "tr": "Você e os servos do seu pai? A Princesa Crystal?"
+ },
+ {
+  "en": "My father supported you!",
+  "tr": "Meu pai te apoiou!"
+ },
+ {
+  "en": "He never betrayed you!",
+  "tr": "Ele nunca te traiu!"
+ },
+ {
+  "en": "Oh, stop it! That's all in the past.",
+  "tr": "Ah, pare com isso! Isso é passado."
+ },
+ {
+  "en": "Stop it. It's all over.",
+  "tr": "Pare. Acabou."
+ },
+ {
+  "en": "You...! How?",
+  "tr": "Você...! Como?"
+ },
+ {
+  "en": "Cipher! You're... turning on us?",
+  "tr": "Cipher! Está... nos traindo?"
+ },
+ {
+  "en": "It was a losing battle from the beginning!",
+  "tr": "Era uma batalha perdida desde o começo!"
+ },
+ {
+  "en": "He promised to give me the entire kingdom.",
+  "tr": "Ele prometeu me dar o reino inteiro."
+ },
+ {
+  "en": "All we have to do is just go back to our kingdom.",
+  "tr": "Só precisamos voltar para o nosso reino."
+ },
+ {
+  "en": "You... you're working for Baramus? He's just using you!",
+  "tr": "Você... está trabalhando para Baramus? Ele só está te usando!"
+ },
+ {
+  "en": "Hey, you have only yourself to blame! It's not my fault!",
+  "tr": "Ei, a culpa é toda sua! Não é minha!"
+ },
+ {
+  "en": "You're the one who didn't keep your promise!",
+  "tr": "Foi você que não cumpriu a promessa!"
+ },
+ {
+  "en": "Your judgment got clouded as soon as that Duke guy came along!",
+  "tr": "Seu julgamento ficou nublado assim que esse tal de Duke apareceu!"
+ },
+ {
+  "en": "I promised to give up my rights over the kingdom if you helped me reclaim it.",
+  "tr": "Prometi abrir mão dos meus direitos sobre o reino se me ajudasse a recuperá-lo."
+ },
+ {
+  "en": "Why did you have to turn on me?",
+  "tr": "Por que teve que me trair?"
+ },
+ {
+  "en": "Kingdom? Do you think I wanted your kingdom?",
+  "tr": "Reino? Acha que eu queria o seu reino?"
+ },
+ {
+  "en": "No, I wanted you, Crystal!",
+  "tr": "Não, eu queria você, Crystal!"
+ },
+ {
+  "en": "Shut up! Don't you dare call me by name!",
+  "tr": "Cale a boca! Não ouse me chamar pelo nome!"
+ },
+ {
+  "en": "Ugh. A lovers' quarrel. You two should fight somewhere else.",
+  "tr": "Ugh. Briga de namorados. Vão brigar em outro lugar."
+ },
+ {
+  "en": "Duke, give me the Spirit Stone!",
+  "tr": "Duke, me dê a Pedra do Espírito!"
+ },
+ {
+  "en": "I'll let you and your friends live in return.",
+  "tr": "Em troca, deixo você e seus amigos viverem."
+ },
+ {
+  "en": "Hey, Duke.",
+  "tr": "Ei, Duke."
+ },
+ {
+  "en": "Take the others and then run on my signal.",
+  "tr": "Leve os outros e corra quando eu der o sinal."
+ },
+ {
+  "en": "I'll try to buy you some time.",
+  "tr": "Vou tentar ganhar tempo para vocês."
+ },
+ {
+  "en": "What are you talking about?",
+  "tr": "Do que está falando?"
+ },
+ {
+  "en": "We have no other choice.",
+  "tr": "Não temos outra escolha."
+ },
+ {
+  "en": "If he gets that Spirit Stone, it's all over.",
+  "tr": "Se ele pegar essa Pedra do Espírito, acabou."
+ },
+ {
+  "en": "Don't be an idiot!",
+  "tr": "Não seja idiota!"
+ },
+ {
+  "en": "Duke, listen.",
+  "tr": "Duke, escute."
+ },
+ {
+  "en": "This may be my last chance to impress Rebecca, man.",
+  "tr": "Esta pode ser minha última chance de impressionar a Rebecca, cara."
+ },
+ {
+  "en": "Don't worry, I won't go down so easily!",
+  "tr": "Não se preocupe, não vou cair tão fácil!"
+ },
+ {
+  "en": "Whatever you say, my answer is no!",
+  "tr": "Diga o que quiser, minha resposta é não!"
+ },
+ {
+  "en": "Please, Duke. And take care of Rebecca.",
+  "tr": "Por favor, Duke. E cuide da Rebecca."
+ },
+ {
+  "en": "God, you idiot!",
+  "tr": "Meu Deus, seu idiota!"
+ },
+ {
+  "en": "Okay, you jerks! Bring it on!",
+  "tr": "Muito bem, seus canalhas! Podem vir!"
+ },
+ {
+  "en": "This is our chance. Let's run!",
+  "tr": "É a nossa chance. Vamos correr!"
+ },
+ {
+  "en": "Goodbye, Rebecca...",
+  "tr": "Adeus, Rebecca..."
+ },
+ {
+  "en": "I'll cast teleportation while Tamur buys us some time!",
+  "tr": "Vou lançar o teletransporte enquanto o Tamur ganha tempo!"
+ },
+ {
+  "en": "Everyone, gather around me!",
+  "tr": "Todos, juntem-se a mim!"
+ },
+ {
+  "en": "No, what are you doing? I can't go without Tamur!",
+  "tr": "Não, o que está fazendo? Não posso ir sem o Tamur!"
+ },
+ {
+  "en": "No-! Tamur!",
+  "tr": "Nãããão! Tamur!"
+ },
+ {
+  "en": "Grr, I'll kill you! Kill you all",
+  "tr": "Grr, vou te matar! Matar todos vocês"
+ },
+ {
+  "en": "Please, Rebecca. You know that's not what Tamur wanted!",
+  "tr": "Por favor, Rebecca. Você sabe que não é isso que o Tamur queria!"
+ },
+ {
+  "en": "We're safe for now, but they'll be coming after us.",
+  "tr": "Estamos seguros por ora, mas eles virão atrás de nós."
+ },
+ {
+  "en": "We should go back to our camp.",
+  "tr": "Devemos voltar ao nosso acampamento."
+ },
+ {
+  "en": "You're right. If we move in a group we're more likely to attract their attention. Let's split up and then meet at the camp.",
+  "tr": "Tem razão. Em grupo chamamos mais atenção. Vamos nos separar e nos encontrar no acampamento."
+ },
+ {
+  "en": "Agreed. Let's go!",
+  "tr": "De acordo. Vamos!"
+ },
+ {
+  "en": "Rebecca's gone!",
+  "tr": "A Rebecca sumiu!"
+ },
+ {
+  "en": "What? Where did she go?",
+  "tr": "O quê? Para onde ela foi?"
+ },
+ {
+  "en": "She left to the Imperial stronghold in Lagrant",
+  "tr": "Ela partiu para a fortaleza imperial em Lagrant"
+ },
+ {
+  "en": "to avenge Tamur's death!",
+  "tr": "para vingar a morte do Tamur!"
+ },
+ {
+  "en": "Oh, no!",
+  "tr": "Ah, não!"
+ },
+ {
+  "en": "Doesn't she know it's a setup?",
+  "tr": "Ela não sabe que é uma armadilha?"
+ },
+ {
+  "en": "Let's go. We can't let her die!",
+  "tr": "Vamos. Não podemos deixá-la morrer!"
+ },
+ {
+  "en": "No, we have to be careful. They'll be waiting for us.",
+  "tr": "Não, temos que ter cuidado. Eles vão estar nos esperando."
+ },
+ {
+  "en": "I don't care. I promised Tamur that",
+  "tr": "Não me importo. Prometi ao Tamur que"
+ },
+ {
+  "en": "I'd protect Rebecca!",
+  "tr": "protegeria a Rebecca!"
+ },
+ {
+  "en": "Don't follow me. I want to do this alone!",
+  "tr": "Não me sigam. Quero fazer isso sozinho!"
+ },
+ {
+  "en": "But I have to do this.",
+  "tr": "Mas eu preciso fazer isso."
+ },
+ {
+  "en": "Then promise me that you'll come back alive.",
+  "tr": "Então me prometa que vai voltar vivo."
+ },
+ {
+  "en": "Do you promise?",
+  "tr": "Promete?"
+ },
+ {
+  "en": "I'll be back.",
+  "tr": "Eu vou voltar."
+ },
+ {
+  "en": "Argh, where's Rebecca?",
+  "tr": "Argh, onde está a Rebecca?"
+ },
+ {
+  "en": "It won't be easy to get into that castle...",
+  "tr": "Não vai ser fácil entrar naquele castelo..."
+ },
+ {
+  "en": "Hey, you! How dare you come to our castle?",
+  "tr": "Ei, você! Como ousa vir ao nosso castelo?"
+ },
+ {
+  "en": "Oh. You again.",
+  "tr": "Ah. Você de novo."
+ },
+ {
+  "en": "Okay, let's get this over with. Bring it on!",
+  "tr": "Tá bom, vamos acabar logo com isso. Pode vir!"
+ },
+ {
+  "en": "*Sweat* No, I don't want to fight you anymore.",
+  "tr": "*Suor* Não, não quero mais lutar com você."
+ },
+ {
+  "en": "I accept my loss.",
+  "tr": "Aceito minha derrota."
+ },
+ {
+  "en": "I hereby acknowledge that you're the strongest man in the world.",
+  "tr": "Declaro que você é o homem mais forte do mundo."
+ },
+ {
+  "en": "And I'm second-strongest.",
+  "tr": "E eu sou o segundo mais forte."
+ },
+ {
+  "en": "Back off. I don't have time to fool around!",
+  "tr": "Saia da frente. Não tenho tempo pra brincadeira!"
+ },
+ {
+  "en": "You know what? I've lost my job because of you.",
+  "tr": "Sabe de uma coisa? Perdi meu emprego por sua causa."
+ },
+ {
+  "en": "How's my goddess Raina doing?",
+  "tr": "Como está minha deusa Raina?"
+ },
+ {
+  "en": "You don't know when to give up, do you?",
+  "tr": "Você não sabe a hora de desistir, né?"
+ },
+ {
+  "en": "Are you trying to enter the castle?",
+  "tr": "Está tentando entrar no castelo?"
+ },
+ {
+  "en": "I can help you",
+  "tr": "Posso te ajudar"
+ },
+ {
+  "en": "if you do me a favor in return.",
+  "tr": "se você me fizer um favor em troca."
+ },
+ {
+  "en": "I'll tell you more about it later. Let's go!",
+  "tr": "Te conto mais depois. Vamos!"
+ },
+ {
+  "en": "This is my secret passage, but I'll let you use it.",
+  "tr": "Esta é minha passagem secreta, mas vou deixar você usar."
+ },
+ {
+  "en": "What do you want?",
+  "tr": "O que você quer?"
+ },
+ {
+  "en": "Raina's underwear.",
+  "tr": "A roupa íntima da Raina."
+ },
+ {
+  "en": "Wh-what? You disgusting...!",
+  "tr": "O-o quê? Seu nojento...!"
+ },
+ {
+  "en": "Please! I can't stop thinking about Raina...",
+  "tr": "Por favor! Não consigo parar de pensar na Raina..."
+ },
+ {
+  "en": "Get lost before I beat the hell out of you!",
+  "tr": "Some daqui antes que eu te encha de porrada!"
+ },
+ {
+  "en": "*Sob* I thought you'd understand me, man to man!",
+  "tr": "*Snif* Achei que você me entenderia, de homem pra homem!"
+ },
+ {
+  "en": "Come on, Tamur! It's me, Rebecca!",
+  "tr": "Vamos, Tamur! Sou eu, a Rebecca!"
+ },
+ {
+  "en": "Ugh... Food...",
+  "tr": "Ugh... Comida..."
+ },
+ {
+  "en": "Kill...",
+  "tr": "Matar..."
+ },
+ {
+  "en": "Rebecca!",
+  "tr": "Rebecca!"
+ },
+ {
+  "en": "What happened?",
+  "tr": "O que aconteceu?"
+ },
+ {
+  "en": "Tamur, you're alive!",
+  "tr": "Tamur, você está vivo!"
+ },
+ {
+  "en": "Ugh... Kill...",
+  "tr": "Ugh... Matar..."
+ },
+ {
+  "en": "Something's wrong with Tamur!",
+  "tr": "Tem algo errado com o Tamur!"
+ },
+ {
+  "en": "Welcome!",
+  "tr": "Bem-vindos!"
+ },
+ {
+  "en": "Cipher, you traitor!",
+  "tr": "Cipher, seu traidor!"
+ },
+ {
+  "en": "Rebecca, don't you love the new Tamur?",
+  "tr": "Rebecca, não adora o novo Tamur?"
+ },
+ {
+  "en": "He's been reborn with Baramus's blessing!",
+  "tr": "Ele renasceu com a bênção de Baramus!"
+ },
+ {
+  "en": "How could you do this to Tamur?",
+  "tr": "Como pôde fazer isso com o Tamur?"
+ },
+ {
+  "en": "It's that guy Duke's fault!",
+  "tr": "A culpa é daquele tal de Duke!"
+ },
+ {
+  "en": "If only he didn't come along...",
+  "tr": "Se ao menos ele não tivesse aparecido..."
+ },
+ {
+  "en": "Cipher, I'll kill you!",
+  "tr": "Cipher, eu vou te matar!"
+ },
+ {
+  "en": "Wah!",
+  "tr": "Aaah!"
+ },
+ {
+  "en": "Kill them all!",
+  "tr": "Matem todos!"
+ },
+ {
+  "en": "Tamur!",
+  "tr": "Tamur!"
+ },
+ {
+  "en": "Watch out, Rebecca! His mind, it's not in control!",
+  "tr": "Cuidado, Rebecca! Ele não controla a própria mente!"
+ },
+ {
+  "en": "Tamur, wake up!",
+  "tr": "Tamur, acorde!"
+ },
+ {
+  "en": "Um... What happened?",
+  "tr": "Hum... O que aconteceu?"
+ },
+ {
+  "en": "Please don't say anything, Tamur. You're bleeding too much.",
+  "tr": "Por favor, não diga nada, Tamur. Você está sangrando demais."
+ },
+ {
+  "en": "You've come to save me, Rebecca...",
+  "tr": "Você veio me salvar, Rebecca..."
+ },
+ {
+  "en": "I said don't talk, idiot!",
+  "tr": "Eu disse pra não falar, idiota!"
+ },
+ {
+  "en": "I've always wanted to tell you something...",
+  "tr": "Sempre quis te dizer uma coisa..."
+ },
+ {
+  "en": "Not now. We can talk later!",
+  "tr": "Agora não. Conversamos depois!"
+ },
+ {
+  "en": "It's too late...",
+  "tr": "É tarde demais..."
+ },
+ {
+  "en": "Tamur, do I really have to hit you?",
+  "tr": "Tamur, vou ter mesmo que te bater?"
+ },
+ {
+  "en": "Tamur, no-! Don't die on me-!",
+  "tr": "Tamur, não! Não morra!"
+ },
+ {
+  "en": "This... This really breaks my heart.",
+  "tr": "Isso... Isso me parte o coração."
+ },
+ {
+  "en": "Kaiser!",
+  "tr": "Kaiser!"
+ },
+ {
+  "en": "Look what you did to Tamur!",
+  "tr": "Olhe o que você fez com o Tamur!"
+ },
+ {
+  "en": "Do you remember, Duke?",
+  "tr": "Você se lembra, Duke?"
+ },
+ {
+  "en": "I asked you to protect my sister.",
+  "tr": "Pedi que protegesse minha irmã."
+ },
+ {
+  "en": "That's...",
+  "tr": "Isso foi..."
+ },
+ {
+  "en": "I knew it all along.",
+  "tr": "Eu sempre soube."
+ },
+ {
+  "en": "You were so scared that you hid, leaving Euria to die.",
+  "tr": "Você ficou tão assustado que se escondeu, deixando a Euria morrer."
+ },
+ {
+  "en": "This is just my way of paying you back. For failing my trust in you.",
+  "tr": "Este é só meu jeito de te retribuir. Por trair minha confiança."
+ },
+ {
+  "en": "How do you like watching your friends die, one after another?",
+  "tr": "Que tal ver seus amigos morrerem, um após o outro?"
+ },
+ {
+  "en": "I could have killed you all already, but that would've been too easy.",
+  "tr": "Eu já podia ter matado todos vocês, mas seria fácil demais."
+ },
+ {
+  "en": "This is... so evil.",
+  "tr": "Isso é... tão cruel."
+ },
+ {
+  "en": "Ah, but all this talk is boring me.",
+  "tr": "Ah, mas essa conversa toda me entedia."
+ },
+ {
+  "en": "Let's settle the score now!",
+  "tr": "Vamos acertar as contas agora!"
+ },
+ {
+  "en": "Fine, Kaiser!",
+  "tr": "Pois bem, Kaiser!"
+ },
+ {
+  "en": "You're definitely stronger than I remember, Duke.",
+  "tr": "Você com certeza está mais forte do que eu lembrava, Duke."
+ },
+ {
+  "en": "That's why I liked you so much.",
+  "tr": "Por isso eu gostava tanto de você."
+ },
+ {
+  "en": "Unfortunately for you, I've become immortal. Ha ha ha!",
+  "tr": "Infelizmente para você, me tornei imortal. Ha ha ha!"
+ },
+ {
+  "en": "Why don't you give up?",
+  "tr": "Por que não desiste?"
+ },
+ {
+  "en": "I know you can't even stand up with all those wounds.",
+  "tr": "Sei que nem consegue ficar de pé com todos esses ferimentos."
+ },
+ {
+  "en": "Let's see... Why don't I kill this lady first?",
+  "tr": "Vejamos... Por que não mato esta moça primeiro?"
+ },
+ {
+  "en": "She's Rebecca, isn't she?",
+  "tr": "Ela é a Rebecca, não é?"
+ },
+ {
+  "en": "Watching her cry was really heartbreaking, but it's time for her to go.",
+  "tr": "Vê-la chorar foi de partir o coração, mas chegou a hora dela."
+ },
+ {
+  "en": "Are you okay, Duke?",
+  "tr": "Você está bem, Duke?"
+ },
+ {
+  "en": "This is it, Crystal. It's the Holy Spirit Stone!",
+  "tr": "É agora, Crystal. É a Pedra do Espírito Sagrado!"
+ },
+ {
+  "en": "Arrrgh!",
+  "tr": "Aaaargh!"
+ },
+ {
+  "en": "What have you done to me?!",
+  "tr": "O que vocês fizeram comigo?!"
+ },
+ {
+  "en": "Wah-!",
+  "tr": "Aaah-!"
+ },
+ {
+  "en": "It's working!",
+  "tr": "Está funcionando!"
+ },
+ {
+  "en": "Urrrrghhh!",
+  "tr": "Urrrrghhh!"
+ },
+ {
+  "en": "Arrrrrrrgggh!",
+  "tr": "Aaaaaaarrrgh!"
+ },
+ {
+  "en": "Tamur...",
+  "tr": "Tamur..."
+ },
+ {
+  "en": "Save Tamur...",
+  "tr": "Salvem o Tamur..."
+ },
+ {
+  "en": "He's mustering all his strength to fight the demon inside him.",
+  "tr": "Ele está reunindo todas as forças para lutar contra o demônio dentro dele."
+ },
+ {
+  "en": "I'm going to Baramus...",
+  "tr": "Vou atrás de Baramus..."
+ },
+ {
+  "en": "Time's running out...",
+  "tr": "O tempo está acabando..."
+ },
+ {
+  "en": "He must be performing the resurrection ritual inside...",
+  "tr": "Ele deve estar realizando o ritual de ressurreição lá dentro..."
+ },
+ {
+  "en": "We have to stop him...",
+  "tr": "Temos que detê-lo..."
+ },
+ {
+  "en": "We'll bring Tamur outside.",
+  "tr": "Vamos levar o Tamur para fora."
+ },
+ {
+  "en": "Good luck, Duke!",
+  "tr": "Boa sorte, Duke!"
+ },
+ {
+  "en": "Ha ha!",
+  "tr": "Ha ha!"
+ },
+ {
+  "en": "So you've finally come.",
+  "tr": "Então você finalmente veio."
+ },
+ {
+  "en": "I won't forgive you.",
+  "tr": "Não vou te perdoar."
+ },
+ {
+  "en": "Even Kaiser disappointed me.",
+  "tr": "Até o Kaiser me decepcionou."
+ },
+ {
+  "en": "He couldn't even take care of a weakling like you.",
+  "tr": "Não conseguiu nem dar conta de um fracote como você."
+ },
+ {
+  "en": "Well, that's okay.",
+  "tr": "Bom, tudo bem."
+ },
+ {
+  "en": "Soon, I'll have the power of the demon king. Mwa ha ha!",
+  "tr": "Em breve terei o poder do rei demônio. Muahaha!"
+ },
+ {
+  "en": "I won't let that happen!",
+  "tr": "Não vou deixar isso acontecer!"
+ },
+ {
+  "en": "I underestimated you...",
+  "tr": "Eu te subestimei..."
+ },
+ {
+  "en": "But you can't stop the demon king's arrival!",
+  "tr": "Mas você não pode impedir a chegada do rei demônio!"
+ },
+ {
+  "en": "Ugh. It's so noisy in here.",
+  "tr": "Ugh. Que barulho aqui dentro."
+ },
+ {
+  "en": "Are you the one who summoned me?",
+  "tr": "Foi você quem me invocou?"
+ },
+ {
+  "en": "Yes! Now obey your master",
+  "tr": "Sim! Agora obedeça ao seu mestre"
+ },
+ {
+  "en": "and kill him!",
+  "tr": "e mate-o!"
+ },
+ {
+  "en": "This is funny. Fool, you think you're my master?",
+  "tr": "Que engraçado. Tolo, acha que é meu mestre?"
+ },
+ {
+  "en": "Wh-what? But I'm the one who called you!",
+  "tr": "O-o quê? Mas fui eu quem te chamou!"
+ },
+ {
+  "en": "Yes, and for that, I'll give you the honor of being my first sacrifice.",
+  "tr": "Sim, e por isso vou te dar a honra de ser meu primeiro sacrifício."
+ },
+ {
+  "en": "Human, give me your soul.",
+  "tr": "Humano, me dê sua alma."
+ },
+ {
+  "en": "Wait, no-!",
+  "tr": "Espere, não-!"
+ },
+ {
+  "en": "Grrr...",
+  "tr": "Grrr..."
+ },
+ {
+  "en": "I couldn't stop the ritual...",
+  "tr": "Não consegui impedir o ritual..."
+ },
+ {
+  "en": "Ah, human souls taste the best!",
+  "tr": "Ah, almas humanas são as mais saborosas!"
+ },
+ {
+  "en": "Now it's your turn!",
+  "tr": "Agora é a sua vez!"
+ },
+ {
+  "en": "These wounds are slowing me down...",
+  "tr": "Estes ferimentos estão me atrasando..."
+ },
+ {
+  "en": "Kaiser! You're back?",
+  "tr": "Kaiser! Você voltou?"
+ },
+ {
+  "en": "I'm sorry for everything.",
+  "tr": "Me desculpe por tudo."
+ },
+ {
+  "en": "I'll take care of Diablo.",
+  "tr": "Eu cuido do Diablo."
+ },
+ {
+  "en": "And there's something I want you to know.",
+  "tr": "E tem algo que quero que você saiba."
+ },
+ {
+  "en": "What do you mean, you'll take care of him?",
+  "tr": "Como assim, você cuida dele?"
+ },
+ {
+  "en": "No, are you trying to go down with him?",
+  "tr": "Não, está tentando cair junto com ele?"
+ },
+ {
+  "en": "Listen, Euria wasn't your fault. I don't blame you.",
+  "tr": "Escute, a morte da Euria não foi culpa sua. Não te culpo."
+ },
+ {
+  "en": "Please, I want you to free yourself of all your guilt...",
+  "tr": "Por favor, quero que se liberte de toda a sua culpa..."
+ },
+ {
+  "en": "Go back to the man you used to be...",
+  "tr": "Volte a ser o homem que você era..."
+ },
+ {
+  "en": "No, Kaiser!",
+  "tr": "Não, Kaiser!"
+ },
+ {
+  "en": "Don't do this!",
+  "tr": "Não faça isso!"
+ },
+ {
+  "en": "I can't believe that scum hurt me...",
+  "tr": "Não acredito que aquele verme me feriu..."
+ },
+ {
+  "en": "I'm angry!",
+  "tr": "Estou furioso!"
+ },
+ {
+  "en": "Bring it on, you monster!",
+  "tr": "Pode vir, seu monstro!"
+ },
+ {
+  "en": "...*Pant Pant*",
+  "tr": "...*Arf Arf*"
+ },
+ {
+  "en": "Is it over...?",
+  "tr": "Acabou...?"
+ },
+ {
+  "en": "I've found Duke!",
+  "tr": "Encontrei o Duke!"
+ },
+ {
+  "en": "The castle is collapsing!",
+  "tr": "O castelo está desabando!"
+ },
+ {
+  "en": "Let's take him outside!",
+  "tr": "Vamos levá-lo para fora!"
+ },
+ {
+  "en": "Crystal, I'm glad that the Empire finally fell.",
+  "tr": "Crystal, fico feliz que o Império finalmente caiu."
+ },
+ {
+  "en": "Idiot, where are your manners? She's our queen now!",
+  "tr": "Idiota, cadê seus modos? Ela é nossa rainha agora!"
+ },
+ {
+  "en": "Oops, old habits die hard.",
+  "tr": "Opa, velhos hábitos não mudam."
+ },
+ {
+  "en": "My apology, Your Majesty!",
+  "tr": "Minhas desculpas, Majestade!"
+ },
+ {
+  "en": "Please, you're embarrassing me. I'm still your friend.",
+  "tr": "Por favor, vocês me deixam sem graça. Ainda sou sua amiga."
+ },
+ {
+  "en": "Tamur and Rebecca, are you guys going back home and opening up the restaurant of your dreams?",
+  "tr": "Tamur e Rebecca, vocês vão voltar pra casa e abrir o restaurante dos seus sonhos?"
+ },
+ {
+  "en": "We haven't decided yet.",
+  "tr": "Ainda não decidimos."
+ },
+ {
+  "en": "What do you mean, Rebecca?",
+  "tr": "Como assim, Rebecca?"
+ },
+ {
+  "en": "Last night, you said...!",
+  "tr": "Ontem à noite você disse...!"
+ },
+ {
+  "en": "I said stop talking about us in front of the others!",
+  "tr": "Eu disse pra parar de falar de nós na frente dos outros!"
+ },
+ {
+  "en": "Do I really have to use force?",
+  "tr": "Vou ter mesmo que usar a força?"
+ },
+ {
+  "en": "Ha ha ha, I like watching you two fight.",
+  "tr": "Ha ha ha, adoro ver vocês dois brigando."
+ },
+ {
+  "en": "Duke, are you leaving with Raina?",
+  "tr": "Duke, você vai embora com a Raina?"
+ },
+ {
+  "en": "Yes, we'll be going home.",
+  "tr": "Sim, vamos para casa."
+ },
+ {
+  "en": "Duke, don't forget to drop by my restaurant one day. You promised.",
+  "tr": "Duke, não esqueça de passar no meu restaurante um dia. Você prometeu."
+ },
+ {
+  "en": "Raina, you too.",
+  "tr": "Raina, você também."
+ },
+ {
+  "en": "Okay, we will.",
+  "tr": "Tá bom, a gente vai."
+ },
+ {
+  "en": "I hope that it's all over.",
+  "tr": "Espero que tudo tenha acabado."
+ },
+ {
+  "en": "Perhaps. But the future isn't certain.",
+  "tr": "Talvez. Mas o futuro é incerto."
+ },
+ {
+  "en": "Who knows if another Baramus will appear?",
+  "tr": "Quem sabe se outro Baramus vai aparecer?"
+ },
+ {
+  "en": "I hope he does!",
+  "tr": "Tomara que apareça!"
+ },
+ {
+  "en": "That'll mean we'd all be reunited! Ha ha!",
+  "tr": "Assim todos nós nos reuniríamos de novo! Ha ha!"
+ },
+ {
+  "en": "...I can't believe you just said that!",
+  "tr": "...Não acredito que você disse isso!"
+ },
+ {
+  "en": "I'm glad everything worked out, Duke.",
+  "tr": "Fico feliz que tudo deu certo, Duke."
+ },
+ {
+  "en": "I'm happy to see you smile again.",
+  "tr": "Fico feliz de te ver sorrir de novo."
+ },
+ {
+  "en": "What did you want to tell me?",
+  "tr": "O que você queria me dizer?"
+ },
+ {
+  "en": "I'm leaving town.",
+  "tr": "Vou embora da cidade."
+ },
+ {
+  "en": "Leaving? Why?",
+  "tr": "Embora? Por quê?"
+ },
+ {
+  "en": "I'm going to be strong and save the world, just like the legendary warrior Duke!",
+  "tr": "Vou ficar forte e salvar o mundo, igual ao lendário guerreiro Duke!"
+ },
+ {
+  "en": "Duke? Whoa, that'll be great!",
+  "tr": "Duke? Uau, vai ser incrível!"
+ },
+ {
+  "en": "Then promise me something.",
+  "tr": "Então me prometa uma coisa."
+ },
+ {
+  "en": "You'll come back and be my hero who'll save me from danger.",
+  "tr": "Que vai voltar e ser o meu herói, que vai me salvar do perigo."
+ },
+ {
+  "en": "Fine, I'll be your hero.",
+  "tr": "Tá bom, serei o seu herói."
+ },
+ {
+  "en": "Okay, I promise.",
+  "tr": "Certo, eu prometo."
+ },
+ {
+  "en": "It's been a year since I last saw you, Duke.",
+  "tr": "Faz um ano desde a última vez que te vi, Duke."
+ },
+ {
+  "en": "Are you sure that Sileth broke out of her seal?",
+  "tr": "Tem certeza de que a Sileth rompeu o selo?"
+ },
+ {
+  "en": "Yes, a giant dimensional crevice has formed in the Ancient Ruins.",
+  "tr": "Sim, uma enorme fenda dimensional se abriu nas Ruínas Antigas."
+ },
+ {
+  "en": "She's bringing her soldiers from the demon world.",
+  "tr": "Ela está trazendo seus soldados do mundo dos demônios."
+ },
+ {
+  "en": "I guess I'll have to enter the crevice to wipe them out.",
+  "tr": "Acho que terei que entrar na fenda para acabar com eles."
+ },
+ {
+  "en": "Don't worry. I'll make sure none of them reach our world.",
+  "tr": "Não se preocupe. Garanto que nenhum deles chegará ao nosso mundo."
+ },
+ {
+  "en": "Do you promise to come back alive?",
+  "tr": "Promete voltar vivo?"
+ },
+ {
+  "en": "Yes, I promise.",
+  "tr": "Sim, eu prometo."
+ },
+ {
+  "en": "Everyone, look. There's some kind of room over here.",
+  "tr": "Pessoal, olhem. Tem uma espécie de sala aqui."
+ },
+ {
+  "en": "Err, what's that in the corner?",
+  "tr": "Hã, o que é aquilo no canto?"
+ },
+ {
+  "en": "Be careful--it might be a trap.",
+  "tr": "Cuidado, pode ser uma armadilha."
+ },
+ {
+  "en": "It looks like a dead human body.",
+  "tr": "Parece um cadáver humano."
+ },
+ {
+  "en": "We should get closer and look.",
+  "tr": "Devemos chegar mais perto e olhar."
+ },
+ {
+  "en": "Ugh, I hate dealing with the dead...",
+  "tr": "Ugh, odeio lidar com mortos..."
+ }
+]

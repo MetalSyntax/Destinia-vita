@@ -1,0 +1,154 @@
+[
+ {
+  "en": "Stun",
+  "tr": "Atordoar"
+ },
+ {
+  "en": "Intimidate",
+  "tr": "Intimidar"
+ },
+ {
+  "en": "Crush",
+  "tr": "Esmagar"
+ },
+ {
+  "en": "Absorb",
+  "tr": "Absorver"
+ },
+ {
+  "en": "Training",
+  "tr": "Treino"
+ },
+ {
+  "en": "Destruct",
+  "tr": "Destruir"
+ },
+ {
+  "en": "Solid",
+  "tr": "Solidez"
+ },
+ {
+  "en": "Swift",
+  "tr": "Rapidez"
+ },
+ {
+  "en": "Slaughter",
+  "tr": "Massacre"
+ },
+ {
+  "en": "Heal",
+  "tr": "Curar"
+ },
+ {
+  "en": "Attack with a %d& chance of Stunning an enemy for %d.%d second. This skill lasts for 10 seconds.",
+  "tr": "Ataca com %d& de chance de atordoar um inimigo por %d.%d segundos. Esta habilidade dura 10 segundos."
+ },
+ {
+  "en": "Attack with a %d& chance of decreasing an enemy's Attack Strength by %d& for 10 seconds. This skill lasts for 10 seconds.",
+  "tr": "Ataca com %d& de chance de reduzir em %d& o Ataque do inimigo por 10 segundos. Esta habilidade dura 10 segundos."
+ },
+ {
+  "en": "Attack with a %d& chance of decreasing an enemy's Defense by %d& for 10 seconds. This skill lasts for 10 seconds.",
+  "tr": "Ataca com %d& de chance de reduzir em %d& a Defesa do inimigo por 10 segundos. Esta habilidade dura 10 segundos."
+ },
+ {
+  "en": "Attack with a %d& chance of regaining %d& of inflicted damage as HP. This skill lasts for 10 seconds.",
+  "tr": "Ataca com %d& de chance de recuperar como HP %d& do dano causado. Esta habilidade dura 10 segundos."
+ },
+ {
+  "en": "Reduce the MP consumption of all skills by %d& for 10 seconds.",
+  "tr": "Reduz em %d& o consumo de MP de todas as habilidades por 10 segundos."
+ },
+ {
+  "en": "Increase the Attack Strength of friendly forces by %d& for 10 seconds.",
+  "tr": "Aumenta em %d& o Ataque dos aliados por 10 segundos."
+ },
+ {
+  "en": "Increase the Defense of friendly forces by %d& for 10 seconds.",
+  "tr": "Aumenta em %d& a Defesa dos aliados por 10 segundos."
+ },
+ {
+  "en": "Increase the Evasion Rate of friendly forces by %d& for 10 seconds.",
+  "tr": "Aumenta em %d& a Evasão dos aliados por 10 segundos."
+ },
+ {
+  "en": "Increase the Critical Attack Chance of friendly forces by %d& for 10 seconds.",
+  "tr": "Aumenta em %d& a chance de crítico dos aliados por 10 segundos."
+ },
+ {
+  "en": "Restores my master's HP by %d&.",
+  "tr": "Restaura %d& do HP do meu mestre."
+ },
+ {
+  "en": "Attack",
+  "tr": "Ataque"
+ },
+ {
+  "en": "Defend",
+  "tr": "Defesa"
+ },
+ {
+  "en": "Gold",
+  "tr": "Ouro"
+ },
+ {
+  "en": "Luck",
+  "tr": "Sorte"
+ },
+ {
+  "en": "Accuracy",
+  "tr": "Precisão"
+ },
+ {
+  "en": "Evasion",
+  "tr": "Evasão"
+ },
+ {
+  "en": "Critical",
+  "tr": "Crítico"
+ },
+ {
+  "en": "Health",
+  "tr": "Saúde"
+ },
+ {
+  "en": "Mana",
+  "tr": "Mana"
+ },
+ {
+  "en": "Increase the Attack Strength of friendly forcey forces ",
+  "tr": "Aumenta o Ataque dos aliados "
+ },
+ {
+  "en": "Increase the Defense of friendly forces by %d&.",
+  "tr": "Aumenta em %d& a Defesa dos aliados."
+ },
+ {
+  "en": "Increase your gold drop rate by %d&.",
+  "tr": "Aumenta em %d& o ouro obtido."
+ },
+ {
+  "en": "Increase your item drop rate by %d&.",
+  "tr": "Aumenta em %d& a obtenção de itens."
+ },
+ {
+  "en": "Increase the Accuracy Rate of friendly forces by %d&.",
+  "tr": "Aumenta em %d& a Precisão dos aliados."
+ },
+ {
+  "en": "Increase the Evasion Rate of friendly forces by %d&.",
+  "tr": "Aumenta em %d& a Evasão dos aliados."
+ },
+ {
+  "en": "Increase the Critical Attack Chance of friendly forces by %d&.",
+  "tr": "Aumenta em %d& a chance de crítico dos aliados."
+ },
+ {
+  "en": "Increase the HP of friendly forces by %d&.",
+  "tr": "Aumenta em %d& o HP dos aliados."
+ },
+ {
+  "en": "Increase the MP of friendly forces by %d&.",
+  "tr": "Aumenta em %d& o MP dos aliados."
+ }
+]

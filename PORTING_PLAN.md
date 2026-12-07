@@ -165,3 +165,22 @@ Re-ejecutable en cualquier momento con `porting_tools/build/decompile_all.sh`.
 | **#02** | `Data Abort` en `serialize_shader` (`0xe0003066`) | vitaGL intentaba guardar caché GXP en `ux0:data/shader_cache/DESTINIA1/` pero la carpeta no existía. `sceIoOpen` devolvía `ENOENT` y fallaba al escribir. | Creación automática de directorios de caché y transición a pipeline acelerado por hardware sin depender del traductor dinámico GLSL. |
 | **#03** | `Data Abort` en `unserialize_shader` (`0xe000307a`) | vitaGL intentaba leer un `.gxp` corrupto de 0 bytes dejado por el cuelgue anterior. | Rutina de limpieza en `init.c` que elimina archivos `.gxp` corruptos al arrancar. |
 
+
+---
+
+## Fase 8 — Menú de opciones e idiomas
+
+- [~] **Fase 8: Menú de opciones + idiomas ES/PT (2026-11-13, falta corrida en consola)**
+  - [x] `source/options.c`: menú Start+Select (juego en pausa, dibujado con fuente 8x8 en un frame 400x240 RGB565 que reemplaza al del juego): remapeo de Ataque/Habilidad 1-3/Ranura 1-2, idioma de texto, FPS (ORIGINAL/30, atajo Select+R), filtro y aspecto, restaurar botones. Persistido en `ux0:data/destinia/controls.txt`. Start y Select ahora actúan al soltar para no filtrar los combos al juego.
+  - [x] Idioma: `java.c` sirve `assets/<es|pt>/X_en.*` si existe (si no, inglés). Cambio en vivo: `set_text_language()` recarga `loadGameTxt`/`loadItemInfo`/`loadMonInfoData` (buffers fijos); las tablas TDT en `Mem_staticAlloc` (equipo, habilidades, títulos) cambian al cargar partida.
+  - [x] Formatos verificados en el pseudo-C: `.tdt` (u16 n + u16 len/bytes; gametxt cabe en MMain+0xa24, 12000 B), `.gdt` de registros fijos (item 0xa6, quest 0xac, mon_data 0x20), `.ddt` diálogos (índice u32 off/u16 size, bloques con offsets de línea), `.sdt` (op 0x0d = u16 len + texto, buffer Game+0x140c de 80 B). Nada va comprimido en los `_en`.
+  - [x] `scripts/destinia_lang.py` export/build/test/zip (repack idéntico verificado en los 24 archivos); plantillas en `destinia_translation/es|pt`; 8 textos fijos del .so en `libstrings.txt`, aplicados solo si coincide el sha1 del .so y el padding.
+  - [x] Build: el `libvitaGL.a` actual trae sus propios `egl*` → `-Wl,--allow-multiple-definition` (igual que ILLUSIA).
+  - [ ] Probar en consola: menú, combos Start/Select, cambio de idioma en vivo, textos largos en cuadros de UI.
+
+- [~] **Acentos en pantalla (2026-11-14, falta corrida en consola)**
+  - [x] Fuente del juego (`dotum08.fnt`, verificada en `Font_drawString`/`_setFontBuf`): 95 glifos ASCII de 6x11 (9 B) + 2350 hangul de 10x10 (13 B), bits LSB primero. El pack lleva una copia en crudo (sin ZCP) con glifos nuevos compuestos desde las letras del propio juego + tilde dibujada en el mismo estilo.
+  - [x] Los 9 más usados (á í ã é ó ê ç ú ñ) van en códigos ASCII que ningún texto en inglés muestra (`^ \` { | } @ _ ;` y 0x7F): mismo ancho de 6 px, 1 byte. El resto (¡ ¿ É Á Í Ó Ú Ñ Ç Ã Õ Â Ê Ô À ô à õ â ü...) usa las últimas sílabas hangul (0xC8 0xFE..., 2 bytes, celda de 10 px); ¡ y ¿ alineados a la derecha. Cualquier otro se pliega a ASCII. `build` valida los límites en bytes (gametxt 9815/12000 ES), `test` comprueba que ningún texto inglés usa esos códigos.
+  - [x] `java.c` sirve esa fuente desde `assets/es|pt/` en cualquier idioma (solo cambia glifos que el inglés no usa), así el cambio de idioma en vivo no depende de recargar la fuente.
+  - [ ] Riesgo conocido: el ajuste de línea del motor solo considera letras A-Z, así que una palabra con tilde puede cortarse en el borde de una línea.
+  - Descartado por riesgo: orden "nombre + prefijo" del equipo (un solo `"%s %s"` compartido por varios sitios del .so; cambiarlo exige parchear código) y textos dibujados en imágenes `.wpn` (requiere redibujar arte).

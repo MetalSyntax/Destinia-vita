@@ -187,6 +187,20 @@ void graphics_enhancer_cycle_aspect(void) {
     l_info("[Graphics] Aspect Ratio changed to: %s", s_aspect_names[s_current_aspect]);
 }
 
+void graphics_enhancer_set_filter(GraphicsFilterMode mode) {
+    if (mode >= 0 && mode < FILTER_MAX_COUNT && s_current_filter != mode) {
+        s_current_filter = mode;
+        save_config();
+    }
+}
+
+void graphics_enhancer_set_aspect(GraphicsAspectMode mode) {
+    if (mode >= 0 && mode < ASPECT_MAX_COUNT && s_current_aspect != mode) {
+        s_current_aspect = mode;
+        save_config();
+    }
+}
+
 const char *graphics_enhancer_get_filter_name(void) {
     return s_filter_names[s_current_filter];
 }

@@ -1,0 +1,1432 @@
+[
+ {
+  "en": "Inferior HP Potion",
+  "tr": "Poción HP Inferior",
+  "max": 31
+ },
+ {
+  "en": "Restores 500 HP over 10 seconds.",
+  "tr": "Restaura 500 HP en 10 segundos.",
+  "max": 119
+ },
+ {
+  "en": "Mediocre HP Potion",
+  "tr": "Poción HP Mediocre",
+  "max": 31
+ },
+ {
+  "en": "Restores 1000 HP over 10 seconds.",
+  "tr": "Restaura 1000 HP en 10 segundos.",
+  "max": 119
+ },
+ {
+  "en": "Average HP Potion",
+  "tr": "Poción HP Media",
+  "max": 31
+ },
+ {
+  "en": "Restores 1500 HP over 10 seconds.",
+  "tr": "Restaura 1500 HP en 10 segundos.",
+  "max": 119
+ },
+ {
+  "en": "Superior HP Potion",
+  "tr": "Poción HP Superior",
+  "max": 31
+ },
+ {
+  "en": "Restores 2000 HP over 10 seconds.",
+  "tr": "Restaura 2000 HP en 10 segundos.",
+  "max": 119
+ },
+ {
+  "en": "Supreme HP Potion",
+  "tr": "Poción HP Suprema",
+  "max": 31
+ },
+ {
+  "en": "Restores 2500 HP over 10 seconds.",
+  "tr": "Restaura 2500 HP en 10 segundos.",
+  "max": 119
+ },
+ {
+  "en": "Inferior MP Potion",
+  "tr": "Poción MP Inferior",
+  "max": 31
+ },
+ {
+  "en": "Restores 50 MP over 10 seconds.",
+  "tr": "Restaura 50 MP en 10 segundos.",
+  "max": 119
+ },
+ {
+  "en": "Mediocre MP Potion",
+  "tr": "Poción MP Mediocre",
+  "max": 31
+ },
+ {
+  "en": "Restores 100 MP over 10 seconds.",
+  "tr": "Restaura 100 MP en 10 segundos.",
+  "max": 119
+ },
+ {
+  "en": "Average MP Potion",
+  "tr": "Poción MP Media",
+  "max": 31
+ },
+ {
+  "en": "Restores 150 MP over 10 seconds.",
+  "tr": "Restaura 150 MP en 10 segundos.",
+  "max": 119
+ },
+ {
+  "en": "Superior MP Potion",
+  "tr": "Poción MP Superior",
+  "max": 31
+ },
+ {
+  "en": "Restores 200 MP over 10 seconds.",
+  "tr": "Restaura 200 MP en 10 segundos.",
+  "max": 119
+ },
+ {
+  "en": "Supreme MP Potion",
+  "tr": "Poción MP Suprema",
+  "max": 31
+ },
+ {
+  "en": "Restores 250 MP over 10 seconds.",
+  "tr": "Restaura 250 MP en 10 segundos.",
+  "max": 119
+ },
+ {
+  "en": "Inferior HP Vial",
+  "tr": "Frasco HP Inferior",
+  "max": 31
+ },
+ {
+  "en": "Instantly restores 500 HP. ",
+  "tr": "Restaura 500 HP al instante. ",
+  "max": 119
+ },
+ {
+  "en": "Mediocre HP Vial",
+  "tr": "Frasco HP Mediocre",
+  "max": 31
+ },
+ {
+  "en": "Instantly restores 1000 HP.",
+  "tr": "Restaura 1000 HP al instante.",
+  "max": 119
+ },
+ {
+  "en": "Average HP Vial",
+  "tr": "Frasco HP Medio",
+  "max": 31
+ },
+ {
+  "en": "Instantly restores 1500 HP.",
+  "tr": "Restaura 1500 HP al instante.",
+  "max": 119
+ },
+ {
+  "en": "Superior HP Vial",
+  "tr": "Frasco HP Superior",
+  "max": 31
+ },
+ {
+  "en": "Instantly restores 2000 HP.",
+  "tr": "Restaura 2000 HP al instante.",
+  "max": 119
+ },
+ {
+  "en": "Supreme HP Vial",
+  "tr": "Frasco HP Supremo",
+  "max": 31
+ },
+ {
+  "en": "Instantly restores 2500 HP.",
+  "tr": "Restaura 2500 HP al instante.",
+  "max": 119
+ },
+ {
+  "en": "Inferior MP Vial",
+  "tr": "Frasco MP Inferior",
+  "max": 31
+ },
+ {
+  "en": "Instantly restores 50 MP.",
+  "tr": "Restaura 50 MP al instante.",
+  "max": 119
+ },
+ {
+  "en": "Mediocre MP Vial",
+  "tr": "Frasco MP Mediocre",
+  "max": 31
+ },
+ {
+  "en": "Instantly restores 100 MP.",
+  "tr": "Restaura 100 MP al instante.",
+  "max": 119
+ },
+ {
+  "en": "Average MP Vial",
+  "tr": "Frasco MP Medio",
+  "max": 31
+ },
+ {
+  "en": "Instantly restores 150 MP.",
+  "tr": "Restaura 150 MP al instante.",
+  "max": 119
+ },
+ {
+  "en": "Superior MP Vial",
+  "tr": "Frasco MP Superior",
+  "max": 31
+ },
+ {
+  "en": "Instantly restores 200 MP.",
+  "tr": "Restaura 200 MP al instante.",
+  "max": 119
+ },
+ {
+  "en": "Supreme MP Vial",
+  "tr": "Frasco MP Supremo",
+  "max": 31
+ },
+ {
+  "en": "Instantly restores 250 MP.",
+  "tr": "Restaura 250 MP al instante.",
+  "max": 119
+ },
+ {
+  "en": "Celestial HP Vial",
+  "tr": "Frasco HP Celestial",
+  "max": 31
+ },
+ {
+  "en": "Instantly restores 100% HP.",
+  "tr": "Restaura el 100% del HP al instante.",
+  "max": 119
+ },
+ {
+  "en": "Celestial MP Vial",
+  "tr": "Frasco MP Celestial",
+  "max": 31
+ },
+ {
+  "en": "Instantly restores 100% MP.",
+  "tr": "Restaura el 100% del MP al instante.",
+  "max": 119
+ },
+ {
+  "en": "Ultimate Celestial Vial",
+  "tr": "Frasco Celestial Definitivo",
+  "max": 31
+ },
+ {
+  "en": "Instantly restores 100% HP and MP.",
+  "tr": "Restaura el 100% del HP y MP al instante.",
+  "max": 119
+ },
+ {
+  "en": "Inferior Strength Orb",
+  "tr": "Orbe de Fuerza Inferior",
+  "max": 31
+ },
+ {
+  "en": "Adds 1 Strength when equipped to an Inferior equipment item (Lv 1 ~ 19) ",
+  "tr": "Añade 1 de Fuerza al engarzarse en equipo Inferior (NV 1 ~ 19) ",
+  "max": 119
+ },
+ {
+  "en": "Mediocre Strength Orb",
+  "tr": "Orbe de Fuerza Mediocre",
+  "max": 31
+ },
+ {
+  "en": "Adds 2 Strength when equipped to a Mediocre equipment item (Lv 20 ~ 39)",
+  "tr": "Añade 2 de Fuerza al engarzarse en equipo Mediocre (NV 20 ~ 39)",
+  "max": 119
+ },
+ {
+  "en": "Average Strength Orb",
+  "tr": "Orbe de Fuerza Medio",
+  "max": 31
+ },
+ {
+  "en": "Adds 3 Strength when equipped to an Average equipment item (Lv 40 ~ 59)",
+  "tr": "Añade 3 de Fuerza al engarzarse en equipo Medio (NV 40 ~ 59)",
+  "max": 119
+ },
+ {
+  "en": "Superior Strength Orb",
+  "tr": "Orbe de Fuerza Superior",
+  "max": 31
+ },
+ {
+  "en": "Adds 4 Strength when equipped to a Superior equipment item (Lv 60 ~ 79)",
+  "tr": "Añade 4 de Fuerza al engarzarse en equipo Superior (NV 60 ~ 79)",
+  "max": 119
+ },
+ {
+  "en": "Supreme Strength Orb",
+  "tr": "Orbe de Fuerza Supremo",
+  "max": 31
+ },
+ {
+  "en": "Adds 5 Strength when equipped to a Supreme equipment item (Lv 80 ~ 99)",
+  "tr": "Añade 5 de Fuerza al engarzarse en equipo Supremo (NV 80 ~ 99)",
+  "max": 119
+ },
+ {
+  "en": "Celestial Strength Orb",
+  "tr": "Orbe de Fuerza Celestial",
+  "max": 31
+ },
+ {
+  "en": "Adds 6 Strength when equipped to an equipment item at any level.",
+  "tr": "Añade 6 de Fuerza al engarzarse en equipo de cualquier nivel.",
+  "max": 119
+ },
+ {
+  "en": "Inferior Dexterity Orb",
+  "tr": "Orbe de Destreza Inferior",
+  "max": 31
+ },
+ {
+  "en": "Adds 1 Dexterity when equipped to an Inferior equipment item (Lv 1 ~ 19) ",
+  "tr": "Añade 1 de Destreza al engarzarse en equipo Inferior (NV 1 ~ 19) ",
+  "max": 119
+ },
+ {
+  "en": "Mediocre Dexterity Orb",
+  "tr": "Orbe de Destreza Mediocre",
+  "max": 31
+ },
+ {
+  "en": "Adds 2 Dexterity when equipped to a Mediocre equipment item (Lv 20 ~ 39)",
+  "tr": "Añade 2 de Destreza al engarzarse en equipo Mediocre (NV 20 ~ 39)",
+  "max": 119
+ },
+ {
+  "en": "Average Dexterity Orb",
+  "tr": "Orbe de Destreza Medio",
+  "max": 31
+ },
+ {
+  "en": "Adds 3 Dexterity when equipped to an Average equipment item (Lv 40 ~ 59)",
+  "tr": "Añade 3 de Destreza al engarzarse en equipo Medio (NV 40 ~ 59)",
+  "max": 119
+ },
+ {
+  "en": "Superior Dexterity Orb",
+  "tr": "Orbe de Destreza Superior",
+  "max": 31
+ },
+ {
+  "en": "Adds 4 Dexterity when equipped to a Superior equipment item (Lv 60 ~ 79)",
+  "tr": "Añade 4 de Destreza al engarzarse en equipo Superior (NV 60 ~ 79)",
+  "max": 119
+ },
+ {
+  "en": "Supreme Dexterity Orb",
+  "tr": "Orbe de Destreza Supremo",
+  "max": 31
+ },
+ {
+  "en": "Adds 5 Dexterity when equipped to a Supreme equipment item (Lv 80 ~ 99)",
+  "tr": "Añade 5 de Destreza al engarzarse en equipo Supremo (NV 80 ~ 99)",
+  "max": 119
+ },
+ {
+  "en": "Celestial Dexterity Orb",
+  "tr": "Orbe de Destreza Celestial",
+  "max": 31
+ },
+ {
+  "en": "Adds 6 Dexterity when equipped to an equipment item at any level.",
+  "tr": "Añade 6 de Destreza al engarzarse en equipo de cualquier nivel.",
+  "max": 119
+ },
+ {
+  "en": "Inferior Vitality Orb",
+  "tr": "Orbe de Vitalidad Inferior",
+  "max": 31
+ },
+ {
+  "en": "Adds 1 Vitality when equipped to an Inferior equipment item (Lv 1 ~ 19) ",
+  "tr": "Añade 1 de Vitalidad al engarzarse en equipo Inferior (NV 1 ~ 19) ",
+  "max": 119
+ },
+ {
+  "en": "Mediocre Vitality Orb",
+  "tr": "Orbe de Vitalidad Mediocre",
+  "max": 31
+ },
+ {
+  "en": "Adds 2 Vitality when equipped to a Mediocre equipment item (Lv 20 ~ 39)",
+  "tr": "Añade 2 de Vitalidad al engarzarse en equipo Mediocre (NV 20 ~ 39)",
+  "max": 119
+ },
+ {
+  "en": "Average Vitality Orb",
+  "tr": "Orbe de Vitalidad Medio",
+  "max": 31
+ },
+ {
+  "en": "Adds 3 Vitality when equipped to an Average equipment item (Lv 40 ~ 59)",
+  "tr": "Añade 3 de Vitalidad al engarzarse en equipo Medio (NV 40 ~ 59)",
+  "max": 119
+ },
+ {
+  "en": "Superior Vitality Orb",
+  "tr": "Orbe de Vitalidad Superior",
+  "max": 31
+ },
+ {
+  "en": "Adds 4 Vitality when equipped to a Superior equipment item (Lv 60 ~ 79)",
+  "tr": "Añade 4 de Vitalidad al engarzarse en equipo Superior (NV 60 ~ 79)",
+  "max": 119
+ },
+ {
+  "en": "Supreme Vitality Orb",
+  "tr": "Orbe de Vitalidad Supremo",
+  "max": 31
+ },
+ {
+  "en": "Adds 5 Vitality when equipped to a Supreme equipment item (Lv 80 ~ 99)",
+  "tr": "Añade 5 de Vitalidad al engarzarse en equipo Supremo (NV 80 ~ 99)",
+  "max": 119
+ },
+ {
+  "en": "Celestial Vitality Orb",
+  "tr": "Orbe de Vitalidad Celestial",
+  "max": 31
+ },
+ {
+  "en": "Adds 6 Vitality when equipped to an equipment item at any level.",
+  "tr": "Añade 6 de Vitalidad al engarzarse en equipo de cualquier nivel.",
+  "max": 119
+ },
+ {
+  "en": "Inferior Intelligence Orb",
+  "tr": "Orbe de Intelecto Inferior",
+  "max": 31
+ },
+ {
+  "en": "Adds 1 Intelligence when equipped to an Inferior equipment item (Lv 1 ~ 19) ",
+  "tr": "Añade 1 de Inteligencia al engarzarse en equipo Inferior (NV 1 ~ 19) ",
+  "max": 119
+ },
+ {
+  "en": "Mediocre Intelligence Orb",
+  "tr": "Orbe de Intelecto Mediocre",
+  "max": 31
+ },
+ {
+  "en": "Adds 2 Intelligence when equipped to a Mediocre equipment item (Lv 20 ~ 39)",
+  "tr": "Añade 2 de Inteligencia al engarzarse en equipo Mediocre (NV 20 ~ 39)",
+  "max": 119
+ },
+ {
+  "en": "Average Intelligence Orb",
+  "tr": "Orbe de Intelecto Medio",
+  "max": 31
+ },
+ {
+  "en": "Adds 3 Intelligence when equipped to an Average equipment item (Lv 40 ~ 59)",
+  "tr": "Añade 3 de Inteligencia al engarzarse en equipo Medio (NV 40 ~ 59)",
+  "max": 119
+ },
+ {
+  "en": "Superior Intelligence Orb",
+  "tr": "Orbe de Intelecto Superior",
+  "max": 31
+ },
+ {
+  "en": "Adds 4 Intelligence when equipped to a Superior equipment item (Lv 60 ~ 79)",
+  "tr": "Añade 4 de Inteligencia al engarzarse en equipo Superior (NV 60 ~ 79)",
+  "max": 119
+ },
+ {
+  "en": "Supreme Intelligence Orb",
+  "tr": "Orbe de Intelecto Supremo",
+  "max": 31
+ },
+ {
+  "en": "Adds 5 Intelligence when equipped to a Supreme equipment item (Lv 80 ~ 99)",
+  "tr": "Añade 5 de Inteligencia al engarzarse en equipo Supremo (NV 80 ~ 99)",
+  "max": 119
+ },
+ {
+  "en": "Celestial Intelligence Orb",
+  "tr": "Orbe de Intelecto Celestial",
+  "max": 31
+ },
+ {
+  "en": "Adds 6 Intelligence when equipped to an equipment item at any level.",
+  "tr": "Añade 6 de Inteligencia al engarzarse en equipo de cualquier nivel.",
+  "max": 119
+ },
+ {
+  "en": "Inferior Accuracy Orb",
+  "tr": "Orbe de Precisión Inferior",
+  "max": 31
+ },
+ {
+  "en": "Adds 0.2 Accuracy Rate when equipped to an Inferior equipment item (Lv 1 ~ 19) ",
+  "tr": "Añade 0.2 de Precisión al engarzarse en equipo Inferior (NV 1 ~ 19) ",
+  "max": 119
+ },
+ {
+  "en": "Mediocre Accuracy Orb",
+  "tr": "Orbe de Precisión Mediocre",
+  "max": 31
+ },
+ {
+  "en": "Adds 0.4 Accuracy Rate when equipped to a Mediocre equipment item (Lv 20 ~ 39)",
+  "tr": "Añade 0.4 de Precisión al engarzarse en equipo Mediocre (NV 20 ~ 39)",
+  "max": 119
+ },
+ {
+  "en": "Average Accuracy Orb",
+  "tr": "Orbe de Precisión Medio",
+  "max": 31
+ },
+ {
+  "en": "Adds 0.6 Accuracy Rate when equipped to an Average equipment item (Lv 40 ~ 59)",
+  "tr": "Añade 0.6 de Precisión al engarzarse en equipo Medio (NV 40 ~ 59)",
+  "max": 119
+ },
+ {
+  "en": "Superior Accuracy Orb",
+  "tr": "Orbe de Precisión Superior",
+  "max": 31
+ },
+ {
+  "en": "Adds 0.8 Accuracy Rate when equipped to a Superior equipment item (Lv 60 ~ 79)",
+  "tr": "Añade 0.8 de Precisión al engarzarse en equipo Superior (NV 60 ~ 79)",
+  "max": 119
+ },
+ {
+  "en": "Supreme Accuracy Orb",
+  "tr": "Orbe de Precisión Supremo",
+  "max": 31
+ },
+ {
+  "en": "Adds 1 Accuracy Rate when equipped to a Supreme equipment item (Lv 80 ~ 99)",
+  "tr": "Añade 1 de Precisión al engarzarse en equipo Supremo (NV 80 ~ 99)",
+  "max": 119
+ },
+ {
+  "en": "Celestial Accuracy Orb",
+  "tr": "Orbe de Precisión Celestial",
+  "max": 31
+ },
+ {
+  "en": "Adds 1.2 Accuracy Rate when equipped to an equipment item at any level.",
+  "tr": "Añade 1.2 de Precisión al engarzarse en equipo de cualquier nivel.",
+  "max": 119
+ },
+ {
+  "en": "Inferior Evasion Orb",
+  "tr": "Orbe de Evasión Inferior",
+  "max": 31
+ },
+ {
+  "en": "Adds 0.2 Evasion Rate when equipped to an Inferior equipment item (Lv 1 ~ 19) ",
+  "tr": "Añade 0.2 de Evasión al engarzarse en equipo Inferior (NV 1 ~ 19) ",
+  "max": 119
+ },
+ {
+  "en": "Mediocre Evasion Orb",
+  "tr": "Orbe de Evasión Mediocre",
+  "max": 31
+ },
+ {
+  "en": "Adds 0.4 Evasion Rate when equipped to a Mediocre equipment item (Lv 20 ~ 39)",
+  "tr": "Añade 0.4 de Evasión al engarzarse en equipo Mediocre (NV 20 ~ 39)",
+  "max": 119
+ },
+ {
+  "en": "Average Evasion Orb",
+  "tr": "Orbe de Evasión Medio",
+  "max": 31
+ },
+ {
+  "en": "Adds 0.6 Evasion Rate when equipped to an Average equipment item (Lv 40 ~ 59)",
+  "tr": "Añade 0.6 de Evasión al engarzarse en equipo Medio (NV 40 ~ 59)",
+  "max": 119
+ },
+ {
+  "en": "Superior Evasion Orb",
+  "tr": "Orbe de Evasión Superior",
+  "max": 31
+ },
+ {
+  "en": "Adds 0.8 Evasion Rate when equipped to a Superior equipment item (Lv 60 ~ 79)",
+  "tr": "Añade 0.8 de Evasión al engarzarse en equipo Superior (NV 60 ~ 79)",
+  "max": 119
+ },
+ {
+  "en": "Supreme Evasion Orb",
+  "tr": "Orbe de Evasión Supremo",
+  "max": 31
+ },
+ {
+  "en": "Adds 1 Evasion Rate when equipped to a Supreme equipment item (Lv 80 ~ 99)",
+  "tr": "Añade 1 de Evasión al engarzarse en equipo Supremo (NV 80 ~ 99)",
+  "max": 119
+ },
+ {
+  "en": "Celestial Evasion Orb",
+  "tr": "Orbe de Evasión Celestial",
+  "max": 31
+ },
+ {
+  "en": "Adds 1.2 Evasion Rate when equipped to an equipment item at any level.",
+  "tr": "Añade 1.2 de Evasión al engarzarse en equipo de cualquier nivel.",
+  "max": 119
+ },
+ {
+  "en": "Inferior Critical Orb",
+  "tr": "Orbe Crítico Inferior",
+  "max": 31
+ },
+ {
+  "en": "Adds 0.2 Critical Attack Chance when equipped to an Inferior equipment item (Lv 1 ~ 19) ",
+  "tr": "Añade 0.2 de Prob. de Crítico al engarzarse en equipo Inferior (NV 1 ~ 19) ",
+  "max": 119
+ },
+ {
+  "en": "Mediocre Critical Orb",
+  "tr": "Orbe Crítico Mediocre",
+  "max": 31
+ },
+ {
+  "en": "Adds 0.4 Critical Attack Chance when equipped to a Mediocre equipment item (Lv 20 ~ 39)",
+  "tr": "Añade 0.4 de Prob. de Crítico al engarzarse en equipo Mediocre (NV 20 ~ 39)",
+  "max": 119
+ },
+ {
+  "en": "Average Critical Orb",
+  "tr": "Orbe Crítico Medio",
+  "max": 31
+ },
+ {
+  "en": "Adds 0.6 Critical Attack Chance when equipped to an Average equipment item (Lv 40 ~ 59)",
+  "tr": "Añade 0.6 de Prob. de Crítico al engarzarse en equipo Medio (NV 40 ~ 59)",
+  "max": 119
+ },
+ {
+  "en": "Superior Critical Orb",
+  "tr": "Orbe Crítico Superior",
+  "max": 31
+ },
+ {
+  "en": "Adds 0.8 Critical Attack Chance when equipped to a Superior equipment item (Lv 60 ~ 79)",
+  "tr": "Añade 0.8 de Prob. de Crítico al engarzarse en equipo Superior (NV 60 ~ 79)",
+  "max": 119
+ },
+ {
+  "en": "Supreme Critical Orb",
+  "tr": "Orbe Crítico Supremo",
+  "max": 31
+ },
+ {
+  "en": "Adds 1 Critical Attack Chance when equipped to a Supreme equipment item (Lv 80 ~ 99)",
+  "tr": "Añade 1 de Prob. de Crítico al engarzarse en equipo Supremo (NV 80 ~ 99)",
+  "max": 119
+ },
+ {
+  "en": "Celestial Critical Orb",
+  "tr": "Orbe Crítico Celestial",
+  "max": 31
+ },
+ {
+  "en": "Adds 1.2 Critical Attack Chance when equipped to an equipment item at any level.",
+  "tr": "Añade 1.2 de Prob. de Crítico al engarzarse en equipo de cualquier nivel.",
+  "max": 119
+ },
+ {
+  "en": "Inferior Vampire Orb",
+  "tr": "Orbe Vampiro Inferior",
+  "max": 31
+ },
+ {
+  "en": "Adds 0.2 Vampiric Rate when equipped to an Inferior equipment item (Lv 1 ~ 19) ",
+  "tr": "Añade 0.2 de Vampirismo al engarzarse en equipo Inferior (NV 1 ~ 19) ",
+  "max": 119
+ },
+ {
+  "en": "Mediocre Vampire Orb",
+  "tr": "Orbe Vampiro Mediocre",
+  "max": 31
+ },
+ {
+  "en": "Adds 0.4 Vampiric Rate when equipped to a Mediocre equipment item (Lv 20 ~ 39)",
+  "tr": "Añade 0.4 de Vampirismo al engarzarse en equipo Mediocre (NV 20 ~ 39)",
+  "max": 119
+ },
+ {
+  "en": "Average Vampire Orb",
+  "tr": "Orbe Vampiro Medio",
+  "max": 31
+ },
+ {
+  "en": "Adds 0.6 Vampiric Rate when equipped to an Average equipment item (Lv 40 ~ 59)",
+  "tr": "Añade 0.6 de Vampirismo al engarzarse en equipo Medio (NV 40 ~ 59)",
+  "max": 119
+ },
+ {
+  "en": "Superior Vampire Orb",
+  "tr": "Orbe Vampiro Superior",
+  "max": 31
+ },
+ {
+  "en": "Adds 0.8 Vampiric Rate when equipped to a Superior equipment item (Lv 60 ~ 79)",
+  "tr": "Añade 0.8 de Vampirismo al engarzarse en equipo Superior (NV 60 ~ 79)",
+  "max": 119
+ },
+ {
+  "en": "Supreme Vampire Orb",
+  "tr": "Orbe Vampiro Supremo",
+  "max": 31
+ },
+ {
+  "en": "Adds 1 Vampiric Rate when equipped to a Supreme equipment item (Lv 80 ~ 99)",
+  "tr": "Añade 1 de Vampirismo al engarzarse en equipo Supremo (NV 80 ~ 99)",
+  "max": 119
+ },
+ {
+  "en": "Celestial Vampire Orb",
+  "tr": "Orbe Vampiro Celestial",
+  "max": 31
+ },
+ {
+  "en": "Adds 1.2 Vampiric Rate when equipped to an equipment item at any level.",
+  "tr": "Añade 1.2 de Vampirismo al engarzarse en equipo de cualquier nivel.",
+  "max": 119
+ },
+ {
+  "en": "Small Backpack",
+  "tr": "Mochila Pequeña",
+  "max": 31
+ },
+ {
+  "en": "Provides 4 Inventory slots.",
+  "tr": "Otorga 4 espacios de inventario.",
+  "max": 119
+ },
+ {
+  "en": "Simple Backpack",
+  "tr": "Mochila Sencilla",
+  "max": 31
+ },
+ {
+  "en": "Provides 6 Inventory slots.",
+  "tr": "Otorga 6 espacios de inventario.",
+  "max": 119
+ },
+ {
+  "en": "Large Backpack",
+  "tr": "Mochila Grande",
+  "max": 31
+ },
+ {
+  "en": "Provides 8 Inventory slots.",
+  "tr": "Otorga 8 espacios de inventario.",
+  "max": 119
+ },
+ {
+  "en": "Traveler's Backpack",
+  "tr": "Mochila de Viajero",
+  "max": 31
+ },
+ {
+  "en": "Provides 10 Inventory slots.",
+  "tr": "Otorga 10 espacios de inventario.",
+  "max": 119
+ },
+ {
+  "en": "Expert's Backpack",
+  "tr": "Mochila de Experto",
+  "max": 31
+ },
+ {
+  "en": "Provides 12 Inventory slots.",
+  "tr": "Otorga 12 espacios de inventario.",
+  "max": 119
+ },
+ {
+  "en": "Celestial Backpack (S)",
+  "tr": "Mochila Celestial (P)",
+  "max": 31
+ },
+ {
+  "en": "Provides 16 Inventory slots.",
+  "tr": "Otorga 16 espacios de inventario.",
+  "max": 119
+ },
+ {
+  "en": "Celestial Backpack (M)",
+  "tr": "Mochila Celestial (M)",
+  "max": 31
+ },
+ {
+  "en": "Provides 20 Inventory slots.",
+  "tr": "Otorga 20 espacios de inventario.",
+  "max": 119
+ },
+ {
+  "en": "Celestial Backpack (L)",
+  "tr": "Mochila Celestial (G)",
+  "max": 31
+ },
+ {
+  "en": "Provides 24 Inventory slots.",
+  "tr": "Otorga 24 espacios de inventario.",
+  "max": 119
+ },
+ {
+  "en": "Copper",
+  "tr": "Cobre",
+  "max": 31
+ },
+ {
+  "en": "This can be used to create Inferior equipment (Lv 1 ~ 19) ",
+  "tr": "Sirve para crear equipo Inferior (NV 1 ~ 19) ",
+  "max": 119
+ },
+ {
+  "en": "Steel",
+  "tr": "Acero",
+  "max": 31
+ },
+ {
+  "en": "This can be used to create Mediocre equipment (Lv 20 ~ 39)",
+  "tr": "Sirve para crear equipo Mediocre (NV 20 ~ 39)",
+  "max": 119
+ },
+ {
+  "en": "Mithril",
+  "tr": "Mithril",
+  "max": 31
+ },
+ {
+  "en": "This can be used to create Average equipment (Lv 40 ~ 59) ",
+  "tr": "Sirve para crear equipo Medio (NV 40 ~ 59) ",
+  "max": 119
+ },
+ {
+  "en": "Thorium",
+  "tr": "Torio",
+  "max": 31
+ },
+ {
+  "en": "This can be used to create Superior equipment (Lv 60 ~ 79)",
+  "tr": "Sirve para crear equipo Superior (NV 60 ~ 79)",
+  "max": 119
+ },
+ {
+  "en": "Orihalcon",
+  "tr": "Oricalco",
+  "max": 31
+ },
+ {
+  "en": "This can be used to create Supreme equipment (Lv 80 ~ 99)",
+  "tr": "Sirve para crear equipo Supremo (NV 80 ~ 99)",
+  "max": 119
+ },
+ {
+  "en": "Worn Leather",
+  "tr": "Cuero Gastado",
+  "max": 31
+ },
+ {
+  "en": "Tough Leather",
+  "tr": "Cuero Resistente",
+  "max": 31
+ },
+ {
+  "en": "Durable Leather",
+  "tr": "Cuero Duradero",
+  "max": 31
+ },
+ {
+  "en": "Magic Leather",
+  "tr": "Cuero Mágico",
+  "max": 31
+ },
+ {
+  "en": "Dragon Leather",
+  "tr": "Cuero de Dragón",
+  "max": 31
+ },
+ {
+  "en": "Linen",
+  "tr": "Lino",
+  "max": 31
+ },
+ {
+  "en": "Wool",
+  "tr": "Lana",
+  "max": 31
+ },
+ {
+  "en": "Silk",
+  "tr": "Seda",
+  "max": 31
+ },
+ {
+  "en": "Magic Fabric",
+  "tr": "Tela Mágica",
+  "max": 31
+ },
+ {
+  "en": "Rune Fabric",
+  "tr": "Tela Rúnica",
+  "max": 31
+ },
+ {
+  "en": "Life Plant",
+  "tr": "Planta de la Vida",
+  "max": 31
+ },
+ {
+  "en": "This can be used to create Inferior potions (Lv 1 ~ 19) ",
+  "tr": "Sirve para crear pociones Inferiores (NV 1 ~ 19) ",
+  "max": 119
+ },
+ {
+  "en": "Mystic Leaf",
+  "tr": "Hoja Mística",
+  "max": 31
+ },
+ {
+  "en": "This can be used to create Mediocre potions (Lv 20 ~ 39)",
+  "tr": "Sirve para crear pociones Mediocres (NV 20 ~ 39)",
+  "max": 119
+ },
+ {
+  "en": "Magic Plant",
+  "tr": "Planta Mágica",
+  "max": 31
+ },
+ {
+  "en": "This can be used to create Average potions (Lv 40 ~ 59) ",
+  "tr": "Sirve para crear pociones Medias (NV 40 ~ 59) ",
+  "max": 119
+ },
+ {
+  "en": "Ginseng",
+  "tr": "Ginseng",
+  "max": 31
+ },
+ {
+  "en": "This can be used to create Superior potions (Lv 60 ~ 79)",
+  "tr": "Sirve para crear pociones Superiores (NV 60 ~ 79)",
+  "max": 119
+ },
+ {
+  "en": "Illusion Leaf",
+  "tr": "Hoja Ilusoria",
+  "max": 31
+ },
+ {
+  "en": "This can be used to create Supreme potions (Lv 80 ~ 99)",
+  "tr": "Sirve para crear pociones Supremas (NV 80 ~ 99)",
+  "max": 119
+ },
+ {
+  "en": "Magic Powder",
+  "tr": "Polvo Mágico",
+  "max": 31
+ },
+ {
+  "en": "Fairy Powder",
+  "tr": "Polvo de Hada",
+  "max": 31
+ },
+ {
+  "en": "Abyss Powder",
+  "tr": "Polvo del Abismo",
+  "max": 31
+ },
+ {
+  "en": "Spirit Powder",
+  "tr": "Polvo Espiritual",
+  "max": 31
+ },
+ {
+  "en": "Sky Powder",
+  "tr": "Polvo Celeste",
+  "max": 31
+ },
+ {
+  "en": "Magic Fountain",
+  "tr": "Fuente Mágica",
+  "max": 31
+ },
+ {
+  "en": "Fairy Fountain",
+  "tr": "Fuente de Hada",
+  "max": 31
+ },
+ {
+  "en": "Abyss Fountain",
+  "tr": "Fuente del Abismo",
+  "max": 31
+ },
+ {
+  "en": "Spirit Fountain",
+  "tr": "Fuente Espiritual",
+  "max": 31
+ },
+ {
+  "en": "Sky Fountain",
+  "tr": "Fuente Celeste",
+  "max": 31
+ },
+ {
+  "en": "Magic Essence",
+  "tr": "Esencia Mágica",
+  "max": 31
+ },
+ {
+  "en": "Fairy Essence",
+  "tr": "Esencia de Hada",
+  "max": 31
+ },
+ {
+  "en": "Abyss Essence",
+  "tr": "Esencia del Abismo",
+  "max": 31
+ },
+ {
+  "en": "Spirit Essence",
+  "tr": "Esencia Espiritual",
+  "max": 31
+ },
+ {
+  "en": "Sky Essence",
+  "tr": "Esencia Celeste",
+  "max": 31
+ },
+ {
+  "en": "Magic Core",
+  "tr": "Núcleo Mágico",
+  "max": 31
+ },
+ {
+  "en": "Fairy Core",
+  "tr": "Núcleo de Hada",
+  "max": 31
+ },
+ {
+  "en": "Abyss Core",
+  "tr": "Núcleo del Abismo",
+  "max": 31
+ },
+ {
+  "en": "Spirit Core",
+  "tr": "Núcleo Espiritual",
+  "max": 31
+ },
+ {
+  "en": "Sky Core",
+  "tr": "Núcleo Celeste",
+  "max": 31
+ },
+ {
+  "en": "Inferior Forging Stone",
+  "tr": "Piedra de Forja Inferior",
+  "max": 31
+ },
+ {
+  "en": "This can be used to reinforce Inferior equipment (Lv 1 ~ 19)",
+  "tr": "Sirve para reforzar equipo Inferior (NV 1 ~ 19)",
+  "max": 119
+ },
+ {
+  "en": "Mediocre Forging Stone",
+  "tr": "Piedra de Forja Mediocre",
+  "max": 31
+ },
+ {
+  "en": "This can be used to reinforce Mediocre equipment (Lv 20 ~ 39)",
+  "tr": "Sirve para reforzar equipo Mediocre (NV 20 ~ 39)",
+  "max": 119
+ },
+ {
+  "en": "Average Forging Stone",
+  "tr": "Piedra de Forja Media",
+  "max": 31
+ },
+ {
+  "en": "This can be used to reinforce Average equipment (Lv 40 ~ 59) ",
+  "tr": "Sirve para reforzar equipo Medio (NV 40 ~ 59) ",
+  "max": 119
+ },
+ {
+  "en": "Superior Forging Stone",
+  "tr": "Piedra de Forja Superior",
+  "max": 31
+ },
+ {
+  "en": "This can be used to reinforce Superior equipment (Lv 60 ~ 79)",
+  "tr": "Sirve para reforzar equipo Superior (NV 60 ~ 79)",
+  "max": 119
+ },
+ {
+  "en": "Supreme Forging Stone",
+  "tr": "Piedra de Forja Suprema",
+  "max": 31
+ },
+ {
+  "en": "This can be used to reinforce Supreme equipment (Lv 80 ~ 99)",
+  "tr": "Sirve para reforzar equipo Supremo (NV 80 ~ 99)",
+  "max": 119
+ },
+ {
+  "en": "Special Forging Stone",
+  "tr": "Piedra de Forja Especial",
+  "max": 31
+ },
+ {
+  "en": "This can be used to reinforce equipment at any level. It safeguards equipment against breakage upon reinforcement failur",
+  "tr": "Refuerza equipo de cualquier nivel. Evita que el equipo se rompa si el refuerzo falla.",
+  "max": 119
+ },
+ {
+  "en": "Inferior Appraisal Scroll",
+  "tr": "Pergamino de Tasación Inferior",
+  "max": 31
+ },
+ {
+  "en": "This can be used to identify Inferior equipment (Lv 1 ~ 19) ",
+  "tr": "Sirve para identificar equipo Inferior (NV 1 ~ 19) ",
+  "max": 119
+ },
+ {
+  "en": "Mediocre Appraisal Scroll",
+  "tr": "Pergamino de Tasación Mediocre",
+  "max": 31
+ },
+ {
+  "en": "This can be used to identify Mediocre equipment (Lv 20 ~ 39)",
+  "tr": "Sirve para identificar equipo Mediocre (NV 20 ~ 39)",
+  "max": 119
+ },
+ {
+  "en": "Average Appraisal Scroll",
+  "tr": "Pergamino de Tasación Medio",
+  "max": 31
+ },
+ {
+  "en": "This can be used to identify Average equipment (Lv 40 ~ 59) ",
+  "tr": "Sirve para identificar equipo Medio (NV 40 ~ 59) ",
+  "max": 119
+ },
+ {
+  "en": "Superior Appraisal Scroll",
+  "tr": "Pergamino de Tasación Superior",
+  "max": 31
+ },
+ {
+  "en": "This can be used to identify Superior equipment (Lv 60 ~ 79)",
+  "tr": "Sirve para identificar equipo Superior (NV 60 ~ 79)",
+  "max": 119
+ },
+ {
+  "en": "Supreme Appraisal Scroll",
+  "tr": "Pergamino de Tasación Supremo",
+  "max": 31
+ },
+ {
+  "en": "This can be used to identify Supreme equipment (Lv 80 ~ 99)",
+  "tr": "Sirve para identificar equipo Supremo (NV 80 ~ 99)",
+  "max": 119
+ },
+ {
+  "en": "Special Appraisal Scroll",
+  "tr": "Pergamino de Tasación Especial",
+  "max": 31
+ },
+ {
+  "en": "This can be used to identify equipment at any level.",
+  "tr": "Sirve para identificar equipo de cualquier nivel.",
+  "max": 119
+ },
+ {
+  "en": "Appraisal Reset Scroll",
+  "tr": "Pergamino Anular Tasación",
+  "max": 31
+ },
+ {
+  "en": "This can be used on identified equipment at all levels to reset its status to unidentified.",
+  "tr": "Devuelve un equipo identificado de cualquier nivel al estado sin identificar.",
+  "max": 119
+ },
+ {
+  "en": "Normal Monster Egg",
+  "tr": "Huevo de Monstruo Normal",
+  "max": 31
+ },
+ {
+  "en": "Produces a Normal pet.",
+  "tr": "Produce una mascota Normal.",
+  "max": 119
+ },
+ {
+  "en": "Magic Monster Egg",
+  "tr": "Huevo de Monstruo Mágico",
+  "max": 31
+ },
+ {
+  "en": "Produces a Magic pet.",
+  "tr": "Produce una mascota Mágica.",
+  "max": 119
+ },
+ {
+  "en": "Rare Monster Egg",
+  "tr": "Huevo de Monstruo Raro",
+  "max": 31
+ },
+ {
+  "en": "Produces a Rare pet.",
+  "tr": "Produce una mascota Rara.",
+  "max": 119
+ },
+ {
+  "en": "Epic Monster Egg",
+  "tr": "Huevo de Monstruo Épico",
+  "max": 31
+ },
+ {
+  "en": "Produces an Epic pet.",
+  "tr": "Produce una mascota Épica.",
+  "max": 119
+ },
+ {
+  "en": "Return Scroll",
+  "tr": "Pergamino de Retorno",
+  "max": 31
+ },
+ {
+  "en": "Returns to your latest village.",
+  "tr": "Vuelve a la última aldea visitada.",
+  "max": 119
+ },
+ {
+  "en": "Orb Removal Scroll",
+  "tr": "Pergamino Quitar Orbes",
+  "max": 31
+ },
+ {
+  "en": "Removes all orbs from an equipment item.",
+  "tr": "Quita todos los orbes de un equipo.",
+  "max": 119
+ },
+ {
+  "en": "Stat Reset Scroll",
+  "tr": "Perg. Reiniciar Estadísticas",
+  "max": 31
+ },
+ {
+  "en": "Resets your stats.",
+  "tr": "Restablece tus estadísticas.",
+  "max": 119
+ },
+ {
+  "en": "Specialty Reset Scroll",
+  "tr": "Perg. Reiniciar Especialidades",
+  "max": 31
+ },
+ {
+  "en": "Resets your specialties.",
+  "tr": "Restablece tus especialidades.",
+  "max": 119
+ },
+ {
+  "en": "Inferior Jewelry Box",
+  "tr": "Joyero Inferior",
+  "max": 31
+ },
+ {
+  "en": "Produces an Inferior gem.",
+  "tr": "Produce una gema Inferior.",
+  "max": 119
+ },
+ {
+  "en": "Mediocre Jewelry Box",
+  "tr": "Joyero Mediocre",
+  "max": 31
+ },
+ {
+  "en": "Produces a Mediocre gem.",
+  "tr": "Produce una gema Mediocre.",
+  "max": 119
+ },
+ {
+  "en": "Average Jewelry Box",
+  "tr": "Joyero Medio",
+  "max": 31
+ },
+ {
+  "en": "Produces an Average gem.",
+  "tr": "Produce una gema Media.",
+  "max": 119
+ },
+ {
+  "en": "Superior Jewelry Box",
+  "tr": "Joyero Superior",
+  "max": 31
+ },
+ {
+  "en": "Produces a Superior gem.",
+  "tr": "Produce una gema Superior.",
+  "max": 119
+ },
+ {
+  "en": "Supreme Jewelry Box",
+  "tr": "Joyero Supremo",
+  "max": 31
+ },
+ {
+  "en": "Produces a Supreme gem.",
+  "tr": "Produce una gema Suprema.",
+  "max": 119
+ },
+ {
+  "en": "Celestial Jewelry Box",
+  "tr": "Joyero Celestial",
+  "max": 31
+ },
+ {
+  "en": "Produces a Celestial gem.",
+  "tr": "Produce una gema Celestial.",
+  "max": 119
+ },
+ {
+  "en": "Inferior Weapon Chest",
+  "tr": "Cofre de Armas Inferior",
+  "max": 31
+ },
+ {
+  "en": "Produces a Rare Inferior weapon (Lv 1 ~ 19) ",
+  "tr": "Produce un arma Rara Inferior (NV 1 ~ 19) ",
+  "max": 119
+ },
+ {
+  "en": "Mediocre Weapon Chest",
+  "tr": "Cofre de Armas Mediocre",
+  "max": 31
+ },
+ {
+  "en": "Produces a Rare Mediocre weapon (Lv 20 ~ 39) ",
+  "tr": "Produce un arma Rara Mediocre (NV 20 ~ 39) ",
+  "max": 119
+ },
+ {
+  "en": "Average Weapon Chest",
+  "tr": "Cofre de Armas Medio",
+  "max": 31
+ },
+ {
+  "en": "Produces a Rare Average weapon (Lv 40 ~ 59) ",
+  "tr": "Produce un arma Rara Media (NV 40 ~ 59) ",
+  "max": 119
+ },
+ {
+  "en": "Superior Weapon Chest",
+  "tr": "Cofre de Armas Superior",
+  "max": 31
+ },
+ {
+  "en": "Produces a Rare Superior weapon (Lv 60 ~ 79)",
+  "tr": "Produce un arma Rara Superior (NV 60 ~ 79)",
+  "max": 119
+ },
+ {
+  "en": "Supreme Weapon Chest",
+  "tr": "Cofre de Armas Supremo",
+  "max": 31
+ },
+ {
+  "en": "Produces a Rare Supreme weapon (Lv 80 ~ 99)",
+  "tr": "Produce un arma Rara Suprema (NV 80 ~ 99)",
+  "max": 119
+ },
+ {
+  "en": "Inferior Armor Chest",
+  "tr": "Cofre de Armadura Inferior",
+  "max": 31
+ },
+ {
+  "en": "Produces a Rare Inferior armor item (Lv 1 ~ 19) ",
+  "tr": "Produce una armadura Rara Inferior (NV 1 ~ 19) ",
+  "max": 119
+ },
+ {
+  "en": "Mediocre Armor Chest",
+  "tr": "Cofre de Armadura Mediocre",
+  "max": 31
+ },
+ {
+  "en": "Produces a Rare Mediocre armor item (Lv 20 ~ 39) ",
+  "tr": "Produce una armadura Rara Mediocre (NV 20 ~ 39) ",
+  "max": 119
+ },
+ {
+  "en": "Average Armor Chest",
+  "tr": "Cofre de Armadura Medio",
+  "max": 31
+ },
+ {
+  "en": "Produces a Rare Average armor item (Lv 40 ~ 59) ",
+  "tr": "Produce una armadura Rara Media (NV 40 ~ 59) ",
+  "max": 119
+ },
+ {
+  "en": "Superior Armor Chest",
+  "tr": "Cofre de Armadura Superior",
+  "max": 31
+ },
+ {
+  "en": "Produces a Rare Superior armor item (Lv 60 ~ 79)",
+  "tr": "Produce una armadura Rara Superior (NV 60 ~ 79)",
+  "max": 119
+ },
+ {
+  "en": "Supreme Armor Chest",
+  "tr": "Cofre de Armadura Supremo",
+  "max": 31
+ },
+ {
+  "en": "Produces a Rare Supreme armor item (Lv 80 ~ 99)",
+  "tr": "Produce una armadura Rara Suprema (NV 80 ~ 99)",
+  "max": 119
+ },
+ {
+  "en": "Resurrection Scroll",
+  "tr": "Pergamino de Resurrección",
+  "max": 31
+ },
+ {
+  "en": "This can be used to instantly resurrect.",
+  "tr": "Sirve para resucitar al instante.",
+  "max": 119
+ },
+ {
+  "en": "Recipe",
+  "tr": "Receta",
+  "max": 31
+ },
+ {
+  "en": "Use this recipe to create the corresponding item.",
+  "tr": "Usa esta receta para crear el objeto correspondiente.",
+  "max": 119
+ }
+]

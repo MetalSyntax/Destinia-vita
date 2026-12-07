@@ -1,5 +1,5 @@
 <h1 align="center">
-  <img src="extras/livearea/pic0.png" alt="DESTINIA PS Vita Banner" width="700"><br>
+  <img src="extras/livearea/bg0.png" alt="DESTINIA PS Vita Banner" width="700"><br>
   DESTINIA · PS Vita Port
 </h1>
 
@@ -49,31 +49,39 @@ the Vita's 960x544 screen.
   - **Vibrant OLED / LCD mode**: brightness, contrast and saturation boost (+15%) for both the PS Vita 1000 (OLED) and 2000 (LCD) screens.
   - **Aspect ratio selector**: native 5:3 Fit (`906x544`), Integer 2x Center (`800x480`), and Fullscreen 16:9 (`960x544`).
   - **On-the-fly hotkeys**: cycle filters (`L1 + R1 + △`) and aspect ratios (`L1 + R1 + □`) during gameplay, with automatic config saving.
-- **Full physical controls and touch**: D-Pad, left analog stick, action buttons, L/R triggers, Start and Select, alongside full front-touchscreen support.
+- **Unified extras menu (`START + SELECT`, `menu-extras-vita`)**: 4-tab overlay (Controls, Graphics, Performance, System) with front touch & stick/D-Pad navigation, button remapping, hideable bottom virtual buttons (`L + R` / menu toggle at `0%` opacity via `MMain_drawTouchButton` + `GameUI_drawQuickSlot` hooks), graphics/shader options, FPS limit/counter, audio volume, and `EN / ES / PT` live text translation.
 - **High-fidelity audio**: multi-channel Vorbis (`Tremor` / `libvorbisidec`) mixer on a dedicated `SceAudioOut` thread, with looping background music (BGM) and simultaneous sound effects (SFX).
 - **Save management on ux0**: I/O calls to the game's save path are redirected to `ux0:data/destinia/saves/`.
-- **Complete LiveArea**: adapted icons and startup screens in indexed 8-bit PNG format (256 colors) under Title ID `DESTINIA1`.
+- **`ad0` LiveArea & 3-language manual**: updated `ad0` LiveArea (`bg0.png`, `icon0.png`, `startup.png`, `template.xml` — without `pic0.png`) under Title ID `DESTINIA1`, plus a lightweight 3-language PS Vita manual (`en`/`es`/`pt` in `extras/manual/`).
 - **Anti-DMCA**: the data extraction scripts build the game files from your own legally acquired APK. No game assets are included.
 
 ---
 
 ## 🎮 Status & Playability
 
-**Status: In-game (v1.0.0)**
+**Status: In-game (v1.1.0)**
 
-Combat was reached on console, as shown by the crash triage history below. The options menu, the live language switch and the
-Spanish and Portuguese text pack are implemented but still need a console run (Phase 8 in `PORTING_PLAN.md`).
+Combat was reached on console, as shown by the crash triage history below. The unified `menu-extras-vita` overlay, `L + R` virtual button toggle, live language switch, and Spanish and Portuguese text pack are implemented and ready for console verification (Phase 8 in `PORTING_PLAN.md`).
 
 - [x] **Loader and symbol map**: `source/dynlib.c` covers the required imports; `libdestinia_jni.so` loads in `source/main.c`.
 - [x] **JNI lifecycle**: `initGame`, `jniRun`, `jniTouch` and `destroyGame` are called as in the Android build.
-- [x] **Rendering**: 400x240 RGB565 buffer, texture upload and scaled quad with 5:3 aspect.
-- [x] **Input**: physical buttons and front touchscreen mapped to game actions.
+- [x] **Rendering**: 400x240 RGB565 buffer, texture upload and scaled quad with 5:3 / 16:9 aspect, filters, MSAA, and CRT/LCD/Sharpen shaders.
+- [x] **Input**: physical buttons and front touchscreen mapped to game actions; `L + R` / menu toggle hides bottom virtual buttons (`0%` opacity).
 - [x] **Audio**: native mixer with dedicated thread, BGM loop and SFX channels.
-- [x] **LiveArea and VPK**: adapted LiveArea assets and automated build.
-- [ ] **Options menu, combos and live language switch**: console test pending.
+- [x] **`ad0` LiveArea, 3-language manual & VPK**: `ad0` LiveArea (without `pic0.png`), lightweight `en`/`es`/`pt` Vita manual, and automated VPK build.
+- [ ] **Unified `menu-extras-vita`, combos and live language switch (`EN / ES / PT`)**: console test pending.
 - [ ] **Accented text on screen**: console test pending. Known risk: the engine's line wrap only considers A-Z letters, so an accented word can split at a line edge.
 
-### 📋 Changelog (v1.0.0)
+### 📋 Changelog
+
+#### v1.1.0
+
+- **Unified `menu-extras-vita` (`START + SELECT`)**: 4-tab overlay (Controls, Graphics, Performance, System) with front touchscreen and stick/D-Pad navigation, button remapping, stick-to-D-Pad & deadzone, Aspect/Filter/MSAA/Shaders, FPS limit & counter, power profile, audio volume, and crash guard / GitHub update check.
+- **Hideable virtual buttons (`L + R` / menu)**: hides all bottom virtual buttons (`0%` opacity via `MMain_drawTouchButton` and `GameUI_drawQuickSlot` hooks).
+- **`EN / ES / PT` live text translation**: live language switching between English, Spanish, and Portuguese.
+- **`ad0` LiveArea & 3-language Vita manual**: updated to an `ad0` LiveArea layout (without `pic0.png`) and added a lightweight 3-language manual (`en`/`es`/`pt`) in `extras/manual/`.
+
+#### v1.0.0
 
 - **FalsoJNI heap architecture refactoring**: fixed pointer invalidation on internal dynamic array reallocations (`JavaDynArray**`), preventing Data Abort crashes during asset loading and combat events.
 - **Memory optimization**: added automatic buffer recycling for resource loaders (`Java_getAssetRes`), eliminating memory leaks during map transitions.
@@ -100,11 +108,11 @@ Spanish and Portuguese text pack are implemented but still need a console run (P
 | Video / cutscenes | 🧪 | Not documented in the port notes. <!-- TODO: confirm. --> |
 | Physical buttons | 🧪 | Full mapping implemented. Remap menu and combos pending the console test list. |
 | Analog sticks / camera | 🧪 | Left stick and D-Pad drive the virtual pad. Not separately verified. |
-| Touch screen | 🧪 | Front touch mapped proportionally to 400x240. Not separately verified. |
-| Button remapping / port menu | 🧪 | START + SELECT options menu. Console test pending (Phase 8). |
+| Touch screen | 🧪 | Front touch mapped proportionally to 400x240; `L + R` hides bottom virtual buttons (`0%` opacity). Not separately verified. |
+| Button remapping / port menu | 🧪 | Unified `menu-extras-vita` (`START + SELECT` 4-tab menu with touch & stick navigation). Console test pending (Phase 8). |
 | Save data | 🧪 | Saves redirected to `ux0:data/destinia/saves/`. |
 | Native trophies | ❌ | Not implemented. |
-| Languages | 🧪 | Spanish and Portuguese pack. Live switching pending console test. |
+| Languages | 🧪 | `EN / ES / PT` live text translation pack. Live switching pending console test. |
 | Performance | 🧪 | The release notes state a 60 FPS target. Not measured in the port notes. |
 | Online / IAP / ads | ➖ | Stubbed by design: banners (`bannerShow` returns 0), URL opening, analytics logging and the network / comm calls. |
 | PS TV | 🧪 | Not tested yet. |
@@ -125,7 +133,8 @@ Legend: `✅ Working (verified on console) · 🧪 Implemented, not yet verified
 | **L Trigger (L1)** | Quick item slot / potion |
 | **START** (on release) | In-game pause / main menu |
 | **SELECT** (on release) | Minimap / area map |
-| **START + SELECT** | PS Vita options menu (game paused) |
+| **START + SELECT** | Unified `menu-extras-vita` 4-tab menu (game paused; touch & stick navigation) |
+| **L + R** | Show / hide bottom virtual buttons (`0%` opacity via `MMain_drawTouchButton` + `GameUI_drawQuickSlot` hooks; also in menu) |
 | **SELECT + R** | Frame rate: ORIGINAL / 30 FPS |
 | **L + R + Triangle** / **L + R + Square** | Cycle graphics filter / aspect ratio |
 | **Front touchscreen** | Direct touch controls (menus, combat, inventory) |
@@ -183,15 +192,14 @@ ux0:data/destinia/
 
 ### ⚙️ Options
 
-#### Options menu (START + SELECT)
+#### Extras menu (`START + SELECT`, `menu-extras-vita`)
 
-The game pauses and an overlay lets you:
+Pressing **START + SELECT** pauses the game and opens the unified 4-tab **`menu-extras-vita`** overlay, navigable with either the **front touchscreen** or **D-Pad / Left Stick**:
 
-- **Remap** Attack, Skill 1-3 and Quick slot 1-2 to any face button or L/R (`✕` replace, `□` add a second button, `△` unbind).
-  Quick slot 2 has no button by default.
-- Change the **Text language**, the **Frame rate**, the graphics **Filter** and **Aspect** ratio, or restore the default buttons.
-- `○` / START saves and closes. Everything is stored in `ux0:data/destinia/controls.txt` (hand-editable, `ACTION = BTN, BTN`,
-  `FPS = ORIGINAL|30`, `LANG = EN|ES|PT`).
+- **Controls**: remap Attack, Skill 1–3, and Quick slot 1–2, configure left stick -> D-Pad & deadzone, and toggle bottom virtual buttons (`L + R` shortcut; `0%` opacity via `MMain_drawTouchButton` + `GameUI_drawQuickSlot` hooks).
+- **Graphics**: **Aspect Ratio**, **Filter**, **MSAA**, and **CRT / LCD / Sharpen** post-process shaders.
+- **Performance**: **FPS limit**, FPS counter, and Vita power profile.
+- **System**: **Text language** (`EN / ES / PT`), master audio volume, and GitHub update/issue tools.
 
 #### Text language
 
@@ -252,9 +260,9 @@ and `build/destinia_enhanced.vpk`.
 
 ## 📁 Project Structure
 
-- `source/`: native C/C++ loader (lifecycle, GL rendering, I/O, audio, input, options menu, JNI bindings).
+- `source/`: native C/C++ loader (lifecycle, GL rendering, I/O, audio, input, `menu-extras-vita` integration in `options.c`, JNI bindings).
 - `lib/`: auxiliary libraries (`falso_jni`, `so_util`, `libc_bridge`, `fios`, `sha1`, `kubridge`).
-- `extras/`: LiveArea assets (`icon0.png`, `bg0.png`, `pic0.png`, `startup.png`, `template.xml`), `cpuinfo`, `meminfo`.
+- `extras/`: `ad0` LiveArea assets (`icon0.png`, `bg0.png`, `startup.png`, `template.xml` — without `pic0.png`), lightweight 3-language Vita manual (`extras/manual/en|es|pt/`), `cpuinfo`, `meminfo`.
 - `scripts/destinia_lang.py` and `destinia_translation/`: Spanish / Portuguese text pack tool and templates.
 - `porting_tools/`: automation tools, asset preparation (`prepare_data_files.sh`) and deployment scripts (`manage_vita.py`).
 - `PORTING_PLAN.md`: architecture, JNI symbol catalog, phases and crash triage.

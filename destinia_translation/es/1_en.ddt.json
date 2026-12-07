@@ -1,0 +1,778 @@
+[
+ {
+  "en": "If you don't have a pet yet, then you'd better get one. Pets are pretty helpful, especially in battle. You can obtain pets from monster eggs which are available from monsters.",
+  "tr": "Si aún no tienes mascota, más vale que consigas una. Las mascotas son muy útiles, sobre todo en combate. Puedes obtenerlas de los huevos de monstruo que sueltan los monstruos."
+ },
+ {
+  "en": "We can't go outside the village because of the Magic Slimes in the Darkwoods to the north. Would you take care of them?",
+  "tr": "No podemos salir de la aldea por los Slimes Mágicos del Bosque Oscuro, al norte. ¿Podrías encargarte de ellos?"
+ },
+ {
+  "en": "You're amazing! Thank you for taking care of the Slimes for us.",
+  "tr": "¡Eres increíble! Gracias por encargarte de los Slimes por nosotros."
+ },
+ {
+  "en": "I ran out of materials to make weapons to fight the Imperial Army. Would you procure some Scorpion Tails for me? You can find Scorpions in the Deserted Cave in the East Darkwoods.",
+  "tr": "Me quedé sin materiales para fabricar armas contra el Ejército Imperial. ¿Me conseguirías unas Colas de Escorpión? Hay Escorpiones en la Cueva Desierta, en el Bosque Oscuro Este."
+ },
+ {
+  "en": "You've brought them! Thanks for collecting the weapon materials for me.",
+  "tr": "¡Las trajiste! Gracias por reunir los materiales para las armas."
+ },
+ {
+  "en": "You should try to hatch a monster egg so you can get a pet. Pets have their own set of skills that are very helpful in battle.",
+  "tr": "Deberías intentar incubar un huevo de monstruo para conseguir una mascota. Las mascotas tienen sus propias habilidades, muy útiles en combate."
+ },
+ {
+  "en": "Mutant mushrooms are prevalent in the Darkwoods, and I need their spores to understand the ecosystem of the woods. Would you bring me some Mushroom Spores?",
+  "tr": "Abundan los hongos mutantes en el Bosque Oscuro, y necesito sus esporas para entender el ecosistema. ¿Me traerías unas Esporas de Hongo?"
+ },
+ {
+  "en": "Thank you, I'll use these for my research.",
+  "tr": "Gracias, las usaré para mi investigación."
+ },
+ {
+  "en": "Help! Shadow Followers have abducted our villagers to sacrifice them in the Darkwoods. They've gathered at the Deserted Cave in the East Darkwoods. Please defeat them for us!",
+  "tr": "¡Auxilio! Los Seguidores de la Sombra raptaron a nuestros aldeanos para sacrificarlos. Se reunieron en la Cueva Desierta, en el Bosque Oscuro Este. ¡Derrótalos, por favor!"
+ },
+ {
+  "en": "Thank you for saving us from those wicked fanatics.",
+  "tr": "Gracias por salvarnos de esos fanáticos malvados."
+ },
+ {
+  "en": "I'm the best blacksmith in town! How can I help you today?",
+  "tr": "¡Soy el mejor herrero del pueblo! ¿En qué puedo ayudarte hoy?"
+ },
+ {
+  "en": "Feel free to ask if you need anything!",
+  "tr": "¡Pregunta si necesitas algo!"
+ },
+ {
+  "en": "You can create your own equipment and items if you like. Some monsters drop recipes for making rare items.",
+  "tr": "Puedes crear tu propio equipo y objetos si quieres. Algunos monstruos sueltan recetas para fabricar objetos raros."
+ },
+ {
+  "en": "You must be the warrior that Crystal mentioned. Do you know how to use a pet? If you have a monster egg, then hatch it and it'll turn into a pet. You can equip pets in the Pet menu. Pets are great since they grant you some nice bonus effects.",
+  "tr": "Tú debes ser el guerrero del que habló Crystal. ¿Sabes usar una mascota? Si tienes un huevo de monstruo, incúbalo y se convertirá en mascota. Puedes equiparlas en el menú Mascota. Son geniales porque dan buenos efectos extra."
+ },
+ {
+  "en": "Ah, you're pretty good! If you find another egg, don't forget to hatch it as well. You might find an even better pet.",
+  "tr": "¡Ah, eres bastante bueno! Si encuentras otro huevo, no olvides incubarlo también. Podrías obtener una mascota aún mejor."
+ },
+ {
+  "en": "Here's one more tip: combine equipment of the same colored name into a new item. If you're lucky, you might receive a higher-graded one. If you have equipment that you don't really want, why don't you try to combine them?",
+  "tr": "Otro consejo: combina equipo cuyo nombre sea del mismo color para crear un objeto nuevo. Con suerte, obtendrás uno de mayor grado. Si tienes equipo que no quieres, ¿por qué no lo combinas?"
+ },
+ {
+  "en": "Good job! Well, that's everything I know.",
+  "tr": "¡Bien hecho! Bueno, eso es todo lo que sé."
+ },
+ {
+  "en": "Unidentified equipment cannot be equipped until you identify them with an Appraisal Scroll. You know how to use that scroll, don't you?",
+  "tr": "El equipo sin identificar no se puede equipar hasta que lo identifiques con un Pergamino de Tasación. Sabes usar ese pergamino, ¿verdad?"
+ },
+ {
+  "en": "I need leather to construct armor for our resistance fighters. Would you help me by bringing some Piccolo Skins? Piccolos can be found in the North Darkwoods.",
+  "tr": "Necesito cuero para hacer armaduras a nuestros combatientes de la resistencia. ¿Me ayudas trayendo unas Pieles de Piccolo? Hay Piccolos en el Bosque Oscuro Norte."
+ },
+ {
+  "en": "This should be enough. Thank you for your help.",
+  "tr": "Con esto debería bastar. Gracias por tu ayuda."
+ },
+ {
+  "en": "Black Mages are abducting children to sacrifice them in the Spirit Den in the North Darkwoods. Please stop them and save the children!",
+  "tr": "Los Magos Negros raptan niños para sacrificarlos en la Guarida de los Espíritus, en el Bosque Oscuro Norte. ¡Detenlos y salva a los niños, por favor!"
+ },
+ {
+  "en": "Thank you so much for stopping their despicable ritual.",
+  "tr": "Muchísimas gracias por detener su despreciable ritual."
+ },
+ {
+  "en": "Rare monsters can be easily identified by their orange colored names. They're stronger than the others, but they drop much nicer equipment.",
+  "tr": "Los monstruos raros se reconocen fácilmente por su nombre naranja. Son más fuertes que los demás, pero sueltan equipo mucho mejor."
+ },
+ {
+  "en": "My cousin Abel is in the South Darkwoods. Would you deliver my letter to him?",
+  "tr": "Mi primo Abel está en el Bosque Oscuro Sur. ¿Le llevarías mi carta?"
+ },
+ {
+  "en": "You need Forging Stones to reinforce your equipment. Reinforcing your equipment improves their performance, but it also can destroy them if your reinforcement attempt fails.",
+  "tr": "Necesitas Piedras de Forja para reforzar tu equipo. Reforzarlo mejora su rendimiento, pero también puede destruirlo si el intento falla."
+ },
+ {
+  "en": "I ran out of Honey to make food for the villagers. Would you bring me some Honey from the southern Berwin Woodlands?",
+  "tr": "Me quedé sin Miel para preparar comida a los aldeanos. ¿Me traerías Miel del Bosque de Berwin, al sur?"
+ },
+ {
+  "en": "Thank you! You can join us when the food is ready.",
+  "tr": "¡Gracias! Puedes comer con nosotros cuando la comida esté lista."
+ },
+ {
+  "en": "Gems can be equipped to the sockets in equipment, and they provide a different set of abilities. You should try equipping them.",
+  "tr": "Las gemas se pueden engarzar en las ranuras del equipo y otorgan diferentes habilidades. Deberías probar a equiparlas."
+ },
+ {
+  "en": "Ah, so Andy sent this letter. Thank you.",
+  "tr": "Ah, así que Andy envió esta carta. Gracias."
+ },
+ {
+  "en": "I'm in a bit of a bind. I have to pay some money back to Andy, but I lost my bag of silver coins in the Deserted Cave. Would you help me retrieve them? I'm too afraid of those monsters to go back there.",
+  "tr": "Estoy en un aprieto. Debo devolverle dinero a Andy, pero perdí mi bolsa de monedas de plata en la Cueva Desierta. ¿Me ayudas a recuperarla? Me dan mucho miedo esos monstruos para volver."
+ },
+ {
+  "en": "Thank you so much. I won't forget this.",
+  "tr": "Muchísimas gracias. No lo olvidaré."
+ },
+ {
+  "en": "If you want to evolve a pet, then you have to sacrifice another pet. It sounds a bit terrible, but it's so worth it.",
+  "tr": "Si quieres evolucionar una mascota, tienes que sacrificar otra. Suena algo terrible, pero vale mucho la pena."
+ },
+ {
+  "en": "Have you been in this Spirit Den? The skeletons inside the den are able to explode themselves at will. I want to study their Bone Fragments left from the explosion. Would you help me out?",
+  "tr": "¿Has estado en la Guarida de los Espíritus? Los esqueletos de adentro pueden explotar a voluntad. Quiero estudiar los Fragmentos de Hueso que dejan al explotar. ¿Me ayudas?"
+ },
+ {
+  "en": "Thank you. I'd better study these fragments right away.",
+  "tr": "Gracias. Mejor estudio estos fragmentos de inmediato."
+ },
+ {
+  "en": "Equipment of the same grade can be compounded with each other. If you're lucky, you can receive a higher-graded equipment item out of them.",
+  "tr": "El equipo del mismo grado se puede combinar entre sí. Con suerte, puedes obtener un equipo de mayor grado."
+ },
+ {
+  "en": "I can't get to Bergheim because of the Frost Spirits blocking my way. Would you get rid of them for me?",
+  "tr": "No puedo llegar a Bergheim porque los Espíritus de Escarcha me cierran el paso. ¿Te deshaces de ellos por mí?"
+ },
+ {
+  "en": "Thank you. You're amazing!",
+  "tr": "Gracias. ¡Eres increíble!"
+ },
+ {
+  "en": "I need a Life Plant to save Urpa. Please hurry and bring one back.",
+  "tr": "Necesito una Planta de la Vida para salvar a Urpa. Date prisa y trae una, por favor."
+ },
+ {
+  "en": "Hmm... I've got nothing to say!",
+  "tr": "Hmm... ¡No tengo nada que decir!"
+ },
+ {
+  "en": "Honor Points, awarded from PvP, can be used to buy rare items at the Honor Shop.",
+  "tr": "Los Puntos de honor que se ganan en JcJ sirven para comprar objetos raros en la Tienda de Honor."
+ },
+ {
+  "en": "East of this village are the Feralas Mountains that are infested by Lychanthropes. Would you eliminate them for us?",
+  "tr": "Al este de esta aldea están los Montes Feralas, infestados de Licántropos. ¿Los eliminarías por nosotros?"
+ },
+ {
+  "en": "Thank you. I'll be able to sleep better at night, knowing those monsters are gone.",
+  "tr": "Gracias. Dormiré mejor sabiendo que esos monstruos ya no están."
+ },
+ {
+  "en": "You can trade your items with other people in the Auction Hall. You should give it a try.",
+  "tr": "Puedes intercambiar objetos con otras personas en la Casa de Subastas. Deberías probarla."
+ },
+ {
+  "en": "The Lycanthropes are butchering every animal they see, so I'm not able to get any leather for my tailoring business. Maybe I can use their skins instead. Would you bring me some Lycanthrope Skins? Those Lycanthropes inhabit the area east of this village.",
+  "tr": "Los Licántropos matan a todo animal que ven, así que no consigo cuero para mi sastrería. Quizás pueda usar sus pieles. ¿Me traerías unas Pieles de Licántropo? Viven al este de esta aldea."
+ },
+ {
+  "en": "Thank you. I hope this is enough to pay you for your help.",
+  "tr": "Gracias. Espero que esto baste para pagarte tu ayuda."
+ },
+ {
+  "en": "Feel free to ask me if you need anything!",
+  "tr": "¡Pregúntame si necesitas algo!"
+ },
+ {
+  "en": "Kaiser used to be everyone's hero before he became the commander of the Imperial Army. I wish he wasn't taken in by that evil Baramus...",
+  "tr": "Kaiser era el héroe de todos antes de convertirse en comandante del Ejército Imperial. Ojalá no lo hubiera engañado ese malvado Baramus..."
+ },
+ {
+  "en": "Strange creatures called Magic Worms have emerged in the North Feralas Mountains, and they're swallowing up any animals and plants they see. Kind adventurer, would you exterminate them?",
+  "tr": "Unas extrañas criaturas llamadas Gusanos Mágicos surgieron en los Montes Feralas Norte, y devoran todo animal y planta que ven. Amable aventurero, ¿podrías exterminarlas?"
+ },
+ {
+  "en": "Thank you. You're our hero!",
+  "tr": "Gracias. ¡Eres nuestro héroe!"
+ },
+ {
+  "en": "I hear that General Defcan is the world's strongest man. He even brought Kaiser to his knees! He must be incredibly strong.",
+  "tr": "Dicen que el General Defcan es el hombre más fuerte del mundo. ¡Hasta puso de rodillas a Kaiser! Debe ser increíblemente fuerte."
+ },
+ {
+  "en": "When you go to the North Feralas Mountains to the east, you'll find mushroom-shaped monsters called Funguses. Those creatures are the biggest threat to herbalists like me. Would you get rid of them?",
+  "tr": "En los Montes Feralas Norte, al este, hay monstruos con forma de hongo llamados Fungus. Son la mayor amenaza para herbolarios como yo. ¿Te deshaces de ellos?"
+ },
+ {
+  "en": "Thank you so much. I can finally gather herbs without worrying about those monsters.",
+  "tr": "Muchísimas gracias. Por fin puedo recolectar hierbas sin preocuparme por esos monstruos."
+ },
+ {
+  "en": "Since the Imperial Army set up camp, many people have fled to the eastern Refuge Camp. You should be careful not to rub the soldiers the wrong way.",
+  "tr": "Desde que el Ejército Imperial acampó aquí, mucha gente huyó al Campamento Refugio, al este. Ten cuidado de no provocar a los soldados."
+ },
+ {
+  "en": "If you're heading to the Feralas Mountains, do you mind bringing this lunchbox to my husband Peter? I'd really appreciate it.",
+  "tr": "Si vas a los Montes Feralas, ¿te molestaría llevarle esta lonchera a mi esposo Peter? Te lo agradecería mucho."
+ },
+ {
+  "en": "Did you know you can disassemble equipment into useful materials? That's how you can recycle unwanted equipment.",
+  "tr": "¿Sabías que puedes desarmar equipo para obtener materiales útiles? Así puedes reciclar el equipo que no quieres."
+ },
+ {
+  "en": "Demon Slimes live in the Shadow Cavern in the Feralas Mountains. Despite their cuteness, they're quite deadly. They killed a close friend of mine yesterday. Will you avenge his death for me?",
+  "tr": "Los Slimes Demonio viven en la Caverna de las Sombras, en los Montes Feralas. Aunque son lindos, son muy letales. Ayer mataron a un gran amigo mío. ¿Vengarías su muerte por mí?"
+ },
+ {
+  "en": "Thank you. Now my friend can rest in peace.",
+  "tr": "Gracias. Ahora mi amigo puede descansar en paz."
+ },
+ {
+  "en": "If you need any equipment, I'm at your service!",
+  "tr": "Si necesitas equipo, ¡estoy a tu servicio!"
+ },
+ {
+  "en": "Did you know? There's a special item that resets the status of identified items.",
+  "tr": "¿Sabías? Hay un objeto especial que reinicia los atributos de los objetos identificados."
+ },
+ {
+  "en": "The Magic Curimons that killed my parents live in the Shadow Cavern. Would you exterminate them for me?",
+  "tr": "Los Curimons Mágicos que mataron a mis padres viven en la Caverna de las Sombras. ¿Los exterminarías por mí?"
+ },
+ {
+  "en": "Thank you so much. I can rest a bit easier now that my parents have been avenged!",
+  "tr": "Muchísimas gracias. ¡Estoy más tranquilo ahora que mis padres fueron vengados!"
+ },
+ {
+  "en": "Epic and Legendary items grant great power to their owners. Epic items have purple names, and Legendary items have orange names. You should check them out if you get the chance.",
+  "tr": "Los objetos Épicos y Legendarios otorgan gran poder a sus dueños. Los Épicos tienen nombre morado y los Legendarios, naranja. Si tienes la oportunidad, échales un vistazo."
+ },
+ {
+  "en": "Pets play a vital role in dueling in the Battle Arena. Dueling without a pet is, well, it's suicide!",
+  "tr": "Las mascotas son vitales en los duelos de la Arena de Batalla. Luchar sin mascota es, bueno, ¡un suicidio!"
+ },
+ {
+  "en": "The Imperial Army is everywhere, so be careful.",
+  "tr": "El Ejército Imperial está por todas partes, así que ten cuidado."
+ },
+ {
+  "en": "You should always hunt monsters at your level range because low-leveled ones give you almost no EXP.",
+  "tr": "Siempre deberías cazar monstruos de tu rango de nivel, porque los de nivel bajo casi no dan EXP."
+ },
+ {
+  "en": "Thank you for bringing my lunch! I was just about to collapse from hunger.",
+  "tr": "¡Gracias por traerme el almuerzo! Estaba a punto de desmayarme de hambre."
+ },
+ {
+  "en": "I'm sorry, but would you do me a favor? I lost a gift I got for my wife while I was in the Shadow Cavern, but I'm too scared to go back in there. Would you find it for me?",
+  "tr": "Perdona, ¿me harías un favor? Perdí un regalo para mi esposa en la Caverna de las Sombras, pero me da mucho miedo volver. ¿Lo buscarías por mí?"
+ },
+ {
+  "en": "Thank you. My wife will be happy to have this gift.",
+  "tr": "Gracias. Mi esposa estará feliz con este regalo."
+ },
+ {
+  "en": "The Refuge Camp is east of here. Are you also heading to that camp?",
+  "tr": "El Campamento Refugio está al este de aquí. ¿Tú también vas a ese campamento?"
+ },
+ {
+  "en": "Wah-! I hate bugs! Please make these nasty bugs go away, please!",
+  "tr": "¡Waaah! ¡Odio los bichos! ¡Por favor, haz que se vayan estos bichos asquerosos!"
+ },
+ {
+  "en": "Phew, I feel much better now. Thank you. You're very strong!",
+  "tr": "Uf, me siento mucho mejor. Gracias. ¡Eres muy fuerte!"
+ },
+ {
+  "en": "This Refuge Camp was built to offer shelter to people trying to get away from the Imperial Army, but we're not entirely safe from the army's influence.",
+  "tr": "Este Campamento Refugio se construyó para dar refugio a quienes huyen del Ejército Imperial, pero no estamos del todo a salvo de su influencia."
+ },
+ {
+  "en": "Help! King Sasquatches are attacking people that are trying to move across the southern Savanna. Please exterminate them!",
+  "tr": "¡Auxilio! Los Sasquatch Rey atacan a quienes intentan cruzar la Sabana, al sur. ¡Extermínalos, por favor!"
+ },
+ {
+  "en": "Thank you. I hope this is enough to pay you for your trouble.",
+  "tr": "Gracias. Espero que esto baste para pagarte la molestia."
+ },
+ {
+  "en": "I think you can do this for us: Shadow Sorcerers in South Savanna are attacking and sacrificing innocent passersby. Will you defeat them for us?",
+  "tr": "Creo que puedes hacer esto por nosotros: los Hechiceros Sombríos de la Sabana Sur atacan y sacrifican a viajeros inocentes. ¿Los derrotarías?"
+ },
+ {
+  "en": "I knew you could do it! Thank you.",
+  "tr": "¡Sabía que podías! Gracias."
+ },
+ {
+  "en": "There's a small cave in South Savanna called the Mushroom Cave. It's filled with mushrooms that have turned into monsters some time ago.",
+  "tr": "En la Sabana Sur hay una pequeña cueva llamada Cueva de los Hongos. Está llena de hongos que se convirtieron en monstruos hace tiempo."
+ },
+ {
+  "en": "Have you heard of carnivorous plants called King Tentacles? Dozens of people were victimized by those dreadful plants lurking in North Savanna, which is south of this village. Brave warrior, do you think you can exterminate the King Tentacles?",
+  "tr": "¿Has oído de las plantas carnívoras llamadas Tentáculos Rey? Decenas de personas fueron víctimas de esas terribles plantas que acechan en la Sabana Norte, al sur de esta aldea. Valiente guerrero, ¿crees poder exterminarlas?"
+ },
+ {
+  "en": "Wow, you're amazing! Thank you for your help.",
+  "tr": "¡Vaya, eres increíble! Gracias por tu ayuda."
+ },
+ {
+  "en": "Flame Spirits are the familiars of evil sorcerers, and they're burning everything in South Savanna. Please stop them before they burn down the entire area.",
+  "tr": "Los Espíritus de Fuego son familiares de hechiceros malvados y están quemando todo en la Sabana Sur. Detenlos antes de que reduzcan la zona a cenizas."
+ },
+ {
+  "en": "Thank you. Please take this small token of my gratitude.",
+  "tr": "Gracias. Acepta esta pequeña muestra de mi gratitud."
+ },
+ {
+  "en": "I've heard that the Imperial Army is coming this way!",
+  "tr": "¡Oí que el Ejército Imperial viene hacia acá!"
+ },
+ {
+  "en": "I can tell that you're very special. You should go see Magus since I think he can help you. You can find him near the Grudge Cave on North Parma Plateau.",
+  "tr": "Noto que eres muy especial. Deberías ver a Magus; creo que puede ayudarte. Lo encontrarás cerca de la Cueva del Rencor, en la Meseta de Parma Norte."
+ },
+ {
+  "en": "Young adventurer, how may I help you?",
+  "tr": "Joven aventurero, ¿en qué puedo ayudarte?"
+ },
+ {
+  "en": "The Amon Order is the official religion of the Empire, and it's rumored that its leader Baramus attained his power through a contract with the devil. Sounds pretty ominous, doesn't it?",
+  "tr": "La Orden de Amon es la religión oficial del Imperio, y se rumorea que su líder Baramus obtuvo su poder mediante un pacto con el diablo. Suena bastante siniestro, ¿no?"
+ },
+ {
+  "en": "I need Mushroom Specimens to study this area's ecosystem. Would you help me? You can find Mushroom Specimens in the Mushroom Cave to the south.",
+  "tr": "Necesito Muestras de Hongo para estudiar el ecosistema de esta zona. ¿Me ayudas? Encontrarás Muestras de Hongo en la Cueva de los Hongos, al sur."
+ },
+ {
+  "en": "Thank you. I'll make good use of these specimens.",
+  "tr": "Gracias. Les daré buen uso a estas muestras."
+ },
+ {
+  "en": "Kaiser is a fallen hero whose mind is controlled by Baramus. Kaiser was so famous that everyone has heard of his heroic exploits. Do you know anything about his legend?",
+  "tr": "Kaiser es un héroe caído cuya mente controla Baramus. Era tan famoso que todos conocen sus hazañas heroicas. ¿Sabes algo de su leyenda?"
+ },
+ {
+  "en": "Help! The Shadow Followers of the Shadow God are preparing to invade our village in the southern Mushroom Cave! Please, warrior, you've got to stop them!",
+  "tr": "¡Auxilio! ¡Los Seguidores de la Sombra del Dios Sombrío se preparan en la Cueva de los Hongos, al sur, para invadir la aldea! ¡Por favor, guerrero, tienes que detenerlos!"
+ },
+ {
+  "en": "Thank you. You've saved our village!",
+  "tr": "Gracias. ¡Salvaste nuestra aldea!"
+ },
+ {
+  "en": "Resistance fighters are everywhere, trying to fight off Kaiser and his army. Things look pretty bleak, though, and the odds are totally stacked against us. I'm starting to really believe that Kaiser just might be immortal...",
+  "tr": "Hay combatientes de la resistencia por todas partes luchando contra Kaiser y su ejército. Aun así, todo pinta muy mal y todo está en nuestra contra. Empiezo a creer que Kaiser podría ser inmortal..."
+ },
+ {
+  "en": "The Arubis Mountains north of this village are infested by dreadful Magic Skeletons. Please take care of the monsters so that we can travel through the mountains safely.",
+  "tr": "Los Montes Arubis, al norte de esta aldea, están infestados de terribles Esqueletos Mágicos. Encárgate de ellos para que podamos cruzar las montañas con seguridad."
+ },
+ {
+  "en": "Thank you. Please take this as a token of my appreciation.",
+  "tr": "Gracias. Acepta esto como muestra de mi agradecimiento."
+ },
+ {
+  "en": "You may have seen it, but there's a Salas Lair in the far North Arubis Mountains. Would you bring me some Demon Worm Specimens from that lair? I'd really appreciate your help.",
+  "tr": "Quizás la hayas visto: hay una Guarida de Salas en el extremo de los Montes Arubis Norte. ¿Me traerías unas Muestras de Gusano Demonio de esa guarida? Agradecería mucho tu ayuda."
+ },
+ {
+  "en": "Oh, so these are the specimens I asked you to get? I wasn't sure you'd really help me, so thanks!",
+  "tr": "Oh, ¿estas son las muestras que te pedí? No estaba seguro de que me ayudarías, ¡así que gracias!"
+ },
+ {
+  "en": "You look pretty strong. Do you mind helping me once more? East of this village is the Grudge Cave infested by Magic Curimons. Those monsters killed my brother! I'm begging you, please avenge his death for me.",
+  "tr": "Te ves bastante fuerte. ¿Me ayudarías una vez más? Al este de esta aldea está la Cueva del Rencor, infestada de Curimons Mágicos. ¡Esos monstruos mataron a mi hermano! Te lo ruego, venga su muerte por mí."
+ },
+ {
+  "en": "Thank you. I hope this is enough to repay you for your help.",
+  "tr": "Gracias. Espero que esto baste para pagarte tu ayuda."
+ },
+ {
+  "en": "It's time for us to stand up for ourselves and fight the Imperial Army! We've got to win for the sake of our freedom!",
+  "tr": "¡Es hora de alzarnos y luchar contra el Ejército Imperial! ¡Tenemos que ganar por nuestra libertad!"
+ },
+ {
+  "en": "We'd better get ready to defend ourselves before it's late. I need some Venom Stings to make weapons. Would you help me out? You can find Venom Stings from the bees in the North Arubis Mountains.",
+  "tr": "Más vale prepararnos para defendernos antes de que sea tarde. Necesito Aguijones Venenosos para hacer armas. ¿Me ayudas? Los consigues de las abejas de los Montes Arubis Norte."
+ },
+ {
+  "en": "Ah, this should be more than enough. Thank you.",
+  "tr": "Ah, con esto basta y sobra. Gracias."
+ },
+ {
+  "en": "My colleagues were killed by King Wasps while I was trying to collect Venom Stings. I want to avenge their deaths. Would you exterminate those King Wasps? They're on Parma Plateau to the east!",
+  "tr": "Las Avispas Rey mataron a mis colegas mientras recolectaba Aguijones Venenosos. Quiero vengar sus muertes. ¿Exterminarías a esas Avispas Rey? ¡Están en la Meseta de Parma, al este!"
+ },
+ {
+  "en": "The Imperial Army is certainly a threat we can't ignore, but they're nothing compared to the monsters that keep invading our village every night. Would you exterminate the Demon Sasquatches in the Grudge Cave? Those monsters could come over and kill us at any time!",
+  "tr": "El Ejército Imperial es una amenaza que no podemos ignorar, pero no es nada comparado con los monstruos que invaden la aldea cada noche. ¿Exterminarías a los Sasquatch Demonio de la Cueva del Rencor? ¡Podrían venir a matarnos en cualquier momento!"
+ },
+ {
+  "en": "I can finally rest easy, knowing that you've handled those fiends. Thank you.",
+  "tr": "Por fin puedo descansar tranquilo, sabiendo que te encargaste de esas bestias. Gracias."
+ },
+ {
+  "en": "The Mushroom Cave is full of delicious mushrooms, but it's dangerous to go there because of the fearsome monsters.",
+  "tr": "La Cueva de los Hongos está llena de hongos deliciosos, pero es peligroso ir por los temibles monstruos."
+ },
+ {
+  "en": "If you're going to the Mushroom Cave, may I ask you for a favor? Please get rid of the Dark Funguses. It's almost impossible to gather mushrooms there because of those monsters.",
+  "tr": "Si vas a la Cueva de los Hongos, ¿puedo pedirte un favor? Deshazte de los Fungus Oscuros. Es casi imposible recolectar hongos allí por culpa de esos monstruos."
+ },
+ {
+  "en": "Thank you so much!",
+  "tr": "¡Muchísimas gracias!"
+ },
+ {
+  "en": "The world has become so chaotic that people are beginning to believe in heresy.",
+  "tr": "El mundo se ha vuelto tan caótico que la gente empieza a creer en herejías."
+ },
+ {
+  "en": "*Wail* Those despicable Dark Followers! It wasn't enough for them to abduct and kill my sister! Now they're sacrificing even more people in Salas Lair! Please give those fanatics what they deserve!",
+  "tr": "*Llanto* ¡Esos despreciables Seguidores Oscuros! ¡No les bastó con raptar y matar a mi hermana! ¡Ahora sacrifican a más gente en la Guarida de Salas! ¡Dales a esos fanáticos su merecido!"
+ },
+ {
+  "en": "I hope my sister can rest in peace...",
+  "tr": "Espero que mi hermana pueda descansar en paz..."
+ },
+ {
+  "en": "All of the best warriors know the value of training. The more you practice, the better you get at fighting. Keep up the good work!",
+  "tr": "Los mejores guerreros conocen el valor del entrenamiento. Cuanto más practiques, mejor pelearás. ¡Sigue así!"
+ },
+ {
+  "en": "Did Martilda refer me to you? Well, she shouldn't have, but welcome. Ah, you have a special power. That must be why she wanted you to see me.",
+  "tr": "¿Martilda te envió conmigo? Bueno, no debió hacerlo, pero bienvenido. Ah, tienes un poder especial. Por eso quería que me vieras."
+ },
+ {
+  "en": "I want to test your abilities first. Please eliminate the Deserter Soldiers in the Grudge Cave in front of us.",
+  "tr": "Primero quiero poner a prueba tus habilidades. Elimina a los Soldados Desertores de la Cueva del Rencor que está frente a nosotros."
+ },
+ {
+  "en": "Ah, not bad! You're as strong as I suspected.",
+  "tr": "¡Ah, nada mal! Eres tan fuerte como sospechaba."
+ },
+ {
+  "en": "Let's move on to the real test for your advancement. If you pass, I'll let you advance to a new class. Go back in the Grudge Cave and eliminate Lava Guardian. Be on your guard since he won't be easy to defeat.",
+  "tr": "Pasemos a la verdadera prueba para tu ascenso. Si la superas, te dejaré ascender a una nueva clase. Vuelve a la Cueva del Rencor y elimina al Guardián de Lava. Ten cuidado, no será fácil de derrotar."
+ },
+ {
+  "en": "Congratulations, you can now advance to a new class. There are two classes you can choose. Before you do, however, think carefully because you can't undo this class change.",
+  "tr": "Felicidades, ya puedes ascender a una nueva clase. Puedes elegir entre dos clases. Pero antes, piénsalo bien, porque no podrás deshacer este cambio de clase."
+ },
+ {
+  "en": "Fermion is just a stone's throw away, but its situation is no better than here. That place was also seized by the Imperial Army.",
+  "tr": "Fermion está a un paso de aquí, pero su situación no es mejor. Ese lugar también lo tomó el Ejército Imperial."
+ },
+ {
+  "en": "Kind adventurer, would you exterminate those Dark Slimes? I can't reach Fermion because of them.",
+  "tr": "Amable aventurero, ¿exterminarías a esos Slimes Oscuros? No puedo llegar a Fermion por culpa de ellos."
+ },
+ {
+  "en": "Wow, you're incredible! Thank you.",
+  "tr": "¡Vaya, eres increíble! Gracias."
+ },
+ {
+  "en": "Salas Lair is to the north. Hurry!",
+  "tr": "La Guarida de Salas está al norte. ¡Date prisa!"
+ },
+ {
+  "en": "Your specialties make a difference in your ability to fight, regardless of your level.",
+  "tr": "Tus especialidades marcan la diferencia en tu capacidad de combate, sin importar tu nivel."
+ },
+ {
+  "en": "The Mystic Crystal Cave is south of this village. It's full of valuable ores, but the way there is blocked by the Demon Lycanthropes. Will you take care of them? Their lair is at the Attila Highlands to the south.",
+  "tr": "La Cueva del Cristal Místico está al sur de esta aldea. Está llena de minerales valiosos, pero los Licántropos Demonio bloquean el camino. ¿Te encargas de ellos? Su guarida está en el Altiplano de Attila, al sur."
+ },
+ {
+  "en": "Thank you. If I find any valuable gems from the Mystic Crystal Cave, I'll give you one as a token of my appreciation.",
+  "tr": "Gracias. Si encuentro gemas valiosas en la Cueva del Cristal Místico, te daré una como muestra de mi agradecimiento."
+ },
+ {
+  "en": "An Ancient Witch is sealed within the Ancient Ruins in East Fermion. The gate there is protected by some magic power.",
+  "tr": "Una Bruja Antigua está sellada en las Ruinas Antiguas, al este de Fermion. La entrada está protegida por un poder mágico."
+ },
+ {
+  "en": "Do you know about the Mystic Crystal Cave? If you're going there, would you collect some Flame Fragments from the cave spirits? Our villagers can use them to keep themselves warm in cold weather.",
+  "tr": "¿Conoces la Cueva del Cristal Místico? Si vas allá, ¿recolectarías unos Fragmentos de Llama de los espíritus de la cueva? Los aldeanos pueden usarlos para calentarse cuando hace frío."
+ },
+ {
+  "en": "Thank you. Each of these fragments can produce as much energy as 10 tons of coals. Isn't that amazing?",
+  "tr": "Gracias. Cada uno de estos fragmentos produce tanta energía como 10 toneladas de carbón. ¿No es increíble?"
+ },
+ {
+  "en": "The Hero Elcid was raised here in Fermion, and he's famous for defeating the Ancient Witch Sileth. I'm proud to be from the same town as that legendary hero.",
+  "tr": "El Héroe Elcid se crió aquí en Fermion, y es famoso por derrotar a la Bruja Antigua Sileth. Me enorgullece ser del mismo pueblo que ese héroe legendario."
+ },
+ {
+  "en": "The eastern Maze Forest is sustained with the power of the Ancient Witch, and her dark energy has turned the plants there into carnivorous monsters called Shadow Tentacles. Would you exterminate them for us?",
+  "tr": "El Bosque Laberinto, al este, se sostiene con el poder de la Bruja Antigua, y su energía oscura convirtió las plantas en monstruos carnívoros llamados Tentáculos Sombríos. ¿Los exterminarías por nosotros?"
+ },
+ {
+  "en": "Thank you. You're really strong... I think you might even be powerful enough to fight the Ancient Witch.",
+  "tr": "Gracias. Eres muy fuerte... Creo que hasta podrías tener el poder para enfrentar a la Bruja Antigua."
+ },
+ {
+  "en": "If you're going to the Ancient Ruins, you're wasting your time. No one can break through the powerful shield around the ruins.",
+  "tr": "Si vas a las Ruinas Antiguas, pierdes el tiempo. Nadie puede atravesar el poderoso escudo que las rodea."
+ },
+ {
+  "en": "The Ancient Witch was sealed centuries ago, but her power still remains in this Maze Forest. Her dark energies are turning the creatures here into demonic monsters. The very worst of them are the Great Worms. Do you think you can exterminate the Great Worms?",
+  "tr": "La Bruja Antigua fue sellada hace siglos, pero su poder aún permanece en este Bosque Laberinto. Sus energías oscuras convierten a las criaturas en monstruos demoníacos. Los peores son los Grandes Gusanos. ¿Crees poder exterminarlos?"
+ },
+ {
+  "en": "Impressive! You might even be strong enough to defeat the Ancient Witch in the Ancient Ruins once and for all!",
+  "tr": "¡Impresionante! ¡Hasta podrías ser lo bastante fuerte para derrotar de una vez por todas a la Bruja Antigua de las Ruinas Antiguas!"
+ },
+ {
+  "en": "Are you looking for something? Tell me, I've got any type of equipment you might need!",
+  "tr": "¿Buscas algo? Dime, ¡tengo cualquier tipo de equipo que necesites!"
+ },
+ {
+  "en": "I've heard that Sileth in the Ancient Ruins is so beautiful, no one can resist her charm.",
+  "tr": "Oí que Sileth, la de las Ruinas Antiguas, es tan hermosa que nadie resiste su encanto."
+ },
+ {
+  "en": "Are you heading to the Ancient Ruins? I hope you're strong enough to survive in that place. Say, if you're going there, would you get rid of the Dark Skeletons? We'll be in big trouble if they make it outside the ruins.",
+  "tr": "¿Vas a las Ruinas Antiguas? Espero que seas lo bastante fuerte para sobrevivir allí. Oye, si vas, ¿te deshaces de los Esqueletos Oscuros? Estaremos en serios problemas si salen de las ruinas."
+ },
+ {
+  "en": "Thank you. Geez, I think someone like you could wipe out the entire Imperial Army all by himself.",
+  "tr": "Gracias. Caramba, creo que alguien como tú podría acabar solo con todo el Ejército Imperial."
+ },
+ {
+  "en": "The Ancient Ruins are overrun with dreadful monsters. Thanks to the ruins' shield, they're not able to come outside!",
+  "tr": "Las Ruinas Antiguas están plagadas de monstruos terribles. ¡Gracias al escudo de las ruinas, no pueden salir!"
+ },
+ {
+  "en": "I've heard about you, you know. You're the adventurer heading to the Ancient Ruins. Please try not to destroy the shield around that place. If you do, you'd better make sure no Dark Pumpkins can leave the ruins.",
+  "tr": "He oído de ti, ¿sabes? Eres el aventurero que va a las Ruinas Antiguas. Procura no destruir el escudo que las rodea. Si lo haces, asegúrate de que ninguna Calabaza Oscura salga de las ruinas."
+ },
+ {
+  "en": "Thank you. You're really strong.",
+  "tr": "Gracias. Eres muy fuerte."
+ },
+ {
+  "en": "Ask me for anything you might need!",
+  "tr": "¡Pídeme lo que necesites!"
+ },
+ {
+  "en": "Urpa and I studied under the same teacher. He was different from everyone else, even when we were young.",
+  "tr": "Urpa y yo estudiamos con el mismo maestro. Él era distinto a todos, incluso de jóvenes."
+ },
+ {
+  "en": "Maybe everything about the Ancient Ruins is just a rumor, but I want to believe that some of the stories are true.",
+  "tr": "Quizás todo lo de las Ruinas Antiguas sea solo un rumor, pero quiero creer que algunas historias son ciertas."
+ },
+ {
+  "en": "Hey, are you heading to the Ancient Ruins? There's something I'd like you to do for me if you can. I want you to bring me Dark Talismans from the Fanatics of Sileth that are swarming those ruins. I want to see if they're really enchanted with the power of magic.",
+  "tr": "Oye, ¿vas a las Ruinas Antiguas? Hay algo que me gustaría que hicieras por mí. Tráeme Talismanes Oscuros de los Fanáticos de Sileth que plagan esas ruinas. Quiero ver si de verdad están encantados con poder mágico."
+ },
+ {
+  "en": "I wasn't sure if you could do this, but thanks!",
+  "tr": "No estaba seguro de que pudieras, ¡pero gracias!"
+ },
+ {
+  "en": "Demon Scorpion's Nippers are a gourmet ingredient. They're delicious, so you should try them!",
+  "tr": "Las Pinzas de Escorpión Demonio son un ingrediente gourmet. Son deliciosas, ¡deberías probarlas!"
+ },
+ {
+  "en": "Adventurer, help me! I need Nippers from Demon Scorpions for my cooking, but they're too dangerous for me to even get near them. Would you gather their Nippers for me?",
+  "tr": "¡Aventurero, ayúdame! Necesito Pinzas de Escorpión Demonio para cocinar, pero son demasiado peligrosos como para acercarme. ¿Me conseguirías sus Pinzas?"
+ },
+ {
+  "en": "Don't let your guard down or the Ancient Witch will eat you alive!",
+  "tr": "¡No bajes la guardia o la Bruja Antigua te comerá vivo!"
+ },
+ {
+  "en": "Welcome to Lagrant, the Capital City of the Empire. It's shameful to admit it, but our emperor is just a puppet under the control of Baramus.",
+  "tr": "Bienvenido a Lagrant, la Capital del Imperio. Da vergüenza admitirlo, pero nuestro emperador es solo un títere controlado por Baramus."
+ },
+ {
+  "en": "The Bearmen are hurting innocent travelers in the Abyssal Forest, which is south from Lagrant. Please defeat them so that people can travel more safely through there.",
+  "tr": "Los Hombres Oso lastiman a viajeros inocentes en el Bosque Abisal, al sur de Lagrant. Derrótalos para que la gente pueda viajar por allí con más seguridad."
+ },
+ {
+  "en": "Thank you. By the way, you don't look like you're from around here. Are you?",
+  "tr": "Gracias. Por cierto, no pareces de por aquí. ¿O sí?"
+ },
+ {
+  "en": "You know, all of us citizens of the Empire just pretend to believe in Amon because we're scared of its leader Baramus.",
+  "tr": "¿Sabes? Todos los ciudadanos del Imperio solo fingimos creer en Amon porque le tememos a su líder Baramus."
+ },
+ {
+  "en": "The Abyssal Forest, south of Lagrant, is swarming with Baramus's monstrous soldiers. I still can't forget when those Piccolos tried to kill me. Will you get rid of them?",
+  "tr": "El Bosque Abisal, al sur de Lagrant, está plagado de los soldados monstruosos de Baramus. Aún no olvido cuando esos Piccolos intentaron matarme. ¿Te deshaces de ellos?"
+ },
+ {
+  "en": "Thanks! I hope that I won't have nightmares about them anymore!",
+  "tr": "¡Gracias! ¡Espero no volver a tener pesadillas con ellos!"
+ },
+ {
+  "en": "When you travel through the forest south of this village, you'll arrive at the Abyssal Cave where Baramus conducted his experimental research.",
+  "tr": "Si cruzas el bosque al sur de esta aldea, llegarás a la Cueva Abisal, donde Baramus hacía sus investigaciones experimentales."
+ },
+ {
+  "en": "If you're heading to the Abyssal Cave, then please do something for me. The Curimons in the cave killed my friend. Will you please avenge his death?",
+  "tr": "Si vas a la Cueva Abisal, haz algo por mí, por favor. Los Curimons de la cueva mataron a mi amigo. ¿Vengarías su muerte, por favor?"
+ },
+ {
+  "en": "Thank you. I'm certain that my friend is also grateful for what you've done.",
+  "tr": "Gracias. Estoy seguro de que mi amigo también agradece lo que hiciste."
+ },
+ {
+  "en": "My dream is to become a great hero like Kaiser. Do you think I can be just like him someday?",
+  "tr": "Mi sueño es ser un gran héroe como Kaiser. ¿Crees que algún día pueda ser como él?"
+ },
+ {
+  "en": "I'm in serious trouble! I told my friends that I can hunt the Mimics in the Abyssal Cave, but it turns out that... I'm just too scared! Would you hunt them down for me? I'll pay you for your help, I promise!",
+  "tr": "¡Estoy en serios problemas! Les dije a mis amigos que podía cazar a los Mímicos de la Cueva Abisal, pero resulta que... ¡me da demasiado miedo! ¿Los cazarías por mí? ¡Te pagaré por tu ayuda, lo prometo!"
+ },
+ {
+  "en": "Thank you. Oh, and please don't tell anyone that you did this for me.",
+  "tr": "Gracias. Ah, y por favor no le digas a nadie que lo hiciste por mí."
+ },
+ {
+  "en": "I don't think I've seen you around. Are you a resistance fighter?",
+  "tr": "No creo haberte visto por aquí. ¿Eres de la resistencia?"
+ },
+ {
+  "en": "The Elite Soldiers killed my entire family and I want revenge! Will you fight them for me?",
+  "tr": "¡Los Soldados de Élite mataron a toda mi familia y quiero venganza! ¿Lucharías contra ellos por mí?"
+ },
+ {
+  "en": "Thank you. With this, my family should be able to rest in peace.",
+  "tr": "Gracias. Con esto, mi familia podrá descansar en paz."
+ },
+ {
+  "en": "Our life has been a living hell since the emperor became Baramus's puppet.",
+  "tr": "Nuestra vida ha sido un infierno desde que el emperador se volvió títere de Baramus."
+ },
+ {
+  "en": "Baramus's Black Mages abducted my son to sacrifice to their god, Amon. I want them to pay for what they did! Please, I beg you. They can't get away with taking my son from me!",
+  "tr": "Los Magos Negros de Baramus raptaron a mi hijo para sacrificarlo a su dios, Amon. ¡Quiero que paguen por lo que hicieron! Te lo ruego. ¡No pueden salirse con la suya tras quitarme a mi hijo!"
+ },
+ {
+  "en": "Thank you. I hope my son can rest in peace now...",
+  "tr": "Gracias. Espero que mi hijo pueda descansar en paz ahora..."
+ },
+ {
+  "en": "We need a hero. Someone, please save us from this living hell!",
+  "tr": "Necesitamos un héroe. ¡Que alguien nos salve de este infierno, por favor!"
+ },
+ {
+  "en": "Feel free to ask me if you need anything.",
+  "tr": "Pregúntame si necesitas algo."
+ },
+ {
+  "en": "I hear that Kaiser's mind is actually being controlled by Baramus. It's a real pity... He used to be the world's greatest swordsman.",
+  "tr": "Dicen que la mente de Kaiser en realidad la controla Baramus. Es una verdadera lástima... Era el mejor espadachín del mundo."
+ },
+ {
+  "en": "Be careful what you say if you don't want to end up as a test subject!",
+  "tr": "¡Cuidado con lo que dices si no quieres terminar como sujeto de pruebas!"
+ },
+ {
+  "en": "Ask me for anything you might need smithed. I'm at your service.",
+  "tr": "Pídeme lo que necesites forjar. Estoy a tu servicio."
+ },
+ {
+  "en": "Kaiser is the man of my dreams. He's a great swordsman and he's got good looks to boot. Recently, though, he seems a bit down. I wonder why...",
+  "tr": "Kaiser es el hombre de mis sueños. Es un gran espadachín y encima es guapo. Aunque últimamente parece algo decaído. Me pregunto por qué..."
+ },
+ {
+  "en": "I'm helping the resistance force, but don't tell anyone--I'd be executed for treason!",
+  "tr": "Ayudo a la fuerza de resistencia, pero no se lo digas a nadie... ¡Me ejecutarían por traición!"
+ },
+ {
+  "en": "Oh, an adventurer! Would you help me? I need some ingredients to formulate some medicine for the resistance force. Please bring me some Slime Serums from any of those Magic Slimes you see.",
+  "tr": "¡Oh, un aventurero! ¿Me ayudarías? Necesito ingredientes para preparar medicina para la resistencia. Tráeme unos Sueros de Slime de los Slimes Mágicos que veas."
+ },
+ {
+  "en": "Thank you. The resistance force is also grateful for your help.",
+  "tr": "Gracias. La fuerza de resistencia también agradece tu ayuda."
+ },
+ {
+  "en": "Baramus has turned Lagrant into a city of terror.",
+  "tr": "Baramus convirtió Lagrant en una ciudad del terror."
+ },
+ {
+  "en": "I live in Lagrant, but I can't go back home because of the Ramus. Will you get rid of them for me?",
+  "tr": "Vivo en Lagrant, pero no puedo volver a casa por culpa de los Ramus. ¿Te deshaces de ellos por mí?"
+ },
+ {
+  "en": "Thank you. Are you also going to Lagrant?",
+  "tr": "Gracias. ¿Tú también vas a Lagrant?"
+ },
+ {
+  "en": "I've been studying the ecosystem of this area, and I've noticed that the native habitants have mutated ever since Baramus conducted his experimental research there.",
+  "tr": "He estudiado el ecosistema de esta zona y noté que los habitantes nativos mutaron desde que Baramus hizo sus investigaciones experimentales aquí."
+ },
+ {
+  "en": "All my colleagues were killed by Fire Spirits while examining the Abyssal Cave. Please destroy those spirits for their sakes.",
+  "tr": "Los Espíritus de Fuego mataron a todos mis colegas mientras examinaban la Cueva Abisal. Destruye a esos espíritus por ellos, por favor."
+ },
+ {
+  "en": "Thank you. Now, I better get back to work.",
+  "tr": "Gracias. Bueno, mejor vuelvo al trabajo."
+ },
+ {
+  "en": "I must go to the Spirit Den and find a Life Plant!",
+  "tr": "¡Debo ir a la Guarida de los Espíritus y encontrar una Planta de la Vida!"
+ },
+ {
+  "en": "I must deliver this Life Plant to Crystal at the Resistance Camp.",
+  "tr": "Debo llevarle esta Planta de la Vida a Crystal en el Campamento Rebelde."
+ },
+ {
+  "en": "Let's go to Bergheim.",
+  "tr": "Vamos a Bergheim."
+ },
+ {
+  "en": "I should ask around about Raina in Bergheim.",
+  "tr": "Debería preguntar por Raina en Bergheim."
+ },
+ {
+  "en": "I must get to the Refuge Camp as fast as I can!",
+  "tr": "¡Debo llegar al Campamento Refugio lo antes posible!"
+ },
+ {
+  "en": "Let's go south to the Mushroom Cave.",
+  "tr": "Vamos al sur, a la Cueva de los Hongos."
+ },
+ {
+  "en": "I'd better hurry and go to the Salas Lair!",
+  "tr": "¡Mejor me apresuro a ir a la Guarida de Salas!"
+ },
+ {
+  "en": "I need to return to Urpa at the Refuge Camp.",
+  "tr": "Debo volver con Urpa al Campamento Refugio."
+ },
+ {
+  "en": "I must go to Fermion to access the Ancient Ruins.",
+  "tr": "Debo ir a Fermion para llegar a las Ruinas Antiguas."
+ },
+ {
+  "en": "I need to find Urpa's friend in Fermion.",
+  "tr": "Necesito encontrar al amigo de Urpa en Fermion."
+ },
+ {
+  "en": "I must bring the Mystic Crystals to Harris quickly!",
+  "tr": "¡Debo llevarle los Cristales Místicos a Harris rápido!"
+ },
+ {
+  "en": "Let's destroy the shield of the Ancient Ruins!",
+  "tr": "¡Destruyamos el escudo de las Ruinas Antiguas!"
+ },
+ {
+  "en": "I must find the Holy Spirit Stone in the Ancient Ruins soon!",
+  "tr": "¡Debo encontrar pronto la Piedra del Espíritu Sagrado en las Ruinas Antiguas!"
+ },
+ {
+  "en": "I need to go back to Urpa at the entrance of the Ancient Ruins.",
+  "tr": "Debo volver con Urpa a la entrada de las Ruinas Antiguas."
+ },
+ {
+  "en": "Let's go back to Urpa at the Resistance Camp.",
+  "tr": "Volvamos con Urpa al Campamento Rebelde."
+ }
+]

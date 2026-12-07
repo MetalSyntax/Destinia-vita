@@ -1,0 +1,100 @@
+[
+ {
+  "en": "Basic Controls",
+  "tr": "Controles",
+  "max": 15
+ },
+ {
+  "en": "Move Character: Direction key icons\nSelect Menu: OK icon\nPrevious Menu: Cancel icon\nWorld Map: Mini-map icon\nSkip Dialogue: Skip icon",
+  "tr": "Mover personagem: ícones de direção\nEscolher menu: ícone OK\nMenu anterior: ícone Cancelar\nMapa-múndi: ícone do minimapa\nPular diálogo: ícone Pular"
+ },
+ {
+  "en": "Character Stats",
+  "tr": "Atributos",
+  "max": 15
+ },
+ {
+  "en": "STR: Increases Physical Attack Strength and Defense.\nDEX: Increases Long-ranged Attack Strength, Critical Attack Chance, and Evasion Rate.\nVIT: Increases HP.\nINT: Increases MP.\n1 stat point is awarded each time you increase your level. Use stat points to improve your abilities.",
+  "tr": "FOR: Aumenta o ataque físico e a defesa.\nDES: Aumenta o ataque à distância, a chance de crítico e a evasão.\nVIT: Aumenta o HP.\nINT: Aumenta o MP.\nVocê ganha 1 ponto de atributo a cada nível. Use-os para melhorar suas habilidades."
+ },
+ {
+  "en": "Skills",
+  "tr": "Habilidades",
+  "max": 15
+ },
+ {
+  "en": "Skills are automatically learned as you increase your level.\nYou can perform skills by using hotkeys. Skills consume MP each time they are used.\nUse the Specialty menu to improve your skills.",
+  "tr": "As habilidades são aprendidas automaticamente ao subir de nível.\nUse as habilidades pelos atalhos. Cada uso consome MP.\nUse o menu Especialidade para melhorar suas habilidades."
+ },
+ {
+  "en": "Equipment",
+  "tr": "Equipamento",
+  "max": 15
+ },
+ {
+  "en": "Equipment items are classified into 5 grades. You can check your item's grade by the color of its name.\nNormal: White\nMagic: Green\nRare: Blue\nEpic: Purple\nLegendary: Orange",
+  "tr": "Os equipamentos têm 5 graus. Veja o grau de um item pela cor do nome.\nNormal: Branco\nMágico: Verde\nRaro: Azul\nÉpico: Roxo\nLendário: Laranja"
+ },
+ {
+  "en": "Reinforcement/Composition",
+  "tr": "Reforço/Fusão"
+ },
+ {
+  "en": "You can attempt to reinforce equipment items by using Forging Stones.\nIf your attempt to reinforce an item fails, then the item may lower in grade or may even be destroyed.\nCreate new equipment by compounding equipment items of the same grade.\nIf you get lucky, you might receive a higher-graded item.",
+  "tr": "Você pode tentar reforçar equipamentos com Pedras de Forja.\nSe o reforço falhar, o item pode perder grau ou até ser destruído.\nCrie novos equipamentos combinando itens do mesmo grau.\nCom sorte, você pode receber um item de grau superior."
+ },
+ {
+  "en": "Gem Equipment",
+  "tr": "Gemas",
+  "max": 15
+ },
+ {
+  "en": "You can also enhance the abilities of your equipment by adding gems to equipment sockets.\nYou can, however, fail when equipping a gem. If you fail to equip a gem, then all existing gems in the equipment item are removed.",
+  "tr": "Você também pode melhorar seu equipamento encaixando gemas nos soquetes.\nMas encaixar uma gema pode falhar. Se falhar, todas as gemas do item são removidas."
+ },
+ {
+  "en": "Craft",
+  "tr": "Fabricar",
+  "max": 15
+ },
+ {
+  "en": "Use Recipes to create items and equipment.\nYou can obtain craft materials by hunting monsters or disassembling equipment.",
+  "tr": "Use receitas para criar itens e equipamentos.\nConsiga materiais caçando monstros ou desmontando equipamentos."
+ },
+ {
+  "en": "Pet",
+  "tr": "Mascote",
+  "max": 15
+ },
+ {
+  "en": "Hatch a monster egg to acquire a pet.Each pet has its own set of unique skills to aid you in battle.\nThe levels of pets increase as they evolve.",
+  "tr": "Choque um ovo de monstro para ganhar um mascote. Cada mascote tem habilidades únicas que ajudam em combate.\nOs mascotes sobem de nível ao evoluir."
+ },
+ {
+  "en": "Quests",
+  "tr": "Missões",
+  "max": 15
+ },
+ {
+  "en": "There are two types of quests: the main quests are mandatory while sub-quests are optional.All quests offer a generous amount of EXP and rewards, so we recommend that you complete all the quests that you can.",
+  "tr": "Há dois tipos de missão: as principais são obrigatórias e as secundárias, opcionais. Todas dão muita EXP e boas recompensas, então recomendamos concluir todas que puder."
+ },
+ {
+  "en": "PvP",
+  "tr": "PvP",
+  "max": 15
+ },
+ {
+  "en": "You can duel with other players through Multi Mode > Battle Arena.\nThe winners are awarded Honor Points.You can use Honor Points to purchase special items at the Honor Shop.",
+  "tr": "Você pode duelar com outros jogadores em Modo Multi > Arena de Batalha.\nOs vencedores ganham Pontos de honra, que podem ser usados para comprar itens especiais na Loja de honra."
+ },
+ {
+  "en": "Multi Mode",
+  "tr": "Modo Multi",
+  "max": 15
+ },
+ {
+  "en": "In the Multi Mode, you can duel with other players, trade or gift items, and check your ranking.",
+  "tr": "No Modo Multi você pode duelar com outros jogadores, trocar ou presentear itens e ver seu ranking."
+ }
+]

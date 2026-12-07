@@ -1,0 +1,154 @@
+[
+ {
+  "en": "Dash Attack",
+  "tr": "Investida"
+ },
+ {
+  "en": "100% Damage x3",
+  "tr": "100% Dano x3"
+ },
+ {
+  "en": "Dash forward to perform a triple attack.",
+  "tr": "Avança e realiza um ataque triplo."
+ },
+ {
+  "en": "Regenerative Aura",
+  "tr": "Aura Regenerativa"
+ },
+ {
+  "en": "+100% HP Recovery (60 sec.)",
+  "tr": "+100% Recuperação de HP (60 seg.)"
+ },
+ {
+  "en": "Increase your HP Recovery Speed.",
+  "tr": "Aumenta sua velocidade de recuperação de HP."
+ },
+ {
+  "en": "Slash",
+  "tr": "Corte"
+ },
+ {
+  "en": "300% Damage",
+  "tr": "300% Dano"
+ },
+ {
+  "en": "Shoot spirit swords to attack enemies in front of you.",
+  "tr": "Dispara espadas espirituais nos inimigos à frente."
+ },
+ {
+  "en": "Crushing Strike",
+  "tr": "Golpe Esmagador"
+ },
+ {
+  "en": "150% Damage\n150% Bleeding damage for 5 sec",
+  "tr": "150% Dano\n150% Dano de sangramento por 5 seg."
+ },
+ {
+  "en": "Forcefully strike an enemy to inflict damage and cause Bleeding.",
+  "tr": "Golpeia um inimigo com força, causando dano e Sangramento."
+ },
+ {
+  "en": "Combative Aura",
+  "tr": "Aura Combativa"
+ },
+ {
+  "en": "Attack Strength x5% (60 sec.)",
+  "tr": "Ataque x5% (60 seg.)"
+ },
+ {
+  "en": "Increase your Attack Strength.",
+  "tr": "Aumenta seu Ataque."
+ },
+ {
+  "en": "Fearful Shout",
+  "tr": "Grito Aterrador"
+ },
+ {
+  "en": "-50% Enemy Movement Speed (20 sec.)",
+  "tr": "-50% Velocidade inimiga (20 seg.)"
+ },
+ {
+  "en": "Shout to decrease the Movement Speed of surrounding enemies.",
+  "tr": "Grita para reduzir a velocidade dos inimigos próximos."
+ },
+ {
+  "en": "Fire Sword",
+  "tr": "Espada de Fogo"
+ },
+ {
+  "en": "200% Damage",
+  "tr": "200% Dano"
+ },
+ {
+  "en": "Infuse your sword with the power of fire to strike surrounding enemies.",
+  "tr": "Imbui sua espada com fogo para atingir os inimigos próximos."
+ },
+ {
+  "en": "Grinding Strike",
+  "tr": "Golpe Triturador"
+ },
+ {
+  "en": "Cause Bleeding to surrounding enemies.",
+  "tr": "Causa Sangramento nos inimigos próximos."
+ },
+ {
+  "en": "Immunity Aura",
+  "tr": "Aura de Imunidade"
+ },
+ {
+  "en": "-30% Damage Receipt (10 sec.)",
+  "tr": "-30% Dano recebido (10 seg.)"
+ },
+ {
+  "en": "Relieve your pain and reduce the amount of damage received from enemies.",
+  "tr": "Alivia sua dor e reduz o dano recebido dos inimigos."
+ },
+ {
+  "en": "Destructive Shout",
+  "tr": "Grito Destruidor"
+ },
+ {
+  "en": "-5% Enemy Defense (20 sec.)",
+  "tr": "-5% Defesa inimiga (20 seg.)"
+ },
+ {
+  "en": "Shout to decrease the Defense of surrounding enemies.",
+  "tr": "Grita para reduzir a Defesa dos inimigos próximos."
+ },
+ {
+  "en": "Twister",
+  "tr": "Redemoinho"
+ },
+ {
+  "en": "100% Damage (10 sec.)",
+  "tr": "100% Dano (10 seg.)"
+ },
+ {
+  "en": "Inflict multiple damage with a spinning attack.",
+  "tr": "Causa dano múltiplo com um ataque giratório."
+ },
+ {
+  "en": "Colossal Blow",
+  "tr": "Golpe Colossal"
+ },
+ {
+  "en": "500% Damage",
+  "tr": "500% Dano"
+ },
+ {
+  "en": "Jump high to deliver a deadly blow.",
+  "tr": "Salta alto para desferir um golpe mortal."
+ },
+ {
+  "en": "Meteor Strike",
+  "tr": "Golpe de Meteoro"
+ },
+ {
+  "en": "100% Damage",
+  "tr": "100% Dano"
+ },
+ {
+  "en": "Summon a meteor that inflicts area-effective damage.",
+  "tr": "Invoca um meteoro que causa dano em área."
+ }
+]

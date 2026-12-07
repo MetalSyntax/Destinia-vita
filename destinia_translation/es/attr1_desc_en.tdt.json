@@ -1,0 +1,190 @@
+[
+ {
+  "en": "Power Shot",
+  "tr": "Disparo Potente"
+ },
+ {
+  "en": "Reduce the downtime of Power Shot by %d seconds.",
+  "tr": "Reduce en %d seg. la recarga de Disparo Potente."
+ },
+ {
+  "en": "Cleverness",
+  "tr": "Astucia"
+ },
+ {
+  "en": "+%d& MP",
+  "tr": "+%d& MP"
+ },
+ {
+  "en": "Aimed Shot",
+  "tr": "Disparo Certero"
+ },
+ {
+  "en": "Create a %d& chance of Stunning a target when Aimed Shot inflicts Critical damage.",
+  "tr": "Da un %d& de prob. de aturdir al objetivo cuando Disparo Certero causa daño crítico."
+ },
+ {
+  "en": "Wisdom Aura",
+  "tr": "Aura de Sabiduría"
+ },
+ {
+  "en": "Increase the duration of Wisdom Aura by %d seconds.",
+  "tr": "Aumenta en %d seg. la duración de Aura de Sabiduría."
+ },
+ {
+  "en": "Wind Aura",
+  "tr": "Aura de Viento"
+ },
+ {
+  "en": "Increase the duration of Wind Aura by %d seconds.",
+  "tr": "Aumenta en %d seg. la duración de Aura de Viento."
+ },
+ {
+  "en": "Weakening Shout",
+  "tr": "Grito Debilitante"
+ },
+ {
+  "en": "Reduce the downtime of Weakening Shout by %d seconds.",
+  "tr": "Reduce en %d seg. la recarga de Grito Debilitante."
+ },
+ {
+  "en": "Foggy Shout",
+  "tr": "Grito Nebuloso"
+ },
+ {
+  "en": "Reduce the downtime of Foggy Shout by %d seconds.",
+  "tr": "Reduce en %d seg. la recarga de Grito Nebuloso."
+ },
+ {
+  "en": "Ruthless Aura",
+  "tr": "Aura Despiadada"
+ },
+ {
+  "en": "Increase the duration of Ruthless Aura by %d seconds.",
+  "tr": "Aumenta en %d seg. la duración de Aura Despiadada."
+ },
+ {
+  "en": "Hyper Bazooka",
+  "tr": "Hiperbazuca"
+ },
+ {
+  "en": "Reduce the downtime of Hyper Bazooka by %d seconds.",
+  "tr": "Reduce en %d seg. la recarga de Hiperbazuca."
+ },
+ {
+  "en": "Finishing Shot",
+  "tr": "Disparo Final"
+ },
+ {
+  "en": "Reduce the downtime of Finishing Shot by %d seconds.",
+  "tr": "Reduce en %d seg. la recarga de Disparo Final."
+ },
+ {
+  "en": "Stun Gun",
+  "tr": "Pistola Aturdidora"
+ },
+ {
+  "en": "Reduce the downtime of Stun Gun by %d second.",
+  "tr": "Reduce en %d seg. la recarga de Pistola Aturdidora."
+ },
+ {
+  "en": "Accurate Fire",
+  "tr": "Fuego Preciso"
+ },
+ {
+  "en": "+%d& Critical Attack Chance",
+  "tr": "+%d& Prob. de crítico"
+ },
+ {
+  "en": "Reduce the MP consumption of Hyper Bazooka by %d.",
+  "tr": "Reduce en %d el consumo de MP de Hiperbazuca."
+ },
+ {
+  "en": "Quickness",
+  "tr": "Rapidez"
+ },
+ {
+  "en": "+%d& Evasion Rate",
+  "tr": "+%d& Evasión"
+ },
+ {
+  "en": "Reduce the MP consumption of Power Shot by %d.",
+  "tr": "Reduce en %d el consumo de MP de Disparo Potente."
+ },
+ {
+  "en": "Veteran Shooter",
+  "tr": "Tirador Veterano"
+ },
+ {
+  "en": "+%d& Accuracy Rate",
+  "tr": "+%d& Precisión"
+ },
+ {
+  "en": "+%d& Stun Gun damage",
+  "tr": "+%d& daño de Pistola Aturdidora"
+ },
+ {
+  "en": "Increase the Critical Attack Chance of Aimed Shot by %d.",
+  "tr": "Aumenta en %d la prob. de crítico de Disparo Certero."
+ },
+ {
+  "en": "Wild Shot",
+  "tr": "Disparo Salvaje"
+ },
+ {
+  "en": "Increase the Critical Attack Chance of Wild Shot by %d&.",
+  "tr": "Aumenta en %d& la prob. de crítico de Disparo Salvaje."
+ },
+ {
+  "en": "Stun Wave",
+  "tr": "Onda Aturdidora"
+ },
+ {
+  "en": "+%d& Stun Wave damage",
+  "tr": "+%d& daño de Onda Aturdidora"
+ },
+ {
+  "en": "Machine Gun",
+  "tr": "Ametralladora"
+ },
+ {
+  "en": "Reduce the MP consumption of Summon Machine Gun by %d.",
+  "tr": "Reduce en %d el consumo de MP de Invocar Ametralladora."
+ },
+ {
+  "en": "+%d& Aimed Shot damage",
+  "tr": "+%d& daño de Disparo Certero"
+ },
+ {
+  "en": "+%d& Finishing Shot damage",
+  "tr": "+%d& daño de Disparo Final"
+ },
+ {
+  "en": "+%d& Hyper Bazooka damage",
+  "tr": "+%d& daño de Hiperbazuca"
+ },
+ {
+  "en": "Explosive Power",
+  "tr": "Poder Explosivo"
+ },
+ {
+  "en": "+%d& Critical damage",
+  "tr": "+%d& daño crítico"
+ },
+ {
+  "en": "Evasion Tactic",
+  "tr": "Táctica Evasiva"
+ },
+ {
+  "en": "Reduce the MP consumption of Finishing Shot by %d.",
+  "tr": "Reduce en %d el consumo de MP de Disparo Final."
+ },
+ {
+  "en": "Destructive Power",
+  "tr": "Poder Destructivo"
+ },
+ {
+  "en": "+%d& Attack Strength",
+  "tr": "+%d& Ataque"
+ }
+]

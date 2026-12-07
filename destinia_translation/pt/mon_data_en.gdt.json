@@ -1,0 +1,362 @@
+[
+ {
+  "en": "Fungus",
+  "tr": "Fungus",
+  "max": 19
+ },
+ {
+  "en": "Magic Fungus",
+  "tr": "Fungus Mágico",
+  "max": 19
+ },
+ {
+  "en": "Dark Fungus",
+  "tr": "Fungus Sombrio",
+  "max": 19
+ },
+ {
+  "en": "Scorpion",
+  "tr": "Escorpião",
+  "max": 19
+ },
+ {
+  "en": "King Scorpion",
+  "tr": "Escorpião Rei",
+  "max": 19
+ },
+ {
+  "en": "Demon Scorpion",
+  "tr": "Escorpião Demônio",
+  "max": 19
+ },
+ {
+  "en": "Curimon",
+  "tr": "Curimon",
+  "max": 19
+ },
+ {
+  "en": "Magic Curimon",
+  "tr": "Curimon Mágico",
+  "max": 19
+ },
+ {
+  "en": "Dark Curimon",
+  "tr": "Curimon Sombrio",
+  "max": 19
+ },
+ {
+  "en": "Piccolo",
+  "tr": "Piccolo",
+  "max": 19
+ },
+ {
+  "en": "Magic Piccolo",
+  "tr": "Piccolo Mágico",
+  "max": 19
+ },
+ {
+  "en": "Dark Piccolo",
+  "tr": "Piccolo Sombrio",
+  "max": 19
+ },
+ {
+  "en": "Mimic",
+  "tr": "Mímico",
+  "max": 19
+ },
+ {
+  "en": "Dark Mimic",
+  "tr": "Mímico Sombrio",
+  "max": 19
+ },
+ {
+  "en": "Chaos Mimic",
+  "tr": "Mímico do Caos",
+  "max": 19
+ },
+ {
+  "en": "Fanatic",
+  "tr": "Fanático",
+  "max": 19
+ },
+ {
+  "en": "Shadow Follower",
+  "tr": "Seguidor da Sombra",
+  "max": 19
+ },
+ {
+  "en": "Dark Follower",
+  "tr": "Seguidor Sombrio",
+  "max": 19
+ },
+ {
+  "en": "Tentacle Mon",
+  "tr": "Tentáculo",
+  "max": 19
+ },
+ {
+  "en": "King Tentacle",
+  "tr": "Tentáculo Rei",
+  "max": 19
+ },
+ {
+  "en": "Shadow Tentacle",
+  "tr": "Tentáculo da Sombra",
+  "max": 19
+ },
+ {
+  "en": "Sasquatch",
+  "tr": "Sasquatch",
+  "max": 19
+ },
+ {
+  "en": "King Sasquatch",
+  "tr": "Sasquatch Rei",
+  "max": 19
+ },
+ {
+  "en": "Demon Sasquatch",
+  "tr": "Sasquatch Demônio",
+  "max": 19
+ },
+ {
+  "en": "Black Mage",
+  "tr": "Mago Negro",
+  "max": 19
+ },
+ {
+  "en": "Shadow Sorcerer",
+  "tr": "Bruxo da Sombra",
+  "max": 19
+ },
+ {
+  "en": "Dark Mage",
+  "tr": "Mago Sombrio",
+  "max": 19
+ },
+ {
+  "en": "Skeleton",
+  "tr": "Esqueleto",
+  "max": 19
+ },
+ {
+  "en": "Magic Skeleton",
+  "tr": "Esqueleto Mágico",
+  "max": 19
+ },
+ {
+  "en": "Dark Skeleton",
+  "tr": "Esqueleto Sombrio",
+  "max": 19
+ },
+ {
+  "en": "Carnivore Wasp",
+  "tr": "Vespa Carnívora",
+  "max": 19
+ },
+ {
+  "en": "Venomous Honey Bee",
+  "tr": "Abelha Venenosa",
+  "max": 19
+ },
+ {
+  "en": "King Wasp",
+  "tr": "Vespa Rainha",
+  "max": 19
+ },
+ {
+  "en": "Ramu",
+  "tr": "Ramu",
+  "max": 19
+ },
+ {
+  "en": "Magic Ramu",
+  "tr": "Ramu Mágico",
+  "max": 19
+ },
+ {
+  "en": "Dark Ramu",
+  "tr": "Ramu Sombrio",
+  "max": 19
+ },
+ {
+  "en": "Magic Slime",
+  "tr": "Slime Mágico",
+  "max": 19
+ },
+ {
+  "en": "Demon Slime",
+  "tr": "Slime Demônio",
+  "max": 19
+ },
+ {
+  "en": "Dark Slime",
+  "tr": "Slime Sombrio",
+  "max": 19
+ },
+ {
+  "en": "Fire Spirit",
+  "tr": "Espírito do Fogo",
+  "max": 19
+ },
+ {
+  "en": "Flame Spirit",
+  "tr": "Espírito da Chama",
+  "max": 19
+ },
+ {
+  "en": "Lava Spirit",
+  "tr": "Espírito de Lava",
+  "max": 19
+ },
+ {
+  "en": "Lycanthrope",
+  "tr": "Licantropo",
+  "max": 19
+ },
+ {
+  "en": "Dark Lycanthrope",
+  "tr": "Licantropo Sombrio",
+  "max": 19
+ },
+ {
+  "en": "Demon Lycanthrope",
+  "tr": "Licantropo Demônio",
+  "max": 19
+ },
+ {
+  "en": "Bearman",
+  "tr": "Homem-Urso",
+  "max": 19
+ },
+ {
+  "en": "Magic Bearman",
+  "tr": "Homem-Urso Mágico",
+  "max": 19
+ },
+ {
+  "en": "Dark Bearman",
+  "tr": "Homem-Urso Sombrio",
+  "max": 19
+ },
+ {
+  "en": "Magic Worm",
+  "tr": "Verme Mágico",
+  "max": 19
+ },
+ {
+  "en": "Demon Worm",
+  "tr": "Verme Demônio",
+  "max": 19
+ },
+ {
+  "en": "Great Worm",
+  "tr": "Verme Gigante",
+  "max": 19
+ },
+ {
+  "en": "Pumpkin Soldier",
+  "tr": "Soldado Abóbora",
+  "max": 19
+ },
+ {
+  "en": "Pumpkin Ghost",
+  "tr": "Fantasma Abóbora",
+  "max": 19
+ },
+ {
+  "en": "Dark Pumpkin",
+  "tr": "Abóbora Sombria",
+  "max": 19
+ },
+ {
+  "en": "Frost Spirit",
+  "tr": "Espírito Gélido",
+  "max": 19
+ },
+ {
+  "en": "Ice Spirit ",
+  "tr": "Espírito do Gelo ",
+  "max": 19
+ },
+ {
+  "en": "Glacier Spirit",
+  "tr": "Espírito Glacial",
+  "max": 19
+ },
+ {
+  "en": "Zephyr",
+  "tr": "Zéfiro",
+  "max": 19
+ },
+ {
+  "en": "Magic Zephyr",
+  "tr": "Zéfiro Mágico",
+  "max": 19
+ },
+ {
+  "en": "Dark Zephyr",
+  "tr": "Zéfiro Sombrio",
+  "max": 19
+ },
+ {
+  "en": "Imperial Soldier",
+  "tr": "Soldado Imperial",
+  "max": 19
+ },
+ {
+  "en": "Deserter Soldier",
+  "tr": "Soldado Desertor",
+  "max": 19
+ },
+ {
+  "en": "Elite Soldier",
+  "tr": "Soldado de Elite",
+  "max": 19
+ },
+ {
+  "en": "Dungeon Guardian",
+  "tr": "Guarda da Masmorra",
+  "max": 19
+ },
+ {
+  "en": "Defcan",
+  "tr": "Defcan",
+  "max": 19
+ },
+ {
+  "en": "Salas",
+  "tr": "Salas",
+  "max": 19
+ },
+ {
+  "en": "Sileth",
+  "tr": "Sileth",
+  "max": 19
+ },
+ {
+  "en": "Berserk Tamur",
+  "tr": "Tamur Enlouquecido",
+  "max": 19
+ },
+ {
+  "en": "Kaiser",
+  "tr": "Kaiser",
+  "max": 19
+ },
+ {
+  "en": "Baramos",
+  "tr": "Baramos",
+  "max": 19
+ },
+ {
+  "en": "Diablo",
+  "tr": "Diablo",
+  "max": 19
+ },
+ {
+  "en": "Lava Guardian",
+  "tr": "Guardião de Lava",
+  "max": 19
+ }
+]

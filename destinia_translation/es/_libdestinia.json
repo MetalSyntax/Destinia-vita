@@ -1,0 +1,42 @@
+[
+ {
+  "en": "The purchase has been cancelled.",
+  "tr": "Se canceló la compra.",
+  "max": 35
+ },
+ {
+  "en": "An error has occurred.",
+  "tr": "Ha ocurrido un error.",
+  "max": 23
+ },
+ {
+  "en": "-- END --",
+  "tr": "-- FIN --",
+  "max": 11
+ },
+ {
+  "en": "%d Gold",
+  "tr": "%d Oro",
+  "max": 7
+ },
+ {
+  "en": "Revive",
+  "tr": "Revivir",
+  "max": 7
+ },
+ {
+  "en": "Earn %d Gold.",
+  "tr": "Ganas %d de oro",
+  "max": 15
+ },
+ {
+  "en": "OFF",
+  "tr": "NO",
+  "max": 3
+ },
+ {
+  "en": "ON",
+  "tr": "SÍ",
+  "max": 3
+ }
+]

@@ -15,6 +15,7 @@ extern "C" {
 void audio_init(void);
 void audio_play_sound(int sound_id);
 void audio_set_volume(int sound_type, int cur, int max);
+void audio_set_master_volume(int percent);
 void audio_stop_bgm(void);
 void audio_stop_all(void);
 void audio_shutdown(void);

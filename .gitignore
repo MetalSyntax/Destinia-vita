@@ -78,3 +78,9 @@ __pycache__/
 *.swo
 *~
 
+
+# vendored vitaGL/vitaShaRK build output
+lib/vitagl/**/*.o
+lib/vitagl/*.a
+lib/vitashark/**/*.o
+lib/vitashark/*.a

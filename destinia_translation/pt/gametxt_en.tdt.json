@@ -1,0 +1,1306 @@
+[
+ {
+  "en": "BACK",
+  "tr": "VOLTAR"
+ },
+ {
+  "en": "Title acquired:<C9>%s<C>",
+  "tr": "Titulo obtido:<C9>%s<C>"
+ },
+ {
+  "en": "Quest completed:<C0>%s<C>",
+  "tr": "Missao concluida:<C0>%s<C>"
+ },
+ {
+  "en": "<C9>A new skill acquired.<C>",
+  "tr": "<C9>Nova habilidade obtida.<C>"
+ },
+ {
+  "en": "Battle Result",
+  "tr": "Resultado"
+ },
+ {
+  "en": "You Won",
+  "tr": "Vitoria"
+ },
+ {
+  "en": "Defeated",
+  "tr": "Derrota"
+ },
+ {
+  "en": "Honor",
+  "tr": "Honra"
+ },
+ {
+  "en": "Honor Point",
+  "tr": "Pts. honra"
+ },
+ {
+  "en": "Want to accept this quest?",
+  "tr": "Aceitar esta missão?"
+ },
+ {
+  "en": "The quest accepted.",
+  "tr": "Missão aceita."
+ },
+ {
+  "en": "This quest completed.",
+  "tr": "Missão concluída."
+ },
+ {
+  "en": "EXP %d acquired",
+  "tr": "%d de EXP obtida"
+ },
+ {
+  "en": "Gold %d acquired",
+  "tr": "%d de ouro obtido"
+ },
+ {
+  "en": "Change Class",
+  "tr": "Mudar classe"
+ },
+ {
+  "en": "Select an advanced class.",
+  "tr": "Escolha uma classe avançada."
+ },
+ {
+  "en": "%s %d& increase",
+  "tr": "%s +%d&"
+ },
+ {
+  "en": "Your class has been changed.",
+  "tr": "Sua classe foi alterada."
+ },
+ {
+  "en": "The game has ended.",
+  "tr": "O jogo terminou."
+ },
+ {
+  "en": "The game will now restart\nin the Hard mode..",
+  "tr": "O jogo vai reiniciar\nno Modo Difícil.."
+ },
+ {
+  "en": "You cannot complete this quest because your Inventory is full.",
+  "tr": "Você não pode concluir esta missão porque seu inventário está cheio."
+ },
+ {
+  "en": "The game cannot be saved during a boss battle. Do you want to enter now?",
+  "tr": "Não é possível salvar durante uma batalha contra chefe. Entrar agora?"
+ },
+ {
+  "en": "The game has been saved.",
+  "tr": "Jogo salvo."
+ },
+ {
+  "en": "Once you advance to a new class, you cannot change your class again. Do you want to proceed?",
+  "tr": "Ao avançar para uma nova classe, não será possível mudá-la de novo. Continuar?"
+ },
+ {
+  "en": "Please give us your 5 star review. Your opinion will be used to help improve Destinia.",
+  "tr": "Avalie com 5 estrelas. Sua opinião vai nos ajudar a melhorar Destinia."
+ },
+ {
+  "en": "You do not have a Resurrection Scroll. Do you want to purchase a Resurrection Scroll and 800 Coins?",
+  "tr": "Você não tem um Pergaminho de Ressurreição. Quer comprar um Pergaminho de Ressurreição e 800 Moedas?"
+ },
+ {
+  "en": "The game has been successfully upgraded to the full version.",
+  "tr": "O jogo foi atualizado para a versão completa."
+ },
+ {
+  "en": "Your Inventory is full.",
+  "tr": "Seu inventário está cheio."
+ },
+ {
+  "en": "%s obtained",
+  "tr": "%s obtido"
+ },
+ {
+  "en": "This feature is not available in the trial mode. Upgrading to the full version allows you to enjoy this game to its full potential.",
+  "tr": "Este recurso não está disponível na versão de teste. Atualize para a versão completa e aproveite o jogo ao máximo."
+ },
+ {
+  "en": "STR",
+  "tr": "FOR"
+ },
+ {
+  "en": "AGI",
+  "tr": "AGI"
+ },
+ {
+  "en": "VIT",
+  "tr": "VIT"
+ },
+ {
+  "en": "INT",
+  "tr": "INT"
+ },
+ {
+  "en": "Point",
+  "tr": "Ponto"
+ },
+ {
+  "en": "HP",
+  "tr": "HP"
+ },
+ {
+  "en": "MP",
+  "tr": "MP"
+ },
+ {
+  "en": "ATK",
+  "tr": "ATQ"
+ },
+ {
+  "en": "DEF",
+  "tr": "DEF"
+ },
+ {
+  "en": "HIT",
+  "tr": "PRE"
+ },
+ {
+  "en": "EVA",
+  "tr": "EVA"
+ },
+ {
+  "en": "CRI",
+  "tr": "CRI"
+ },
+ {
+  "en": "BLD",
+  "tr": "BLD"
+ },
+ {
+  "en": "Warrior",
+  "tr": "Guerreiro"
+ },
+ {
+  "en": "Blademaster",
+  "tr": "Mestre Espada"
+ },
+ {
+  "en": "Berserker",
+  "tr": "Berserker"
+ },
+ {
+  "en": "Gunner",
+  "tr": "Atirador"
+ },
+ {
+  "en": "Sniper",
+  "tr": "Franco-atirador"
+ },
+ {
+  "en": "Weapon Master",
+  "tr": "Mestre Armas"
+ },
+ {
+  "en": "Thief",
+  "tr": "Ladrão"
+ },
+ {
+  "en": "Assassin",
+  "tr": "Assassino"
+ },
+ {
+  "en": "Rogue",
+  "tr": "Ladino"
+ },
+ {
+  "en": "Recipe:<C%d>%s<C>",
+  "tr": "Receita:<C%d>%s<C>"
+ },
+ {
+  "en": "STATUS",
+  "tr": "STATUS"
+ },
+ {
+  "en": "Please select a title.",
+  "tr": "Escolha um título."
+ },
+ {
+  "en": "??? (Locked)",
+  "tr": "??? (Bloqueado)"
+ },
+ {
+  "en": "$1.99 will be charged upon upgrading to the full version. Do you want to purchase the full version and continue playing the game?",
+  "tr": "Serão cobrados $1.99 pela versão completa. Comprar a versão completa e continuar jogando?"
+ },
+ {
+  "en": "<C%d>%s<C> acquired",
+  "tr": "<C%d>%s<C> obtido"
+ },
+ {
+  "en": "%s acquired",
+  "tr": "%s obtido"
+ },
+ {
+  "en": "Success. \n<C%d>%s<C> acquired",
+  "tr": "Sucesso. \n<C%d>%s<C> obtido"
+ },
+ {
+  "en": "item has been obtained.\n%s acquired",
+  "tr": "Item obtido.\n%s obtido"
+ },
+ {
+  "en": "Success",
+  "tr": "Sucesso"
+ },
+ {
+  "en": "Failed",
+  "tr": "Falhou"
+ },
+ {
+  "en": "Completed",
+  "tr": "Concluído"
+ },
+ {
+  "en": "%s %d acquired",
+  "tr": "%s %d obtido"
+ },
+ {
+  "en": "Greatsword",
+  "tr": "Montante"
+ },
+ {
+  "en": "Sword",
+  "tr": "Espada"
+ },
+ {
+  "en": "Gun",
+  "tr": "Arma"
+ },
+ {
+  "en": "Helm",
+  "tr": "Elmo"
+ },
+ {
+  "en": "Armor",
+  "tr": "Armadura"
+ },
+ {
+  "en": "Gloves",
+  "tr": "Luvas"
+ },
+ {
+  "en": "Shoes",
+  "tr": "Botas"
+ },
+ {
+  "en": "Ring",
+  "tr": "Anel"
+ },
+ {
+  "en": "Req. LV:%d",
+  "tr": "Req. NV:%d"
+ },
+ {
+  "en": "Unidentified ",
+  "tr": "Não identificado "
+ },
+ {
+  "en": "Quest item.",
+  "tr": "Item de missão."
+ },
+ {
+  "en": "Required LV:%d",
+  "tr": "NV necessário:%d"
+ },
+ {
+  "en": "Equipment",
+  "tr": "Equipamento"
+ },
+ {
+  "en": "This item cannot be equipped.",
+  "tr": "Este item não pode ser equipado."
+ },
+ {
+  "en": "Your level is too low.",
+  "tr": "Seu nível é muito baixo."
+ },
+ {
+  "en": "Unidentified item.",
+  "tr": "Item não identificado."
+ },
+ {
+  "en": "Move",
+  "tr": "Mover"
+ },
+ {
+  "en": "Compound",
+  "tr": "Combinar"
+ },
+ {
+  "en": "Disassemble",
+  "tr": "Desmontar"
+ },
+ {
+  "en": "Discard",
+  "tr": "Descartar"
+ },
+ {
+  "en": "Equip",
+  "tr": "Equipar"
+ },
+ {
+  "en": "Add",
+  "tr": "Adicionar"
+ },
+ {
+  "en": "Use",
+  "tr": "Usar"
+ },
+ {
+  "en": "Cancel",
+  "tr": "Cancelar"
+ },
+ {
+  "en": "Select an item to compound.",
+  "tr": "Escolha um item para combinar."
+ },
+ {
+  "en": "Select an item to fit an orb.",
+  "tr": "Escolha um item para o orbe."
+ },
+ {
+  "en": "Select an item to reinforce.",
+  "tr": "Escolha um item para reforçar."
+ },
+ {
+  "en": "Select an item to identify. ",
+  "tr": "Escolha um item a identificar. "
+ },
+ {
+  "en": "Select an item to reset.",
+  "tr": "Escolha um item para redefinir."
+ },
+ {
+  "en": "Select an item to remove orbs.",
+  "tr": "Escolha um item para tirar orbes."
+ },
+ {
+  "en": "Inventory",
+  "tr": "Inventário"
+ },
+ {
+  "en": "Assign Hotkey",
+  "tr": "Definir atalho"
+ },
+ {
+  "en": "Skill",
+  "tr": "Habilidade"
+ },
+ {
+  "en": "MP Cost: %d",
+  "tr": "Custo MP: %d"
+ },
+ {
+  "en": "Cooltime : %dsec",
+  "tr": "Recarga: %dseg"
+ },
+ {
+  "en": "Hotkey",
+  "tr": "Atalho"
+ },
+ {
+  "en": "Tech",
+  "tr": "Técnica"
+ },
+ {
+  "en": "Power",
+  "tr": "Poder"
+ },
+ {
+  "en": "Specialty",
+  "tr": "Especialidade"
+ },
+ {
+  "en": "Require: %s %d Points",
+  "tr": "Requer: %s %d Pontos"
+ },
+ {
+  "en": "Require: %s 5 Points",
+  "tr": "Requer: %s 5 Pontos"
+ },
+ {
+  "en": "Info",
+  "tr": "Info"
+ },
+ {
+  "en": "Evolve",
+  "tr": "Evoluir"
+ },
+ {
+  "en": "Normal",
+  "tr": "Normal"
+ },
+ {
+  "en": "Magic",
+  "tr": "Mágico"
+ },
+ {
+  "en": "Rare",
+  "tr": "Raro"
+ },
+ {
+  "en": "Epic",
+  "tr": "Épico"
+ },
+ {
+  "en": "Legend",
+  "tr": "Lenda"
+ },
+ {
+  "en": "Select an evolution sacrifice.",
+  "tr": "Escolha um sacrifício para evoluir."
+ },
+ {
+  "en": "Pet",
+  "tr": "Mascote"
+ },
+ {
+  "en": "Evolve:  <C%d>%s<C>",
+  "tr": "Evolução:  <C%d>%s<C>"
+ },
+ {
+  "en": "ATK:  %d",
+  "tr": "ATQ:  %d"
+ },
+ {
+  "en": "DEF:  %d",
+  "tr": "DEF:  %d"
+ },
+ {
+  "en": "HP:  %d",
+  "tr": "HP:  %d"
+ },
+ {
+  "en": "%s[LV%d]",
+  "tr": "%s[NV%d]"
+ },
+ {
+  "en": "Active Skill: %s[LV%d]",
+  "tr": "Hab. ativa: %s[NV%d]"
+ },
+ {
+  "en": "Passive Skill: %s[LV%d]",
+  "tr": "Hab. passiva: %s[NV%d]"
+ },
+ {
+  "en": "Weapon",
+  "tr": "Arma"
+ },
+ {
+  "en": "Item",
+  "tr": "Item"
+ },
+ {
+  "en": "Bag",
+  "tr": "Bolsa"
+ },
+ {
+  "en": "Making",
+  "tr": "Fabricar"
+ },
+ {
+  "en": "%s Making",
+  "tr": "Fabricar %s"
+ },
+ {
+  "en": "Use Recipes to create equipment and items.",
+  "tr": "Use receitas para criar equipamentos e itens."
+ },
+ {
+  "en": "[Materials]",
+  "tr": "[Materiais]"
+ },
+ {
+  "en": "Quest",
+  "tr": "Missão"
+ },
+ {
+  "en": "(Completed)",
+  "tr": "(Concluída)"
+ },
+ {
+  "en": "Objective:",
+  "tr": "Objetivo:"
+ },
+ {
+  "en": "Details:",
+  "tr": "Detalhes:"
+ },
+ {
+  "en": "Rewards:",
+  "tr": "Recompensas:"
+ },
+ {
+  "en": "EXP: %d",
+  "tr": "EXP: %d"
+ },
+ {
+  "en": "Gold: %d",
+  "tr": "Ouro: %d"
+ },
+ {
+  "en": "Give Up",
+  "tr": "Desistir"
+ },
+ {
+  "en": "Save",
+  "tr": "Salvar"
+ },
+ {
+  "en": "[Special Shop]",
+  "tr": "[Loja especial]"
+ },
+ {
+  "en": "Option",
+  "tr": "Opções"
+ },
+ {
+  "en": "Help",
+  "tr": "Ajuda"
+ },
+ {
+  "en": "Main Menu",
+  "tr": "Menu principal"
+ },
+ {
+  "en": "System",
+  "tr": "Sistema"
+ },
+ {
+  "en": "Special Items",
+  "tr": "Itens especiais"
+ },
+ {
+  "en": "Buy :",
+  "tr": "Comprar :"
+ },
+ {
+  "en": "$: %d.%d",
+  "tr": "$: %d.%d"
+ },
+ {
+  "en": "You need Coins to use the Special Shop.",
+  "tr": "Você precisa de Moedas para usar a Loja especial."
+ },
+ {
+  "en": "My Coins: %s",
+  "tr": "Minhas Moedas: %s"
+ },
+ {
+  "en": "Honor Shop",
+  "tr": "Loja de honra"
+ },
+ {
+  "en": "BGM",
+  "tr": "Música"
+ },
+ {
+  "en": "Effect Sound",
+  "tr": "Efeitos"
+ },
+ {
+  "en": "Speed",
+  "tr": "Velocidade"
+ },
+ {
+  "en": "Auto Target",
+  "tr": "Alvo auto"
+ },
+ {
+  "en": "Vibration",
+  "tr": "Vibração"
+ },
+ {
+  "en": "Graphic",
+  "tr": "Gráficos"
+ },
+ {
+  "en": "Transparency",
+  "tr": "Transparência"
+ },
+ {
+  "en": "Manage Data",
+  "tr": "Gerenciar dados"
+ },
+ {
+  "en": "Fast",
+  "tr": "Rápido"
+ },
+ {
+  "en": "Slow",
+  "tr": "Lento"
+ },
+ {
+  "en": "High",
+  "tr": "Alto"
+ },
+ {
+  "en": "Low",
+  "tr": "Baixo"
+ },
+ {
+  "en": "[Data Management]",
+  "tr": "[Gerenciar dados]"
+ },
+ {
+  "en": "This data management feature helps you protect your game data in case you change your phone or need to reinstall the game. Press OK to continue.",
+  "tr": "Este recurso protege seus dados de jogo se você trocar de celular ou reinstalar o jogo. Pressione OK para continuar."
+ },
+ {
+  "en": "Your current game data will be transferred to our server. Once the transfer is complete, your game resets since the data is safely saved in the server. Do you want to continue?",
+  "tr": "Seus dados de jogo serão enviados ao nosso servidor. Ao terminar, o jogo será reiniciado, pois os dados ficam salvos no servidor. Continuar?"
+ },
+ {
+  "en": "Transferring data...\nPlease do not terminate the game.",
+  "tr": "Transferindo dados...\nNão feche o jogo."
+ },
+ {
+  "en": "The data transfer has been completed. You can play the game after it restarts. Press OK to exit the game.",
+  "tr": "A transferência terminou. Você poderá jogar quando o jogo reiniciar. Pressione OK para sair."
+ },
+ {
+  "en": "CC-NM-110225-007",
+  "tr": "CC-NM-110225-007"
+ },
+ {
+  "en": "[ Info ]",
+  "tr": "[ Info ]"
+ },
+ {
+  "en": "GAMEVIL Inc.\nVer %s\nwww.gamevil.com\n\nIf you have any questions, please use the Customer Inquiry board at our official website.",
+  "tr": "GAMEVIL Inc.\nVer %s\nwww.gamevil.com\n\nEm caso de dúvidas, use o fórum de atendimento do nosso site oficial."
+ },
+ {
+  "en": "[ Help ]",
+  "tr": "[ Ajuda ]"
+ },
+ {
+  "en": "Buy Weapon",
+  "tr": "Comprar armas"
+ },
+ {
+  "en": "Buy Armor",
+  "tr": "Comprar armaduras"
+ },
+ {
+  "en": "Sell",
+  "tr": "Vender"
+ },
+ {
+  "en": "Buy Items",
+  "tr": "Comprar itens"
+ },
+ {
+  "en": "[Shop]",
+  "tr": "[Loja]"
+ },
+ {
+  "en": "Buy",
+  "tr": "Comprar"
+ },
+ {
+  "en": "Received Gift Box",
+  "tr": "Caixa de presente recebida"
+ },
+ {
+  "en": "Select a quantity(Auto save)",
+  "tr": "Escolha qtd.(Salva auto)"
+ },
+ {
+  "en": "Please select a quantity.",
+  "tr": "Escolha uma quantidade."
+ },
+ {
+  "en": "Please select a price.",
+  "tr": "Escolha um preço."
+ },
+ {
+  "en": "Enter an amount of gold.",
+  "tr": "Digite uma quantia de ouro."
+ },
+ {
+  "en": "Please enter a player ID.",
+  "tr": "Digite um ID de jogador."
+ },
+ {
+  "en": "Want to send the gift now?",
+  "tr": "Enviar o presente agora?"
+ },
+ {
+  "en": "Item : %s",
+  "tr": "Item : %s"
+ },
+ {
+  "en": "Item : %d",
+  "tr": "Item : %d"
+ },
+ {
+  "en": "Recipient : %s",
+  "tr": "Destinatário : %s"
+ },
+ {
+  "en": "Cancel registering?",
+  "tr": "Cancelar registro?"
+ },
+ {
+  "en": "Register this item?",
+  "tr": "Registrar este item?"
+ },
+ {
+  "en": "Selling Price : %d",
+  "tr": "Preço de venda : %d"
+ },
+ {
+  "en": "Items for Sale",
+  "tr": "Itens à venda"
+ },
+ {
+  "en": "Items Available to Be Added\nfor Sale",
+  "tr": "Itens que podem ser\npostos à venda"
+ },
+ {
+  "en": "Please select an item to gift.",
+  "tr": "Escolha um item para presentear."
+ },
+ {
+  "en": "Gift Gold",
+  "tr": "Presentear ouro"
+ },
+ {
+  "en": "Please select an item to sell.",
+  "tr": "Escolha um item para vender."
+ },
+ {
+  "en": "This cannot be traded.",
+  "tr": "Não pode ser negociado."
+ },
+ {
+  "en": "Notice",
+  "tr": "Aviso"
+ },
+ {
+  "en": "Battle Arena",
+  "tr": "Arena de Batalha"
+ },
+ {
+  "en": "Battle Info",
+  "tr": "Info de batalha"
+ },
+ {
+  "en": "Hall of Honor",
+  "tr": "Salão da Honra"
+ },
+ {
+  "en": "Auction Hall",
+  "tr": "Casa de leilões"
+ },
+ {
+  "en": "Mailbox",
+  "tr": "Correio"
+ },
+ {
+  "en": "Potion",
+  "tr": "Poção"
+ },
+ {
+  "en": "Gem",
+  "tr": "Gema"
+ },
+ {
+  "en": "Material",
+  "tr": "Material"
+ },
+ {
+  "en": "Recipe",
+  "tr": "Receita"
+ },
+ {
+  "en": "Others",
+  "tr": "Outros"
+ },
+ {
+  "en": "Gift Item",
+  "tr": "Presente"
+ },
+ {
+  "en": "HP Potion",
+  "tr": "Poção HP"
+ },
+ {
+  "en": "MP Potion",
+  "tr": "Poção MP"
+ },
+ {
+  "en": "HP Vial",
+  "tr": "Frasco HP"
+ },
+ {
+  "en": "MP Vial",
+  "tr": "Frasco MP"
+ },
+ {
+  "en": "Strength Orb",
+  "tr": "Orbe de Força"
+ },
+ {
+  "en": "Dexterity Orb",
+  "tr": "Orbe de Destreza"
+ },
+ {
+  "en": "Vitality Orb",
+  "tr": "Orbe de Vitalidade"
+ },
+ {
+  "en": "Intelligence Orb",
+  "tr": "Orbe de Intelecto"
+ },
+ {
+  "en": "Accuracy Orb",
+  "tr": "Orbe de Precisão"
+ },
+ {
+  "en": "Evasion Orb",
+  "tr": "Orbe de Evasão"
+ },
+ {
+  "en": "Critical Orb",
+  "tr": "Orbe Crítico"
+ },
+ {
+  "en": "Vampire Orb",
+  "tr": "Orbe Vampiro"
+ },
+ {
+  "en": "Ore",
+  "tr": "Minério"
+ },
+ {
+  "en": "Leather",
+  "tr": "Couro"
+ },
+ {
+  "en": "Fabric",
+  "tr": "Tecido"
+ },
+ {
+  "en": "Herb",
+  "tr": "Erva"
+ },
+ {
+  "en": "Powder",
+  "tr": "Pó"
+ },
+ {
+  "en": "Fountain",
+  "tr": "Fonte"
+ },
+ {
+  "en": "Essence",
+  "tr": "Essência"
+ },
+ {
+  "en": "Core",
+  "tr": "Núcleo"
+ },
+ {
+  "en": "Forging Stone",
+  "tr": "Pedra de Forja"
+ },
+ {
+  "en": "Monster Egg",
+  "tr": "Ovo de Monstro"
+ },
+ {
+  "en": "Appraisal Scroll",
+  "tr": "Pergaminho de Avaliação"
+ },
+ {
+  "en": "Multi Mode",
+  "tr": "Modo Multi"
+ },
+ {
+  "en": "Honor:",
+  "tr": "Honra:"
+ },
+ {
+  "en": "Win:",
+  "tr": "Vitórias:"
+ },
+ {
+  "en": "Lose:",
+  "tr": "Derrotas:"
+ },
+ {
+  "en": "Searching for opponents...",
+  "tr": "Procurando oponentes..."
+ },
+ {
+  "en": "The duel will begin shortly.",
+  "tr": "O duelo vai começar em breve."
+ },
+ {
+  "en": "Battle Information Center",
+  "tr": "Central de info de batalha"
+ },
+ {
+  "en": "Honor + %d",
+  "tr": "Honra + %d"
+ },
+ {
+  "en": "Honor Point + %d",
+  "tr": "Pts. honra + %d"
+ },
+ {
+  "en": "(%dW %dL)",
+  "tr": "(%dV %dD)"
+ },
+ {
+  "en": "Daily Ranking",
+  "tr": "Ranking diário"
+ },
+ {
+  "en": "Weekly Ranking",
+  "tr": "Ranking semanal"
+ },
+ {
+  "en": "Total Ranking",
+  "tr": "Ranking total"
+ },
+ {
+  "en": "Daily",
+  "tr": "Diário"
+ },
+ {
+  "en": "Weekly",
+  "tr": "Semanal"
+ },
+ {
+  "en": "Total",
+  "tr": "Total"
+ },
+ {
+  "en": "My Info",
+  "tr": "Minha info"
+ },
+ {
+  "en": "My Ranking:",
+  "tr": "Meu ranking:"
+ },
+ {
+  "en": "%d",
+  "tr": "%d"
+ },
+ {
+  "en": "Resistance Camp",
+  "tr": "Acampamento Rebelde"
+ },
+ {
+  "en": "Bergheim",
+  "tr": "Bergheim"
+ },
+ {
+  "en": "Refuge Camp",
+  "tr": "Acampamento Refúgio"
+ },
+ {
+  "en": "Fermion",
+  "tr": "Fermion"
+ },
+ {
+  "en": "Lagrant",
+  "tr": "Lagrant"
+ },
+ {
+  "en": "Your stats have been changed.\nDo you want to continue?",
+  "tr": "Seus atributos mudaram.\nDeseja continuar?"
+ },
+ {
+  "en": "This is not available in Boss Battle mode.",
+  "tr": "Indisponível em batalha contra chefe."
+ },
+ {
+  "en": "Compound items. (Auto-save)",
+  "tr": "Combinar itens. (Salva auto)"
+ },
+ {
+  "en": "Disassemble an item. (Auto-save)",
+  "tr": "Desmontar um item. (Salva auto)"
+ },
+ {
+  "en": "Identify an item. (Auto-save)",
+  "tr": "Identificar um item. (Salva auto)"
+ },
+ {
+  "en": "Equip an orb. (Auto-save)",
+  "tr": "Equipar um orbe. (Salva auto)"
+ },
+ {
+  "en": "Reset the status of an identified item.\n(Auto-save)",
+  "tr": "Redefine um item identificado.\n(Salva auto)"
+ },
+ {
+  "en": "Reset the effects of an orb.\n(Auto-save)",
+  "tr": "Redefine os efeitos de um orbe.\n(Salva auto)"
+ },
+ {
+  "en": "Attempt to reinforce an item.(Auto-save) Failing to reinforce the item can lower its grade or even destroy it.",
+  "tr": "Tentar reforçar um item.(Salva auto) Se falhar, o item pode perder grau ou até ser destruído."
+ },
+ {
+  "en": "Attempt to reinforce an item.(Auto-save) Failing to reinforce the item can lower its grade.",
+  "tr": "Tentar reforçar um item.(Salva auto) Se falhar, o item pode perder grau."
+ },
+ {
+  "en": "This bag still contains some items. Please empty it first.",
+  "tr": "Esta bolsa ainda tem itens. Esvazie-a primeiro."
+ },
+ {
+  "en": "This bag is full. Please free up some space in it first.",
+  "tr": "Esta bolsa está cheia. Libere espaço primeiro."
+ },
+ {
+  "en": "Your previous bag has more space than the new one.",
+  "tr": "Sua bolsa anterior tem mais espaço que a nova."
+ },
+ {
+  "en": "Added to Craft List.",
+  "tr": "Adicionado à lista de fabricação."
+ },
+ {
+  "en": "The recipe is already added.",
+  "tr": "A receita já foi adicionada."
+ },
+ {
+  "en": "Using the item automatically saves the game.",
+  "tr": "Usar o item salva o jogo automaticamente."
+ },
+ {
+  "en": "Your pet's bag is full.",
+  "tr": "A bolsa do seu mascote está cheia."
+ },
+ {
+  "en": "Do you want to return to %s?",
+  "tr": "Deseja voltar para %s?"
+ },
+ {
+  "en": "You cannot use this for now.",
+  "tr": "Você não pode usar isto agora."
+ },
+ {
+  "en": "Open the box and obtain an item.\n(Auto-save)",
+  "tr": "Abra a caixa e obtenha um item.\n(Salva auto)"
+ },
+ {
+  "en": "Reset all of your stats.\n(Auto-save)",
+  "tr": "Redefine todos os seus atributos.\n(Salva auto)"
+ },
+ {
+  "en": "Reset all of your specialties.\n(Auto-save)",
+  "tr": "Redefine todas as especialidades.\n(Salva auto)"
+ },
+ {
+  "en": "Your stats have been reset.",
+  "tr": "Seus atributos foram redefinidos."
+ },
+ {
+  "en": "Your specialties have been reset.",
+  "tr": "Suas especialidades foram redefinidas."
+ },
+ {
+  "en": "Your Specialty Points have been reset. Do you want to continue?",
+  "tr": "Seus Pontos de Especialidade serão redefinidos. Continuar?"
+ },
+ {
+  "en": "You do not meet the stat requirements.",
+  "tr": "Você não cumpre os requisitos de atributos."
+ },
+ {
+  "en": "Do you want to discard this pet?",
+  "tr": "Deseja liberar este mascote?"
+ },
+ {
+  "en": "This pet cannot evolve any further.",
+  "tr": "Este mascote não pode mais evoluir."
+ },
+ {
+  "en": "Do you want to abandon this quest?",
+  "tr": "Deseja abandonar esta missão?"
+ },
+ {
+  "en": "$%d.%d will be charged.  (It may take a while to process your request, so please do not terminate the game in the meantime.)",
+  "tr": "Serão cobrados $%d.%d.  (O processo pode demorar, não feche o jogo enquanto isso.)"
+ },
+ {
+  "en": "$%d.%d will be charged to purchase %d Coins.",
+  "tr": "Serão cobrados $%d.%d por %d Moedas."
+ },
+ {
+  "en": "You have purchased Coins.",
+  "tr": "Você comprou Moedas."
+ },
+ {
+  "en": "Do you want to buy? (Auto-save)",
+  "tr": "Comprar? (Salva auto)"
+ },
+ {
+  "en": "You do not have enough money.",
+  "tr": "Você não tem dinheiro suficiente."
+ },
+ {
+  "en": "Do you want to buy?",
+  "tr": "Deseja comprar?"
+ },
+ {
+  "en": "Do you want to sell?",
+  "tr": "Deseja vender?"
+ },
+ {
+  "en": "You cannot sell equipped items.",
+  "tr": "Não é possível vender itens equipados."
+ },
+ {
+  "en": "Purchased.",
+  "tr": "Comprado."
+ },
+ {
+  "en": "Sold.",
+  "tr": "Vendido."
+ },
+ {
+  "en": "The item's sale has been cancelled.",
+  "tr": "A venda do item foi cancelada."
+ },
+ {
+  "en": "The item has been added for sale.",
+  "tr": "O item foi posto à venda."
+ },
+ {
+  "en": "Do you want to add the gift to your bag?",
+  "tr": "Adicionar o presente à sua bolsa?"
+ },
+ {
+  "en": "Your bag is full.",
+  "tr": "Sua bolsa está cheia."
+ },
+ {
+  "en": "The gift has been sent.",
+  "tr": "O presente foi enviado."
+ },
+ {
+  "en": "This phone number does not exist.",
+  "tr": "Este número de telefone não existe."
+ },
+ {
+  "en": "An error has occurred.",
+  "tr": "Ocorreu um erro."
+ },
+ {
+  "en": "This feature is not available in the trial mode. Upgrading to the full version allows you to this game to its full potential.",
+  "tr": "Este recurso não está disponível na versão de teste. Atualize para a versão completa e aproveite o jogo ao máximo."
+ },
+ {
+  "en": "A network error has occurred.\nError Status = %d",
+  "tr": "Erro de rede.\nStatus do erro = %d"
+ },
+ {
+  "en": "[Manage Data]",
+  "tr": "[Gerenciar dados]"
+ },
+ {
+  "en": "Do you want to connect to the server and check your saved data?",
+  "tr": "Conectar ao servidor e verificar seus dados salvos?"
+ },
+ {
+  "en": "Checking your saved data... Please wait.",
+  "tr": "Verificando seus dados salvos... Aguarde."
+ },
+ {
+  "en": "You do not have enough space to save the game. Please make sure at least 10KB of free space is available, and then try again.",
+  "tr": "Espaço insuficiente para salvar. Deixe pelo menos 10KB livres e tente de novo."
+ },
+ {
+  "en": "No saved data is available. Press OK to start the game.",
+  "tr": "Não há dados salvos. Pressione OK para começar."
+ },
+ {
+  "en": "You have saved data. Do you want to download it? The game will start with the downloaded data.",
+  "tr": "Você tem dados salvos. Baixá-los? O jogo começará com os dados baixados."
+ },
+ {
+  "en": "Transferring data... Please do not terminate the game.",
+  "tr": "Transferindo dados... Não feche o jogo."
+ },
+ {
+  "en": "The data transfer has been complete. You can play the game after it restarts. Press OK to exit the game.",
+  "tr": "A transferência terminou. Você poderá jogar quando o jogo reiniciar. Pressione OK para sair."
+ },
+ {
+  "en": "An error has occurred while saving the data. Please try again.",
+  "tr": "Erro ao salvar os dados. Tente de novo."
+ },
+ {
+  "en": "You cannot purchase the item because your subscription has expired.",
+  "tr": "Você não pode comprar o item porque sua assinatura expirou."
+ },
+ {
+  "en": "The network is not responding.",
+  "tr": "A rede não responde."
+ },
+ {
+  "en": "The requested data does not exist.",
+  "tr": "Os dados solicitados não existem."
+ },
+ {
+  "en": "The network is busy. Please try again later.(%d)",
+  "tr": "A rede está ocupada. Tente mais tarde.(%d)"
+ },
+ {
+  "en": "Has high Attack Strength and Vitality.\nMain Weapon: Giant Sword",
+  "tr": "Alta Força de ataque e Vitalidade.\nArma principal: Montante"
+ },
+ {
+  "en": "Has high Dexterity and specializes in long-ranged attacks.\nMain Weapon: Gun",
+  "tr": "Alta Destreza, especialista em ataques à distância.\nArma principal: Arma de fogo"
+ },
+ {
+  "en": "Has fast Attack and Movement Speeds.\nMain Weapon: One-handed Sword",
+  "tr": "Ataque e movimento rápidos.\nArma principal: Espada de uma mão"
+ },
+ {
+  "en": "Select Character",
+  "tr": "Escolher personagem"
+ },
+ {
+  "en": "#:Reset",
+  "tr": "#:Apagar"
+ },
+ {
+  "en": "<Trial>",
+  "tr": "<Teste>"
+ },
+ {
+  "en": "Do you want to reset the saved data?",
+  "tr": "Deseja apagar os dados salvos?"
+ },
+ {
+  "en": "A call fee will be charged upon connecting to the network. Do you want to proceed?",
+  "tr": "Será cobrada uma tarifa ao conectar à rede. Continuar?"
+ },
+ {
+  "en": "The character data does not exist.",
+  "tr": "Os dados do personagem não existem."
+ },
+ {
+  "en": "$1.99 (Upgrade to full version)",
+  "tr": "$1.99 (Versão completa)"
+ },
+ {
+  "en": "Inventory is full. You've got 800 Coins instead of 4 Resurrection Scrolls.",
+  "tr": "Inventário cheio. Você recebeu 800 Moedas em vez de 4 Pergaminhos de Ressurreição."
+ }
+]

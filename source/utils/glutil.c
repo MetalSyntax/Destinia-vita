@@ -12,6 +12,7 @@
 #include "utils/utils.h"
 #include "utils/dialog.h"
 #include "utils/logger.h"
+#include "options.h"
 
 #include <stdio.h>
 #include <malloc.h>
@@ -37,7 +38,7 @@ void gl_preload() {
 }
 
 void gl_init() {
-    vglInitExtended(0, 960, 544, 6 * 1024 * 1024, SCE_GXM_MULTISAMPLE_4X);
+    vglInitExtended(0, 960, 544, 6 * 1024 * 1024, options_msaa_mode());
 }
 
 void gl_swap() {

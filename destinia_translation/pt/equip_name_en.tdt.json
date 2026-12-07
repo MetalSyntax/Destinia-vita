@@ -1,0 +1,994 @@
+[
+ {
+  "en": "Noob Blade",
+  "tr": "Lâmina de Novato"
+ },
+ {
+  "en": "Old Blade",
+  "tr": "Lâmina Velha"
+ },
+ {
+  "en": "Longsword",
+  "tr": "Espada Longa"
+ },
+ {
+  "en": "Saber",
+  "tr": "Sabre"
+ },
+ {
+  "en": "Zweihander",
+  "tr": "Zweihander"
+ },
+ {
+  "en": "Bastard Sword",
+  "tr": "Espada Bastarda"
+ },
+ {
+  "en": "Breaker",
+  "tr": "Quebradora"
+ },
+ {
+  "en": "Nodachi",
+  "tr": "Nodachi"
+ },
+ {
+  "en": "Jagged Sword",
+  "tr": "Espada Dentada"
+ },
+ {
+  "en": "Moon Blade",
+  "tr": "Lâmina Lunar"
+ },
+ {
+  "en": "Destroyer",
+  "tr": "Destruidora"
+ },
+ {
+  "en": "Great Sword",
+  "tr": "Grande Espada"
+ },
+ {
+  "en": "Venom Slayer",
+  "tr": "Carrasco Venenoso"
+ },
+ {
+  "en": "Yaksha Sword",
+  "tr": "Espada Yaksha"
+ },
+ {
+  "en": "Dark Edge",
+  "tr": "Fio Sombrio"
+ },
+ {
+  "en": "Dark Slayer",
+  "tr": "Carrasco Sombrio"
+ },
+ {
+  "en": "Master Sword",
+  "tr": "Espada Mestra"
+ },
+ {
+  "en": "Air Blade",
+  "tr": "Lâmina de Ar"
+ },
+ {
+  "en": "Divine Sword",
+  "tr": "Espada Divina"
+ },
+ {
+  "en": "Crusader",
+  "tr": "Cruzado"
+ },
+ {
+  "en": "Ancient Saber",
+  "tr": "Sabre Antigo"
+ },
+ {
+  "en": "Terror Blade",
+  "tr": "Lâmina do Terror"
+ },
+ {
+  "en": "Giant Butcher",
+  "tr": "Açougueiro Gigante"
+ },
+ {
+  "en": "Infernal Giant Sword",
+  "tr": "Espada Gigante Infernal"
+ },
+ {
+  "en": "Punishing Massacrer",
+  "tr": "Massacrador Punidor"
+ },
+ {
+  "en": "Death Fang",
+  "tr": "Presa Mortal"
+ },
+ {
+  "en": "Blood Cutter",
+  "tr": "Corta-Sangue"
+ },
+ {
+  "en": "Destructive Guide",
+  "tr": "Guia Destrutivo"
+ },
+ {
+  "en": "Armageddon",
+  "tr": "Armagedom"
+ },
+ {
+  "en": "Meat Tenderizer",
+  "tr": "Amaciador de Carne"
+ },
+ {
+  "en": "Dragon Slayer",
+  "tr": "Mata-Dragões"
+ },
+ {
+  "en": "Noob Sword",
+  "tr": "Espada de Novato"
+ },
+ {
+  "en": "Old Sword",
+  "tr": "Espada Velha"
+ },
+ {
+  "en": "Blade",
+  "tr": "Lâmina"
+ },
+ {
+  "en": "Iron Edge",
+  "tr": "Fio de Ferro"
+ },
+ {
+  "en": "Broadsword",
+  "tr": "Espada Larga"
+ },
+ {
+  "en": "Rapier",
+  "tr": "Rapieira"
+ },
+ {
+  "en": "Gladius",
+  "tr": "Gladius"
+ },
+ {
+  "en": "Scimitar",
+  "tr": "Cimitarra"
+ },
+ {
+  "en": "Katana",
+  "tr": "Katana"
+ },
+ {
+  "en": "Battle Sword",
+  "tr": "Espada de Batalha"
+ },
+ {
+  "en": "Berserk Sword",
+  "tr": "Espada Berserker"
+ },
+ {
+  "en": "Steel Blade",
+  "tr": "Lâmina de Aço"
+ },
+ {
+  "en": "Knight Sword",
+  "tr": "Espada de Cavaleiro"
+ },
+ {
+  "en": "Glacier sword",
+  "tr": "Espada Glacial"
+ },
+ {
+  "en": "Volcano sword",
+  "tr": "Espada Vulcânica"
+ },
+ {
+  "en": "Phantom Edge",
+  "tr": "Fio Fantasma"
+ },
+ {
+  "en": "Storm sword",
+  "tr": "Espada Tempestade"
+ },
+ {
+  "en": "Tornado sword",
+  "tr": "Espada Tornado"
+ },
+ {
+  "en": "Dark Sword",
+  "tr": "Espada Sombria"
+ },
+ {
+  "en": "Flame Sword",
+  "tr": "Espada Flamejante"
+ },
+ {
+  "en": "Ancient Sword",
+  "tr": "Espada Antiga"
+ },
+ {
+  "en": "Frost Fang",
+  "tr": "Presa Gélida"
+ },
+ {
+  "en": "Blood Rush",
+  "tr": "Fúria de Sangue"
+ },
+ {
+  "en": "Skull Penetrator",
+  "tr": "Fura-Crânios"
+ },
+ {
+  "en": "Soul Destroyer",
+  "tr": "Destruidor de Almas"
+ },
+ {
+  "en": "Mad Crusader",
+  "tr": "Cruzado Louco"
+ },
+ {
+  "en": "Deathly Guide",
+  "tr": "Guia Mortal"
+ },
+ {
+  "en": "Raging Blood",
+  "tr": "Sangue Furioso"
+ },
+ {
+  "en": "Excalibur",
+  "tr": "Excalibur"
+ },
+ {
+  "en": "Stormbringer",
+  "tr": "Stormbringer"
+ },
+ {
+  "en": "Raging Storm",
+  "tr": "Tempestade Furiosa"
+ },
+ {
+  "en": "Noob Gun",
+  "tr": "Arma de Novato"
+ },
+ {
+  "en": "Old Gun",
+  "tr": "Arma Velha"
+ },
+ {
+  "en": "Hand Gun",
+  "tr": "Pistola"
+ },
+ {
+  "en": "Small Cannon",
+  "tr": "Canhão Pequeno"
+ },
+ {
+  "en": "Revolver",
+  "tr": "Revólver"
+ },
+ {
+  "en": "Bowgun",
+  "tr": "Besta"
+ },
+ {
+  "en": "Musket",
+  "tr": "Mosquete"
+ },
+ {
+  "en": "Hand Cannon",
+  "tr": "Canhão de Mão"
+ },
+ {
+  "en": "Sun Rider",
+  "tr": "Cavaleiro Solar"
+ },
+ {
+  "en": "Dead Eye",
+  "tr": "Olho Certeiro"
+ },
+ {
+  "en": "Tazzler Gun",
+  "tr": "Arma Tazzler"
+ },
+ {
+  "en": "Blaster",
+  "tr": "Blaster"
+ },
+ {
+  "en": "Wyatt Gun",
+  "tr": "Arma Wyatt"
+ },
+ {
+  "en": "Drill Shooter",
+  "tr": "Atirador Broca"
+ },
+ {
+  "en": "Tilt Machine",
+  "tr": "Máquina Tilt"
+ },
+ {
+  "en": "Dildred",
+  "tr": "Dildred"
+ },
+ {
+  "en": "Mega Blaster",
+  "tr": "Mega Blaster"
+ },
+ {
+  "en": "Shield Gun",
+  "tr": "Arma Escudo"
+ },
+ {
+  "en": "Heaven Cannon",
+  "tr": "Canhão Celestial"
+ },
+ {
+  "en": "Giga Shooter",
+  "tr": "Giga Atirador"
+ },
+ {
+  "en": "Ancient Gun",
+  "tr": "Arma Antiga"
+ },
+ {
+  "en": "Accurate Shooter",
+  "tr": "Atirador Preciso"
+ },
+ {
+  "en": "Twister Rifle",
+  "tr": "Rifle Tornado"
+ },
+ {
+  "en": "Lethal Blow",
+  "tr": "Golpe Letal"
+ },
+ {
+  "en": "Demolisher Musket",
+  "tr": "Mosquete Demolidor"
+ },
+ {
+  "en": "Anti-frost Rifle",
+  "tr": "Rifle Antigelo"
+ },
+ {
+  "en": "Fiend Crusher",
+  "tr": "Esmaga-Demônios"
+ },
+ {
+  "en": "Hell Grinder",
+  "tr": "Triturador Infernal"
+ },
+ {
+  "en": "Storm Destroyer",
+  "tr": "Destruidor Tempestade"
+ },
+ {
+  "en": "Infinite Crusher",
+  "tr": "Esmagador Infinito"
+ },
+ {
+  "en": "Desperado",
+  "tr": "Desperado"
+ },
+ {
+  "en": "Noob Hat",
+  "tr": "Gorro de Novato"
+ },
+ {
+  "en": "Old Hood",
+  "tr": "Capuz Velho"
+ },
+ {
+  "en": "Helmet",
+  "tr": "Capacete"
+ },
+ {
+  "en": "Iron Helmet",
+  "tr": "Capacete de Ferro"
+ },
+ {
+  "en": "Scale Hood",
+  "tr": "Capuz de Escamas"
+ },
+ {
+  "en": "Suede Hood",
+  "tr": "Capuz de Camurça"
+ },
+ {
+  "en": "Chain Helm",
+  "tr": "Elmo de Malha"
+ },
+ {
+  "en": "Refined Hood",
+  "tr": "Capuz Refinado"
+ },
+ {
+  "en": "Bone Helm",
+  "tr": "Elmo de Osso"
+ },
+ {
+  "en": "Silver Helm",
+  "tr": "Elmo de Prata"
+ },
+ {
+  "en": "Hunting Helm",
+  "tr": "Elmo de Caça"
+ },
+ {
+  "en": "Gold Helm",
+  "tr": "Elmo de Ouro"
+ },
+ {
+  "en": "Fighter Helm",
+  "tr": "Elmo de Lutador"
+ },
+ {
+  "en": "Great Helm",
+  "tr": "Grande Elmo"
+ },
+ {
+  "en": "Rune Hood",
+  "tr": "Capuz Rúnico"
+ },
+ {
+  "en": "Battle Helm",
+  "tr": "Elmo de Batalha"
+ },
+ {
+  "en": "War Helm",
+  "tr": "Elmo de Guerra"
+ },
+ {
+  "en": "Savage Helm",
+  "tr": "Elmo Selvagem"
+ },
+ {
+  "en": "Divine Helm",
+  "tr": "Elmo Divino"
+ },
+ {
+  "en": "Holy Helm",
+  "tr": "Elmo Sagrado"
+ },
+ {
+  "en": "Ancient Helm",
+  "tr": "Elmo Antigo"
+ },
+ {
+  "en": "Active Volcano Helm",
+  "tr": "Elmo Vulcão Ativo"
+ },
+ {
+  "en": "Dragon Scale Helm",
+  "tr": "Elmo Escama de Dragão"
+ },
+ {
+  "en": "Bloodlust Helm",
+  "tr": "Elmo Sanguinário"
+ },
+ {
+  "en": "Goddess Hood",
+  "tr": "Capuz da Deusa"
+ },
+ {
+  "en": "Zeus Helm",
+  "tr": "Elmo de Zeus"
+ },
+ {
+  "en": "Death Helm",
+  "tr": "Elmo da Morte"
+ },
+ {
+  "en": "Hell Destroyer Helm",
+  "tr": "Elmo Destruidor Infernal"
+ },
+ {
+  "en": "Vanquisher Helm",
+  "tr": "Elmo Vencedor"
+ },
+ {
+  "en": "Eternal Helm",
+  "tr": "Elmo Eterno"
+ },
+ {
+  "en": "Flawless Helm",
+  "tr": "Elmo Impecável"
+ },
+ {
+  "en": "Noob Armor",
+  "tr": "Armadura de Novato"
+ },
+ {
+  "en": "Crude Armor",
+  "tr": "Armadura Tosca"
+ },
+ {
+  "en": "Simple Armor",
+  "tr": "Armadura Simples"
+ },
+ {
+  "en": "Iron Armor",
+  "tr": "Armadura de Ferro"
+ },
+ {
+  "en": "Scale Armor",
+  "tr": "Armadura de Escamas"
+ },
+ {
+  "en": "Suede Armor",
+  "tr": "Armadura de Camurça"
+ },
+ {
+  "en": "Chain Armor",
+  "tr": "Armadura de Malha"
+ },
+ {
+  "en": "Refined Armor",
+  "tr": "Armadura Refinada"
+ },
+ {
+  "en": "Bone Armor",
+  "tr": "Armadura de Osso"
+ },
+ {
+  "en": "Silvery Armor",
+  "tr": "Armadura Prateada"
+ },
+ {
+  "en": "Hunting Armor",
+  "tr": "Armadura de Caça"
+ },
+ {
+  "en": "Golden Armor",
+  "tr": "Armadura Dourada"
+ },
+ {
+  "en": "Fighter Armor",
+  "tr": "Armadura de Lutador"
+ },
+ {
+  "en": "Great Armor",
+  "tr": "Grande Armadura"
+ },
+ {
+  "en": "Rune Armor",
+  "tr": "Armadura Rúnica"
+ },
+ {
+  "en": "Battle Armor",
+  "tr": "Armadura de Batalha"
+ },
+ {
+  "en": "War Armor",
+  "tr": "Armadura de Guerra"
+ },
+ {
+  "en": "Savage Armor",
+  "tr": "Armadura Selvagem"
+ },
+ {
+  "en": "Divine Armor",
+  "tr": "Armadura Divina"
+ },
+ {
+  "en": "Holy Armor",
+  "tr": "Armadura Sagrada"
+ },
+ {
+  "en": "Ancient Armor",
+  "tr": "Armadura Antiga"
+ },
+ {
+  "en": "Active Volcano Armor",
+  "tr": "Armadura Vulcão Ativo"
+ },
+ {
+  "en": "Dragon Scale Armor",
+  "tr": "Armadura Escama de Dragão"
+ },
+ {
+  "en": "Bloodlust Armor",
+  "tr": "Armadura Sanguinária"
+ },
+ {
+  "en": "Goddess Armor",
+  "tr": "Armadura da Deusa"
+ },
+ {
+  "en": "Zeus Armor",
+  "tr": "Armadura de Zeus"
+ },
+ {
+  "en": "Death Armor",
+  "tr": "Armadura da Morte"
+ },
+ {
+  "en": "Hell Destroyer Armor",
+  "tr": "Armadura Destruidora Infernal"
+ },
+ {
+  "en": "Vanquisher Armor",
+  "tr": "Armadura Vencedora"
+ },
+ {
+  "en": "Eternal Armor",
+  "tr": "Armadura Eterna"
+ },
+ {
+  "en": "Flawless Armor ",
+  "tr": "Armadura Impecável "
+ },
+ {
+  "en": "Noob Gloves",
+  "tr": "Luvas de Novato"
+ },
+ {
+  "en": "Old Gloves",
+  "tr": "Luvas Velhas"
+ },
+ {
+  "en": "Simple Gloves",
+  "tr": "Luvas Simples"
+ },
+ {
+  "en": "Iron Gloves",
+  "tr": "Luvas de Ferro"
+ },
+ {
+  "en": "Scale Gloves",
+  "tr": "Luvas de Escamas"
+ },
+ {
+  "en": "Suede Gloves",
+  "tr": "Luvas de Camurça"
+ },
+ {
+  "en": "Chain Gloves",
+  "tr": "Luvas de Malha"
+ },
+ {
+  "en": "Royal Gloves",
+  "tr": "Luvas Reais"
+ },
+ {
+  "en": "Bone Gloves",
+  "tr": "Luvas de Osso"
+ },
+ {
+  "en": "Silver Gloves",
+  "tr": "Luvas de Prata"
+ },
+ {
+  "en": "Hunter Gloves",
+  "tr": "Luvas de Caçador"
+ },
+ {
+  "en": "Gold Gloves",
+  "tr": "Luvas de Ouro"
+ },
+ {
+  "en": "Fight Gloves",
+  "tr": "Luvas de Combate"
+ },
+ {
+  "en": "Great Gloves",
+  "tr": "Grandes Luvas"
+ },
+ {
+  "en": "Rune Gloves",
+  "tr": "Luvas Rúnicas"
+ },
+ {
+  "en": "Battle Gloves",
+  "tr": "Luvas de Batalha"
+ },
+ {
+  "en": "War Gloves",
+  "tr": "Luvas de Guerra"
+ },
+ {
+  "en": "Savage Gloves",
+  "tr": "Luvas Selvagens"
+ },
+ {
+  "en": "Divine Gloves",
+  "tr": "Luvas Divinas"
+ },
+ {
+  "en": "Holy Gloves",
+  "tr": "Luvas Sagradas"
+ },
+ {
+  "en": "Ancient Hands",
+  "tr": "Mãos Antigas"
+ },
+ {
+  "en": "Active Volcano Gloves",
+  "tr": "Luvas Vulcão Ativo"
+ },
+ {
+  "en": "Dragon Scale Gloves",
+  "tr": "Luvas Escama de Dragão"
+ },
+ {
+  "en": "Bloodlust Gloves",
+  "tr": "Luvas Sanguinárias"
+ },
+ {
+  "en": "Goddess Gloves",
+  "tr": "Luvas da Deusa"
+ },
+ {
+  "en": "Zeus Gloves",
+  "tr": "Luvas de Zeus"
+ },
+ {
+  "en": "Death Gloves",
+  "tr": "Luvas da Morte"
+ },
+ {
+  "en": "Hell Destroyer Gloves",
+  "tr": "Luvas Destruidoras Infernais"
+ },
+ {
+  "en": "Vanquisher Gloves",
+  "tr": "Luvas Vencedoras"
+ },
+ {
+  "en": "Eternal Gloves",
+  "tr": "Luvas Eternas"
+ },
+ {
+  "en": "Flawless Gloves",
+  "tr": "Luvas Impecáveis"
+ },
+ {
+  "en": "Noob Shoes",
+  "tr": "Botas de Novato"
+ },
+ {
+  "en": "Old Shoes",
+  "tr": "Botas Velhas"
+ },
+ {
+  "en": "Simple Shoes",
+  "tr": "Botas Simples"
+ },
+ {
+  "en": "Iron Shoes",
+  "tr": "Botas de Ferro"
+ },
+ {
+  "en": "Scale Shoes",
+  "tr": "Botas de Escamas"
+ },
+ {
+  "en": "Suede Shoes",
+  "tr": "Botas de Camurça"
+ },
+ {
+  "en": "Chain Shoes",
+  "tr": "Botas de Malha"
+ },
+ {
+  "en": "Refined Shoes",
+  "tr": "Botas Refinadas"
+ },
+ {
+  "en": "Bone Shoes",
+  "tr": "Botas de Osso"
+ },
+ {
+  "en": "Silvery Shoes",
+  "tr": "Botas Prateadas"
+ },
+ {
+  "en": "Hunting Shoes",
+  "tr": "Botas de Caça"
+ },
+ {
+  "en": "Golden Shoes",
+  "tr": "Botas Douradas"
+ },
+ {
+  "en": "Fighter Shoes",
+  "tr": "Botas de Lutador"
+ },
+ {
+  "en": "Great Shoes",
+  "tr": "Grandes Botas"
+ },
+ {
+  "en": "Rune Shoes",
+  "tr": "Botas Rúnicas"
+ },
+ {
+  "en": "Battle Shoes",
+  "tr": "Botas de Batalha"
+ },
+ {
+  "en": "War Shoes",
+  "tr": "Botas de Guerra"
+ },
+ {
+  "en": "Savage Shoes",
+  "tr": "Botas Selvagens"
+ },
+ {
+  "en": "Divine Shoes",
+  "tr": "Botas Divinas"
+ },
+ {
+  "en": "Holy Shoes",
+  "tr": "Botas Sagradas"
+ },
+ {
+  "en": "Ancient Shoes",
+  "tr": "Botas Antigas"
+ },
+ {
+  "en": "Active Volcano Shoes",
+  "tr": "Botas Vulcão Ativo"
+ },
+ {
+  "en": "Dragon Scale Shoes",
+  "tr": "Botas Escama de Dragão"
+ },
+ {
+  "en": "Bloodlust Shoes",
+  "tr": "Botas Sanguinárias"
+ },
+ {
+  "en": "Goddess Shoes",
+  "tr": "Botas da Deusa"
+ },
+ {
+  "en": "Zeus Shoes",
+  "tr": "Botas de Zeus"
+ },
+ {
+  "en": "Death Shoes",
+  "tr": "Botas da Morte"
+ },
+ {
+  "en": "Hell Destroyer Shoes",
+  "tr": "Botas Destruidoras Infernais"
+ },
+ {
+  "en": "Vanquisher Shoes",
+  "tr": "Botas Vencedoras"
+ },
+ {
+  "en": "Eternal Shoes",
+  "tr": "Botas Eternas"
+ },
+ {
+  "en": "Flawless Shoes",
+  "tr": "Botas Impecáveis"
+ },
+ {
+  "en": "Worn Ring",
+  "tr": "Anel Gasto"
+ },
+ {
+  "en": "Old Ring",
+  "tr": "Anel Velho"
+ },
+ {
+  "en": "Simple Ring",
+  "tr": "Anel Simples"
+ },
+ {
+  "en": "Copper Ring",
+  "tr": "Anel de Cobre"
+ },
+ {
+  "en": "Bronze Ring",
+  "tr": "Anel de Bronze"
+ },
+ {
+  "en": "Spell Ring",
+  "tr": "Anel de Feitiço"
+ },
+ {
+  "en": "Ice Ring",
+  "tr": "Anel de Gelo"
+ },
+ {
+  "en": "Glass Ring",
+  "tr": "Anel de Vidro"
+ },
+ {
+  "en": "Jade Ring",
+  "tr": "Anel de Jade"
+ },
+ {
+  "en": "Silver Ring",
+  "tr": "Anel de Prata"
+ },
+ {
+  "en": "Crystal Ring",
+  "tr": "Anel de Cristal"
+ },
+ {
+  "en": "Gold Ring",
+  "tr": "Anel de Ouro"
+ },
+ {
+  "en": "Cubic Ring",
+  "tr": "Anel Cúbico"
+ },
+ {
+  "en": "Sapphire Ring",
+  "tr": "Anel de Safira"
+ },
+ {
+  "en": "Rune Ring",
+  "tr": "Anel Rúnico"
+ },
+ {
+  "en": "Topaz Ring",
+  "tr": "Anel de Topázio"
+ },
+ {
+  "en": "Magic Ring",
+  "tr": "Anel Mágico"
+ },
+ {
+  "en": "Ruby Ring",
+  "tr": "Anel de Rubi"
+ },
+ {
+  "en": "Divine Ring",
+  "tr": "Anel Divino"
+ },
+ {
+  "en": "Diamond Ring",
+  "tr": "Anel de Diamante"
+ },
+ {
+  "en": "Ancient Ring",
+  "tr": "Anel Antigo"
+ },
+ {
+  "en": "Active Volcano Ring",
+  "tr": "Anel Vulcão Ativo"
+ },
+ {
+  "en": "Ring of Truth",
+  "tr": "Anel da Verdade"
+ },
+ {
+  "en": "Ring of Pledge",
+  "tr": "Anel do Juramento"
+ },
+ {
+  "en": "Goddess Ring",
+  "tr": "Anel da Deusa"
+ },
+ {
+  "en": "Monarch Ring",
+  "tr": "Anel do Monarca"
+ },
+ {
+  "en": "Death Loop",
+  "tr": "Aro da Morte"
+ },
+ {
+  "en": "Hellish Loop",
+  "tr": "Aro Infernal"
+ },
+ {
+  "en": "Spiritual Ring",
+  "tr": "Anel Espiritual"
+ },
+ {
+  "en": "Legend Ring",
+  "tr": "Anel Lendário"
+ },
+ {
+  "en": "Flawless Ring",
+  "tr": "Anel Impecável"
+ }
+]

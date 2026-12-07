@@ -1,0 +1,292 @@
+[
+ {
+  "en": "No Title",
+  "tr": "Sin título",
+  "max": 39
+ },
+ {
+  "en": "Novice",
+  "tr": "Novato",
+  "max": 39
+ },
+ {
+  "en": "Aspiring Warrior",
+  "tr": "Aspirante a Guerrero",
+  "max": 39
+ },
+ {
+  "en": "Hero",
+  "tr": "Héroe",
+  "max": 39
+ },
+ {
+  "en": "Reputed Warrior",
+  "tr": "Guerrero Reputado",
+  "max": 39
+ },
+ {
+  "en": "Hercules",
+  "tr": "Hércules",
+  "max": 39
+ },
+ {
+  "en": "Super Hero",
+  "tr": "Superhéroe",
+  "max": 39
+ },
+ {
+  "en": "Legendary Warrior",
+  "tr": "Guerrero Legendario",
+  "max": 39
+ },
+ {
+  "en": "Errand Runner",
+  "tr": "Mandadero",
+  "max": 39
+ },
+ {
+  "en": "Amateur Specialist",
+  "tr": "Especialista Aficionado",
+  "max": 39
+ },
+ {
+  "en": "expert Specialist",
+  "tr": "Especialista Experto",
+  "max": 39
+ },
+ {
+  "en": "Veteran Specialist",
+  "tr": "Especialista Veterano",
+  "max": 39
+ },
+ {
+  "en": "Master Specialist",
+  "tr": "Especialista Maestro",
+  "max": 39
+ },
+ {
+  "en": "Supreme Specialist",
+  "tr": "Especialista Supremo",
+  "max": 39
+ },
+ {
+  "en": "God of Quests",
+  "tr": "Dios de las Misiones",
+  "max": 39
+ },
+ {
+  "en": "Amateur Hunter",
+  "tr": "Cazador Aficionado",
+  "max": 39
+ },
+ {
+  "en": "Veteran Hunter",
+  "tr": "Cazador Veterano",
+  "max": 39
+ },
+ {
+  "en": "Slayer",
+  "tr": "Exterminador",
+  "max": 39
+ },
+ {
+  "en": "Butcher",
+  "tr": "Carnicero",
+  "max": 39
+ },
+ {
+  "en": "Expert Killer",
+  "tr": "Asesino Experto",
+  "max": 39
+ },
+ {
+  "en": "Ultimate Slayer",
+  "tr": "Exterminador Supremo",
+  "max": 39
+ },
+ {
+  "en": "Grim Reaper",
+  "tr": "La Parca",
+  "max": 39
+ },
+ {
+  "en": "Beggar",
+  "tr": "Mendigo",
+  "max": 39
+ },
+ {
+  "en": "Commoner",
+  "tr": "Plebeyo",
+  "max": 39
+ },
+ {
+  "en": "Middle Class",
+  "tr": "Clase Media",
+  "max": 39
+ },
+ {
+  "en": "Rich",
+  "tr": "Rico",
+  "max": 39
+ },
+ {
+  "en": "Millionaire",
+  "tr": "Millonario",
+  "max": 39
+ },
+ {
+  "en": "Billionaire",
+  "tr": "Multimillonario",
+  "max": 39
+ },
+ {
+  "en": "God of Money",
+  "tr": "Dios del Dinero",
+  "max": 39
+ },
+ {
+  "en": "Newbie Blacksmith",
+  "tr": "Herrero Novato",
+  "max": 39
+ },
+ {
+  "en": "Blacksmth",
+  "tr": "Herrero",
+  "max": 39
+ },
+ {
+  "en": "Expert Blacksmith",
+  "tr": "Herrero Experto",
+  "max": 39
+ },
+ {
+  "en": "Veteran Smith",
+  "tr": "Herrero Veterano",
+  "max": 39
+ },
+ {
+  "en": "Master Smith",
+  "tr": "Maestro Herrero",
+  "max": 39
+ },
+ {
+  "en": "Legendary Smith",
+  "tr": "Herrero Legendario",
+  "max": 39
+ },
+ {
+  "en": "God of Smithing",
+  "tr": "Dios de la Forja",
+  "max": 39
+ },
+ {
+  "en": "Newbie Alchemist",
+  "tr": "Alquimista Novato",
+  "max": 39
+ },
+ {
+  "en": "Alchemist",
+  "tr": "Alquimista",
+  "max": 39
+ },
+ {
+  "en": "Expert Alchemist",
+  "tr": "Alquimista Experto",
+  "max": 39
+ },
+ {
+  "en": "Veteran Alchemist",
+  "tr": "Alquimista Veterano",
+  "max": 39
+ },
+ {
+  "en": "Master Alchemist",
+  "tr": "Maestro Alquimista",
+  "max": 39
+ },
+ {
+  "en": "Legendary Alchemist",
+  "tr": "Alquimista Legendario",
+  "max": 39
+ },
+ {
+  "en": "God of Alchemy",
+  "tr": "Dios de la Alquimia",
+  "max": 39
+ },
+ {
+  "en": "Persistent Fighter",
+  "tr": "Luchador Persistente",
+  "max": 39
+ },
+ {
+  "en": "Determined Fighter",
+  "tr": "Luchador Decidido",
+  "max": 39
+ },
+ {
+  "en": "Unbreakable Fighter",
+  "tr": "Luchador Inquebrantable",
+  "max": 39
+ },
+ {
+  "en": "Vengeful Fighter",
+  "tr": "Luchador Vengativo",
+  "max": 39
+ },
+ {
+  "en": "Diehard Fighter",
+  "tr": "Luchador Duro de Matar",
+  "max": 39
+ },
+ {
+  "en": "Phoenix",
+  "tr": "Fénix",
+  "max": 39
+ },
+ {
+  "en": "God of Immortality",
+  "tr": "Dios de la Inmortalidad",
+  "max": 39
+ },
+ {
+  "en": "..",
+  "tr": "..",
+  "max": 39
+ },
+ {
+  "en": "Achieve Level %d",
+  "tr": "Alcanza el nivel %d",
+  "max": 39
+ },
+ {
+  "en": "Complete %d sub-quests.",
+  "tr": "Completa %d misiones secundarias.",
+  "max": 39
+ },
+ {
+  "en": "Kill at least %d monsters.",
+  "tr": "Mata al menos %d monstruos.",
+  "max": 39
+ },
+ {
+  "en": "Obtain at least %d gold from hunting.",
+  "tr": "Obtén al menos %d de oro cazando.",
+  "max": 39
+ },
+ {
+  "en": "Craft at least %d times.",
+  "tr": "Fabrica al menos %d veces.",
+  "max": 39
+ },
+ {
+  "en": "Reinforce at least %d times.",
+  "tr": "Refuerza al menos %d veces.",
+  "max": 39
+ },
+ {
+  "en": "Resurrect at least %d times.",
+  "tr": "Resucita al menos %d veces.",
+  "max": 39
+ }
+]

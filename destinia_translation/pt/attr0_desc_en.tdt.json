@@ -1,0 +1,182 @@
+[
+ {
+  "en": "Dash Attack",
+  "tr": "Investida"
+ },
+ {
+  "en": "Reduce the MP consumption of Dash Attack by %d.",
+  "tr": "Reduz em %d o consumo de MP de Investida."
+ },
+ {
+  "en": "Bodybuilding",
+  "tr": "Musculação"
+ },
+ {
+  "en": "+2& HP",
+  "tr": "+2& HP"
+ },
+ {
+  "en": "Slash",
+  "tr": "Corte"
+ },
+ {
+  "en": "Reduce the downtime of Slash by %d second.",
+  "tr": "Reduz em %d seg. a recarga de Corte."
+ },
+ {
+  "en": "Regeneration",
+  "tr": "Regeneração"
+ },
+ {
+  "en": "Increase the duration of Regenerative Aura by %d seconds.",
+  "tr": "Aumenta em %d seg. a duração de Aura Regenerativa."
+ },
+ {
+  "en": "Combative Aura",
+  "tr": "Aura Combativa"
+ },
+ {
+  "en": "Increase the duration of Combative Aura by %d seconds.",
+  "tr": "Aumenta em %d seg. a duração de Aura Combativa."
+ },
+ {
+  "en": "Fearful Shout",
+  "tr": "Grito Aterrador"
+ },
+ {
+  "en": "Reduce the downtime of Fearful Shout by %d seconds.",
+  "tr": "Reduz em %d seg. a recarga de Grito Aterrador."
+ },
+ {
+  "en": "Destructive Shout",
+  "tr": "Grito Destruidor"
+ },
+ {
+  "en": "Reduce the downtime of Destructive Shout by %d seconds.",
+  "tr": "Reduz em %d seg. a recarga de Grito Destruidor."
+ },
+ {
+  "en": "Immunity Aura",
+  "tr": "Aura de Imunidade"
+ },
+ {
+  "en": "Increase the duration of Immunity Aura by %d seconds.",
+  "tr": "Aumenta em %d seg. a duração de Aura de Imunidade."
+ },
+ {
+  "en": "Summon Meteor",
+  "tr": "Invocar Meteoro"
+ },
+ {
+  "en": "Reduce the downtime of Summon Meteor by %d seconds.",
+  "tr": "Reduz em %d seg. a recarga de Invocar Meteoro."
+ },
+ {
+  "en": "Colossal Blow",
+  "tr": "Golpe Colossal"
+ },
+ {
+  "en": "Reduce the downtime of Twister by %d seconds.",
+  "tr": "Reduz em %d seg. a recarga de Redemoinho."
+ },
+ {
+  "en": "Raging Blade",
+  "tr": "Lâmina Furiosa"
+ },
+ {
+  "en": "+%d& Attack Strength",
+  "tr": "+%d& Ataque"
+ },
+ {
+  "en": "Reduce the MP consumption of Summon Meteor by %d.",
+  "tr": "Reduz em %d o consumo de MP de Invocar Meteoro."
+ },
+ {
+  "en": "Destructive Blade",
+  "tr": "Lâmina Destruidora"
+ },
+ {
+  "en": "+%d& Critical Attack Chance",
+  "tr": "+%d& Chance de crítico"
+ },
+ {
+  "en": "Increase the Critical Attack Chance of Dash Attack by %d&.",
+  "tr": "Aumenta em %d& a chance de crítico de Investida."
+ },
+ {
+  "en": "Iron Skin",
+  "tr": "Pele de Ferro"
+ },
+ {
+  "en": "+%d& Defense",
+  "tr": "+%d& Defesa"
+ },
+ {
+  "en": "Crushing Strike",
+  "tr": "Golpe Esmagador"
+ },
+ {
+  "en": "+%d& Crushing Strike damage",
+  "tr": "+%d& dano de Golpe Esmagador"
+ },
+ {
+  "en": "+%d& Slash damage",
+  "tr": "+%d& dano de Corte"
+ },
+ {
+  "en": "Fire Sword",
+  "tr": "Espada de Fogo"
+ },
+ {
+  "en": "Increase the Critical Attack Chance of Fire Sword by %d&.",
+  "tr": "Aumenta em %d& a chance de crítico de Espada de Fogo."
+ },
+ {
+  "en": "Grinding Strike",
+  "tr": "Golpe Triturador"
+ },
+ {
+  "en": "+%d& Grinding Strike damage",
+  "tr": "+%d& dano de Golpe Triturador"
+ },
+ {
+  "en": "Twister",
+  "tr": "Redemoinho"
+ },
+ {
+  "en": "Reduce the MP consumption of Twister by %d.",
+  "tr": "Reduz em %d o consumo de MP de Redemoinho."
+ },
+ {
+  "en": "Increase the Critical Attack Chance of Slash by %d&.",
+  "tr": "Aumenta em %d& a chance de crítico de Corte."
+ },
+ {
+  "en": "+%d& Colossal Blow damage",
+  "tr": "+%d& dano de Golpe Colossal"
+ },
+ {
+  "en": "+%d& Summon Meteor damage",
+  "tr": "+%d& dano de Invocar Meteoro"
+ },
+ {
+  "en": "Ruthlessness",
+  "tr": "Crueldade"
+ },
+ {
+  "en": "+%d& Critical damage",
+  "tr": "+%d& dano crítico"
+ },
+ {
+  "en": "Slaying Blade",
+  "tr": "Lâmina Assassina"
+ },
+ {
+  "en": "Regain HP from %d& of your Colossal Blow damage.",
+  "tr": "Recupera HP com %d& do dano de Golpe Colossal."
+ },
+ {
+  "en": "Earth Blade",
+  "tr": "Lâmina da Terra"
+ }
+]

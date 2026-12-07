@@ -1,0 +1,182 @@
+[
+ {
+  "en": "Asura Slash",
+  "tr": "Tajo Asura"
+ },
+ {
+  "en": "Reduce the downtime of Asura Slash by %d seconds.",
+  "tr": "Reduce en %d seg. la recarga de Tajo Asura."
+ },
+ {
+  "en": "Deadly Wound",
+  "tr": "Herida Mortal"
+ },
+ {
+  "en": "+%d& Critical Attack Chance",
+  "tr": "+%d& Prob. de crítico"
+ },
+ {
+  "en": "Rupturing Blow",
+  "tr": "Golpe Desgarrador"
+ },
+ {
+  "en": "Reduce the downtime of Rupturing Blow by %d seconds.",
+  "tr": "Reduce en %d seg. la recarga de Golpe Desgarrador."
+ },
+ {
+  "en": "Slaying Aura",
+  "tr": "Aura Letal"
+ },
+ {
+  "en": "Increase the duration of Slaying Aura by %d seconds.",
+  "tr": "Aumenta en %d seg. la duración de Aura Letal."
+ },
+ {
+  "en": "Evasive Aura",
+  "tr": "Aura Evasiva"
+ },
+ {
+  "en": "Increase the duration of Evasive Aura by %d seconds.",
+  "tr": "Aumenta en %d seg. la duración de Aura Evasiva."
+ },
+ {
+  "en": "Intimidating Shout",
+  "tr": "Grito Intimidante"
+ },
+ {
+  "en": "Reduce the downtime of Intimidating Shout by %d seconds.",
+  "tr": "Reduce en %d seg. la recarga de Grito Intimidante."
+ },
+ {
+  "en": "Killer Shout",
+  "tr": "Grito Asesino"
+ },
+ {
+  "en": "Reduce the downtime of Killer Shout by %d seconds.",
+  "tr": "Reduce en %d seg. la recarga de Grito Asesino."
+ },
+ {
+  "en": "Berserk Aura",
+  "tr": "Aura Berserker"
+ },
+ {
+  "en": "Increase the duration of Berserk Aura by %d seconds.",
+  "tr": "Aumenta en %d seg. la duración de Aura Berserker."
+ },
+ {
+  "en": "Star Fall",
+  "tr": "Lluvia de Estrellas"
+ },
+ {
+  "en": "Reduce the downtime of Star Fall by %d seconds.",
+  "tr": "Reduce en %d seg. la recarga de Lluvia de Estrellas."
+ },
+ {
+  "en": "Frenzied Hacking",
+  "tr": "Tajo Frenético"
+ },
+ {
+  "en": "Reduce the downtime of Frenzied Hacking by %d seconds.",
+  "tr": "Reduce en %d seg. la recarga de Tajo Frenético."
+ },
+ {
+  "en": "+%d& Star Fall damage",
+  "tr": "+%d& daño de Lluvia de Estrellas"
+ },
+ {
+  "en": "Berserk",
+  "tr": "Furia"
+ },
+ {
+  "en": "+%d& Attack Strength",
+  "tr": "+%d& Ataque"
+ },
+ {
+  "en": "Reduce the MP consumption of Star Fall by %d.",
+  "tr": "Reduce en %d el consumo de MP de Lluvia de Estrellas."
+ },
+ {
+  "en": "Evasion Tactic",
+  "tr": "Táctica Evasiva"
+ },
+ {
+  "en": "+%d& Evasion Rate",
+  "tr": "+%d& Evasión"
+ },
+ {
+  "en": "Increase the Critical Attack Chance of Asura Slash by %d&.",
+  "tr": "Aumenta en %d& la prob. de crítico de Tajo Asura."
+ },
+ {
+  "en": "Killer Instinct",
+  "tr": "Instinto Asesino"
+ },
+ {
+  "en": "+%d& Critical damage",
+  "tr": "+%d& daño crítico"
+ },
+ {
+  "en": "Jump Attack",
+  "tr": "Ataque Saltando"
+ },
+ {
+  "en": "+%d& Jump Attack damage",
+  "tr": "+%d& daño de Ataque Saltando"
+ },
+ {
+  "en": "+%d& Rupturing Blow damage",
+  "tr": "+%d& daño de Golpe Desgarrador"
+ },
+ {
+  "en": "Whirling Slash",
+  "tr": "Tajo Giratorio"
+ },
+ {
+  "en": "Increase the Critical Attack Chance of Whirling Slash by %d&.",
+  "tr": "Aumenta en %d& la prob. de crítico de Tajo Giratorio."
+ },
+ {
+  "en": "Thunderstorm",
+  "tr": "Tormenta Eléctrica"
+ },
+ {
+  "en": "+%d& Thunderstorm damage",
+  "tr": "+%d& daño de Tormenta Eléctrica"
+ },
+ {
+  "en": "Hiding",
+  "tr": "Ocultarse"
+ },
+ {
+  "en": "Reduce the MP consumption of Hiding by %d.",
+  "tr": "Reduce en %d el consumo de MP de Ocultarse."
+ },
+ {
+  "en": "Regain HP from %d& of your Rupturing Blow damage.",
+  "tr": "Recupera HP con el %d& del daño de Golpe Desgarrador."
+ },
+ {
+  "en": "+%d& Frenzied Hacking damage",
+  "tr": "+%d& daño de Tajo Frenético"
+ },
+ {
+  "en": "+%d& damage while Hiding",
+  "tr": "+%d& daño al ocultarse"
+ },
+ {
+  "en": "Swiftness",
+  "tr": "Celeridad"
+ },
+ {
+  "en": "Wickedness",
+  "tr": "Maldad"
+ },
+ {
+  "en": "Reduce the MP consumption of Frenzied Hacking by %d.",
+  "tr": "Reduce en %d el consumo de MP de Tajo Frenético."
+ },
+ {
+  "en": "Combat Strategy",
+  "tr": "Estrategia de Combate"
+ }
+]
